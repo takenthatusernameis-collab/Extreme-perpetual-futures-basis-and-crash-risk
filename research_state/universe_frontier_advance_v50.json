@@ -1,0 +1,223 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V50",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-11-28T21:01:05.712175Z",
+  "task_activation": 3446,
+  "purpose": "Advance rank frontier discovery batch (ranks 1251-1275) after documented cooldown since v49 (v49 retrieval 2026-11-28T13:17:09Z; cooldown ~3.5h; current retrieval past deadline). Discovery-only; NOT PIT membership/rank.",
+  "prior_artifact": {
+    "path": "universe_frontier_advance_v49.json",
+    "sha256_raw_bytes": "3816a16cab28872453cc61421f07fe5a6b8662958623d2ddf067b40f6e1fddf5",
+    "sha256_compact_content": "ff880c16acaf1fac58540cbf1607c94ffd36c9e43fe7fe6d64633676aa9776cb",
+    "discovered_id_count_v49": 1129,
+    "top_rank_covered_v49": 1250,
+    "next_batch_start_rank_v49": 1251
+  },
+  "source": {
+    "name": "CoinPaprika public API",
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-11-28T21:01:05.712175Z",
+    "response_sha256": "1999246b18b724bce4705359271c80b31d652c64fe4c6305bb2427dcd440a171",
+    "total_items_in_response": 62834,
+    "ranked_items_in_response": 10401,
+    "note": "Current market-cap ranking for candidate discovery only; NOT historical PIT membership/rank. /v1/coins items carry an integer rank field but the response is not pre-sorted by rank; items were sorted by rank before window selection. Raw response not stored in-repo; only its checksum is recorded. Fresh retrieval at activation 3446, past the ~3.5h cooldown since v49 retrieval at 2026-11-28T13:17:09Z. Source observation: ranked_items_in_response (rank>=1) = 10401 at this retrieval vs 10608 at v49, 10888 at v48, 10952 at v47, 10988 at v46, 10846 at v45, 11035 at v44 and 11306 at v43; total_items_in_response = 62834 (v49: 62834). Rank window 1251-1275 was fully populated (25/25) so the batch is complete; the ranked-count change is recorded as a source-behavior observation, not a gap."
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1251,
+      1275
+    ],
+    "known_ids_before_dedup": 1129,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 25,
+    "duplicates_skipped_count": 0,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "Set-difference deduplication by stable CoinPaprika asset id against the reconstructed v1-v49 observed-id union = 1129 known ids (25-id universe_frontier.json master frontier plus all v1-v49 delta entries). Current ranks used for discovery ordering only; status rank_unverified_discovery_only.",
+  "candidates_discovered_delta": [
+    {
+      "id": "handy-handy",
+      "rank": 1251,
+      "name": "Handy",
+      "symbol": "HANDY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cookie-cookie",
+      "rank": 1252,
+      "name": "Cookie",
+      "symbol": "COOKIE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nya-nya",
+      "rank": 1253,
+      "name": "Nya",
+      "symbol": "NYA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fox-fox-token",
+      "rank": 1254,
+      "name": "FOX Token",
+      "symbol": "FOX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lmeow-lmeow-eth",
+      "rank": 1255,
+      "name": "LMEOW (ETH)",
+      "symbol": "LMEOW",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "layer-unilayer",
+      "rank": 1256,
+      "name": "UniLayer",
+      "symbol": "LAYER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "drgn-dragonchain",
+      "rank": 1257,
+      "name": "Dragonchain",
+      "symbol": "DRGN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vnxau-vnx-gold",
+      "rank": 1258,
+      "name": "VNX Gold",
+      "symbol": "VNXAU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cph-cypherium",
+      "rank": 1259,
+      "name": "Cypherium",
+      "symbol": "CPH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cetus-cetus-protocol",
+      "rank": 1260,
+      "name": "Cetus Protocol",
+      "symbol": "CETUS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vfy-zkverify",
+      "rank": 1261,
+      "name": "zkVerify ",
+      "symbol": "VFY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "stream-streamflow",
+      "rank": 1262,
+      "name": "Streamflow",
+      "symbol": "STREAM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gmee-gamee",
+      "rank": 1263,
+      "name": "GAMEE",
+      "symbol": "GMEE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vatreni-croatian-ff-fan-token",
+      "rank": 1264,
+      "name": "Croatian FF Fan Token",
+      "symbol": "VATRENI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pipe-pipe-network",
+      "rank": 1265,
+      "name": "Pipe Network",
+      "symbol": "PIPE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "play-herocoin",
+      "rank": 1266,
+      "name": "HEROcoin",
+      "symbol": "PLAY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hai-hackenai",
+      "rank": 1267,
+      "name": "HackenAI",
+      "symbol": "HAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nvdax-nvidia-tokenized-stock-xstock",
+      "rank": 1268,
+      "name": "NVIDIA tokenized stock (xStock)",
+      "symbol": "NVDAX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "solcex-solcex",
+      "rank": 1269,
+      "name": "SolCex",
+      "symbol": "SOLCEX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ducx-ducatus",
+      "rank": 1270,
+      "name": "Ducatus",
+      "symbol": "DUCX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hgpt-hypergpt",
+      "rank": 1271,
+      "name": "HyperGPT",
+      "symbol": "HGPT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kibshi-kiboshib",
+      "rank": 1272,
+      "name": "KiboShib",
+      "symbol": "KIBSHI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rc-rebel-cars",
+      "rank": 1273,
+      "name": "Rebel Cars",
+      "symbol": "RC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "stormx-stormx",
+      "rank": 1274,
+      "name": "StormX",
+      "symbol": "STMX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lab-lab",
+      "rank": 1275,
+      "name": "LAB",
+      "symbol": "LAB",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1154,
+    "top_rank_covered": 1275,
+    "next_batch_start_rank": 1276,
+    "next_batch_end_rank": 1300,
+    "rank_frontier_exhausted": false
+  }
+}
