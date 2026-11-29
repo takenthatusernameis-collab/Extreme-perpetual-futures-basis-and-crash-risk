@@ -1012,3 +1012,14 @@ Report only verified findings. Do not commit unless explicitly asked.
 - Cheap checks verified: `date -u` = 2026-11-29T02:06:20Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output — v51 artifact + `scripts/advance_frontier_v51.py` are now tracked/committed, so the older "untracked" expectation is stale); `git diff --check` exit 0; frontier v51 sha256 `06797a928631819e48b591e3e2dad87eb6e80123e2602d7e8fc437ee037f09d1` matches; v52 artifact absent (expected).
 - State unchanged. No frozen edit, no commit. Do not commit unless explicitly asked.
 - Activation 3467 pending: same clock gate; re-check at/after ≈2026-11-29T05:26:46Z (v51 retrieval 2026-11-29T01:56:46Z; cooldown ≈3.5 h) for frontier advance v52 (ranks 1301–1325), next batch 1326–1350 after v52.
+## Activation 3467 completion record (2026-11-29T09:49:48Z)
+- Prior task: NO-OP at activation 3466; clock gate checked first (NOT met then). Gate met at activation 3467: current UTC 2026-11-29T09:48:39Z ≥ v52 cooldown deadline ≈2026-11-29T05:26:46Z (v51 retrieval 2026-11-29T01:56:46Z; cooldown ≈3.5 h).
+- Frontier advance v52 (ranks 1301–1325) executed. CoinPaprika `/v1/coins` fresh retrieval at 2026-11-29T09:49:48.714413Z, HTTP 200. response_sha256 `5eebc106280eee544fe39d0ea1642327375266971279bd92078172a8c45300ae`; total_items_in_response 62834; ranked_items_in_response 10313 (source-behavior change from 10,329 at v51, recorded). Known-id union reconstructed v1–v51 = 1176 ids. Window 1301–1325 fully populated 25/25; net_new_candidates 24; duplicates_skipped_count 1 (`honey-hivemapper` rank 1307 — already in v1–v51 union); symbol_collisions 0.
+- Artifact written: `research_state/universe_frontier_advance_v52.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V52`, status `rank_unverified_discovery_only`. V52 artifact sha256 `5c6a35d37903fda31113bc3dc3fac4e58f2747adb99d10930a9254b3c016a7c3`; compact content sha256 `19b2a3d160faaf75bbaf78bb1e0c7371f2fa90e5a9b1e5d68413c535ff6b5d0a` (recorded externally here; not stored self-referentially in the artifact). Script: `scripts/advance_frontier_v52.py`.
+- Cursor advanced: `discovered_id_count` 1200, `top_rank_covered` 1325, next batch 1326–1350, `rank_frontier_exhausted` false.
+- Required checks passed: grid manifest 324 cells / config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; `.venv/bin/python -m pytest -q tests` 18 passed; `git diff --check` exit 0.
+- State unchanged otherwise (no frozen edit). New untracked files: `research_state/universe_frontier_advance_v52.json`, `scripts/advance_frontier_v52.py` (state-neutral additions). No commit unless explicitly asked.
+
+## Activation 3468 pending: same clock gate; re-check at/after ≈2026-11-29T13:19:48Z (v52 retrieval 2026-11-29T09:49:48Z; cooldown ≈3.5 h) for frontier advance v53 (ranks 1326–1350), next batch 1351–1375 after v53.
+
+(End of file)

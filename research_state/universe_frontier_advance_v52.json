@@ -1,0 +1,222 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V52",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-11-29T09:49:48.714413Z",
+  "task_activation": 3467,
+  "purpose": "Advance rank frontier discovery batch (ranks 1301-1325) after documented cooldown since v51 (v51 retrieval 2026-11-29T01:56:46Z; cooldown ~3.5h; current retrieval past deadline). Discovery-only; NOT PIT membership/rank.",
+  "prior_artifact": {
+    "path": "universe_frontier_advance_v51.json",
+    "sha256_raw_bytes": "06797a928631819e48b591e3e2dad87eb6e80123e2602d7e8fc437ee037f09d1",
+    "sha256_compact_content": "0f91e419c44a0ac508a8f240d52d12dc91b46bc436c0f0c0b279054ea9ccd37d",
+    "discovered_id_count_v51": 1176,
+    "top_rank_covered_v51": 1300,
+    "next_batch_start_rank_v51": 1301
+  },
+  "source": {
+    "name": "CoinPaprika public API",
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-11-29T09:49:48.714413Z",
+    "response_sha256": "5eebc106280eee544fe39d0ea1642327375266971279bd92078172a8c45300ae",
+    "total_items_in_response": 62834,
+    "ranked_items_in_response": 10313,
+    "note": "Current market-cap ranking for candidate discovery only; NOT historical PIT membership/rank. /v1/coins items carry an integer rank field but the response is not pre-sorted by rank; items were sorted by rank before window selection. Raw response not stored in-repo; only its checksum is recorded. Fresh retrieval at activation 3467, past the ~3.5h cooldown since v51 retrieval at 2026-11-29T01:56:46Z. Source observation: ranked_items_in_response (rank>=1) = 10313 at this retrieval vs 10329 at v51, 10401 at v50, 10608 at v49, 10888 at v48, 10952 at v47, 10988 at v46, 10846 at v45 and 11035 at v44; total_items_in_response = 62834 (v51: 62834). Rank window 1301-1325 was fully populated (25/25) so the batch is complete; the ranked-count change is recorded as a source-behavior observation, not a gap."
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1301,
+      1325
+    ],
+    "known_ids_before_dedup": 1176,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 24,
+    "duplicates_skipped_count": 1,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "Set-difference deduplication by stable CoinPaprika asset id against the reconstructed v1-v51 observed-id union = 1176 known ids (25-id universe_frontier.json master frontier plus all v1-v51 delta entries). Current ranks used for discovery ordering only; status rank_unverified_discovery_only.",
+  "candidates_discovered_delta": [
+    {
+      "id": "bid-creatorbid",
+      "rank": 1301,
+      "name": "CreatorBid",
+      "symbol": "BID",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kct-konnect",
+      "rank": 1302,
+      "name": "Konnect",
+      "symbol": "KCT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lime-ime-lab",
+      "rank": 1303,
+      "name": "iMe Lab",
+      "symbol": "LIME",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bpt-best-patent",
+      "rank": 1304,
+      "name": "Best Patent",
+      "symbol": "BPT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tru-truefi",
+      "rank": 1305,
+      "name": "TrueFi",
+      "symbol": "TRU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "babyshark1-baby-shark-meme",
+      "rank": 1306,
+      "name": "Baby Shark Meme",
+      "symbol": "BABYSHARK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "otc-otc",
+      "rank": 1308,
+      "name": "OTC",
+      "symbol": "OTC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sovr-sovren",
+      "rank": 1309,
+      "name": "Sovren",
+      "symbol": "SOVR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ctp-ctomorrow-platform",
+      "rank": 1310,
+      "name": "Ctomorrow Platform",
+      "symbol": "CTP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gun-gunz",
+      "rank": 1311,
+      "name": "Gunz",
+      "symbol": "GUN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shping-shping",
+      "rank": 1312,
+      "name": "SHPING",
+      "symbol": "SHPING",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "aios-aios-foundation",
+      "rank": 1313,
+      "name": "AIOS Foundation",
+      "symbol": "AIOS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "myro-myro",
+      "rank": 1314,
+      "name": "Myro",
+      "symbol": "MYRO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ready-ready",
+      "rank": 1315,
+      "name": "READY!",
+      "symbol": "READY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nox-nonos",
+      "rank": 1316,
+      "name": "NONOS",
+      "symbol": "NOX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "yfii-dfimoney",
+      "rank": 1317,
+      "name": "DFI.Money",
+      "symbol": "YFII",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hold-holdstation",
+      "rank": 1318,
+      "name": "Holdstation",
+      "symbol": "HOLD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xdag-dagger-by-xdag",
+      "rank": 1319,
+      "name": "Dagger by XDAG",
+      "symbol": "XDAG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "jmpt-jumptoken",
+      "rank": 1320,
+      "name": "JumpToken",
+      "symbol": "JMPT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rdd-reddcoin",
+      "rank": 1321,
+      "name": "ReddCoin",
+      "symbol": "RDD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "seed-garden",
+      "rank": 1322,
+      "name": "Garden",
+      "symbol": "SEED",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nodl-nodle-network",
+      "rank": 1323,
+      "name": "Nodle Network",
+      "symbol": "NODL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "perp-perpetual-protocol",
+      "rank": 1324,
+      "name": "Perpetual Protocol",
+      "symbol": "PERP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "al-archloot",
+      "rank": 1325,
+      "name": "ArchLoot",
+      "symbol": "AL",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "honey-hivemapper",
+      "rank": 1307,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1200,
+    "top_rank_covered": 1325,
+    "next_batch_start_rank": 1326,
+    "next_batch_end_rank": 1350,
+    "rank_frontier_exhausted": false
+  }
+}
