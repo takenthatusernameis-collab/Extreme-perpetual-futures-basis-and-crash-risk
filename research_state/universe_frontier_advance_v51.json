@@ -1,0 +1,218 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V51",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-11-29T01:56:46.347464Z",
+  "task_activation": 3456,
+  "purpose": "Advance rank frontier discovery batch (ranks 1276-1300) after documented cooldown since v50 (v50 retrieval 2026-11-28T21:01:05Z; cooldown ~3.5h; current retrieval past deadline). Discovery-only; NOT PIT membership/rank.",
+  "prior_artifact": {
+    "path": "universe_frontier_advance_v50.json",
+    "sha256_raw_bytes": "8d7f2145c002f189b315c1f21cc5a1f0c833ff322fa9c300d9238731b9872132",
+    "sha256_compact_content": "0314af7968e74c5b184837b1ced3541501eb4f89fe0b3981a0c57d2ac3ec81e2",
+    "discovered_id_count_v50": 1154,
+    "top_rank_covered_v50": 1275,
+    "next_batch_start_rank_v50": 1276
+  },
+  "source": {
+    "name": "CoinPaprika public API",
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-11-29T01:56:46.347464Z",
+    "response_sha256": "4c0682b18e7b8a69ea1b51074e61aa4cfb511f7c62b94eb6d6cb55f9e0bfcfcf",
+    "total_items_in_response": 62834,
+    "ranked_items_in_response": 10329,
+    "note": "Current market-cap ranking for candidate discovery only; NOT historical PIT membership/rank. /v1/coins items carry an integer rank field but the response is not pre-sorted by rank; items were sorted by rank before window selection. Raw response not stored in-repo; only its checksum is recorded. Fresh retrieval at activation 3456, past the ~3.5h cooldown since v50 retrieval at 2026-11-28T21:01:05Z. Source observation: ranked_items_in_response (rank>=1) = 10329 at this retrieval vs 10401 at v50, 10608 at v49, 10888 at v48, 10952 at v47, 10988 at v46, 10846 at v45 and 11035 at v44; total_items_in_response = 62834 (v50: 62834). Rank window 1276-1300 was fully populated (25/25) so the batch is complete; the ranked-count change is recorded as a source-behavior observation, not a gap."
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1276,
+      1300
+    ],
+    "known_ids_before_dedup": 1154,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 22,
+    "duplicates_skipped_count": 3,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "Set-difference deduplication by stable CoinPaprika asset id against the reconstructed v1-v50 observed-id union = 1154 known ids (25-id universe_frontier.json master frontier plus all v1-v50 delta entries). Current ranks used for discovery ordering only; status rank_unverified_discovery_only.",
+  "candidates_discovered_delta": [
+    {
+      "id": "rvf-rocket-vault-rocketx",
+      "rank": 1277,
+      "name": "RocketX Exchange",
+      "symbol": "RVF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ico-cere-network",
+      "rank": 1278,
+      "name": "Cere Network",
+      "symbol": "CERE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ovr-ovr",
+      "rank": 1279,
+      "name": "Ovr",
+      "symbol": "OVR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "btc2-bitcoin-2",
+      "rank": 1280,
+      "name": "Bitcoin 2",
+      "symbol": "BTC2",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "aidoge-arbdoge-ai",
+      "rank": 1281,
+      "name": "ArbDoge AI",
+      "symbol": "AIDOGE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sbet-sbet",
+      "rank": 1282,
+      "name": "SBET",
+      "symbol": "SBET",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ml-mintlayer",
+      "rank": 1283,
+      "name": "Mintlayer",
+      "symbol": "ML",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "imu-immunefi",
+      "rank": 1285,
+      "name": "Immunefi",
+      "symbol": "IMU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tt-thunder-token",
+      "rank": 1286,
+      "name": "ThunderCore",
+      "symbol": "TT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cell-cellframe",
+      "rank": 1287,
+      "name": "Cellframe",
+      "symbol": "CELL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "plu-pluton",
+      "rank": 1288,
+      "name": "Pluton",
+      "symbol": "PLU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "props-props",
+      "rank": 1289,
+      "name": "PROPS",
+      "symbol": "PROPS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "paid-paid",
+      "rank": 1290,
+      "name": "Paid",
+      "symbol": "PAID",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lucky-b-lucky",
+      "rank": 1291,
+      "name": "B-Lucky",
+      "symbol": "LUCKY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "arg-argentine-football-association-fan-token",
+      "rank": 1293,
+      "name": "Argentine Football Association Fan Token",
+      "symbol": "ARG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sesh-session",
+      "rank": 1294,
+      "name": "Session",
+      "symbol": "SESH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "adp-adappter-token",
+      "rank": 1295,
+      "name": "Adappter Token",
+      "symbol": "ADP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "faya-faya",
+      "rank": 1296,
+      "name": "FAYA",
+      "symbol": "FAYA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nuts-thetanuts-finance",
+      "rank": 1297,
+      "name": "Thetanuts Finance",
+      "symbol": "NUTS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "uncx-unicrypt",
+      "rank": 1298,
+      "name": "UniCrypt",
+      "symbol": "UNCX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "4stock-4stock",
+      "rank": 1299,
+      "name": "4Stock",
+      "symbol": "4STOCK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cheq-cheqd-network",
+      "rank": 1300,
+      "name": "CHEQD Network",
+      "symbol": "CHEQ",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "pipe-pipe-network",
+      "rank": 1276,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "share-sharex",
+      "rank": 1284,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "islm-islamic-coin",
+      "rank": 1292,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1176,
+    "top_rank_covered": 1300,
+    "next_batch_start_rank": 1301,
+    "next_batch_end_rank": 1325,
+    "rank_frontier_exhausted": false
+  }
+}
