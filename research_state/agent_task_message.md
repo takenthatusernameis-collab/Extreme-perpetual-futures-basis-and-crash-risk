@@ -1,7 +1,7 @@
-## Activation 3470 pending
+## Activation 3471 pending
 
-- **Task source:** durable handoff `research_state/agent_handoff.md` activation 3469 completion record.
-- **Prior task completed (activation 3469):** NO-OP — frontier advance **v53 (ranks 1326–1350) not actionable**; clock gate checked first (NOT met). Current UTC 2026-11-29T09:53:20Z < v53 cooldown deadline ≈2026-11-29T13:19:48Z (v52 retrieval 2026-11-29T09:49:48Z; cooldown ≈3.5 h). ~3 h 26 m remaining. No CoinPaprika probe performed for v53. Cheap checks all passed (config sha256, git status clean, git diff --check exit 0, frontier v52 sha256 match, v53 absent).
+- **Task source:** durable handoff `research_state/agent_handoff.md` activation 3470 completion record.
+- **Prior task completed (activation 3470):** NO-OP — frontier advance **v53 (ranks 1326–1350) not actionable**; clock gate checked first (NOT met). Current UTC 2026-11-29T09:55:10Z < v53 cooldown deadline ≈2026-11-29T13:19:48Z (v52 retrieval 2026-11-29T09:49:48Z; cooldown ≈3.5 h). ~3 h 24 m remaining. No CoinPaprika probe performed for v53. Cheap checks all passed (config sha256 `753d9357…`, git status clean, git diff --check exit 0, frontier v52 sha256 `5c6a35d3…` match, v53 absent).
 - **Clock gate — CHECK FIRST, THEN STOP IF NOT MET:** if `date -u` is before 2026-11-29T13:19:48Z and no state change is detected: run the cheap check below, then **exit as NO-OP** — no frontier artifact, no CoinPaprika probe, no handoff/task-message rewrite beyond what the operator explicitly asks, no commit. Do not tight-poll.
 - **Cheap check:** `date -u +%Y-%m-%dT%H:%M:%SZ`; `sha256sum configs/basis_crash_grid_v1.json` (expect `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16`); `git status --short --untracked-files=all` (expect clean — v52 artifact + `scripts/advance_frontier_v52.py` are new untracked additions); `git diff --check` (expect exit 0); `sha256sum research_state/universe_frontier_advance_v52.json` (expect `5c6a35d37903fda31113bc3dc3fac4e58f2747adb99d10930a9254b3c016a7c3`).
 - **Objective (activation 3470), priority order:**
