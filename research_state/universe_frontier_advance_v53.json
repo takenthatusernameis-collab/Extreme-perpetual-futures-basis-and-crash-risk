@@ -1,0 +1,192 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V53",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-11-29T18:21:29.126788Z",
+  "task_activation": 3474,
+  "purpose": "Advance rank frontier discovery batch (ranks 1326-1350) after documented cooldown since v52 (v52 retrieval 2026-11-29T09:49:48Z; cooldown ~3.5h; current retrieval past deadline). Discovery-only; NOT PIT membership/rank.",
+  "prior_artifact": {
+    "path": "universe_frontier_advance_v52.json",
+    "sha256_raw_bytes": "5c6a35d37903fda31113bc3dc3fac4e58f2747adb99d10930a9254b3c016a7c3",
+    "sha256_compact_content": "19b2a3d160faaf75bbaf78bb1e0c7371f2fa90e5a9b1e5d68413c535ff6b5d0a",
+    "discovered_id_count_v52": 1200,
+    "top_rank_covered_v52": 1325,
+    "next_batch_start_rank_v52": 1326
+  },
+  "source": {
+    "name": "CoinPaprika public API",
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-11-29T18:21:29.126788Z",
+    "response_sha256": "6672e69264d9754e636373c0415ef4fb6e0a4d7050df86ac113d418b8271778e",
+    "total_items_in_response": 62834,
+    "ranked_items_in_response": 10529,
+    "note": "Current market-cap ranking for candidate discovery only; NOT historical PIT membership/rank. /v1/coins items carry an integer rank field but the response is not pre-sorted by rank; items were sorted by rank before window selection. Raw response not stored in-repo; only its checksum is recorded. Fresh retrieval at activation 3474, past the ~3.5h cooldown since v52 retrieval at 2026-11-29T09:49:48Z. Source observation: ranked_items_in_response (rank>=1) = 10529 at this retrieval vs 10313 at v52, 10329 at v51, 10401 at v50, 10608 at v49, 10888 at v48, 10952 at v47, 10988 at v46, 10846 at v45 and 11035 at v44; total_items_in_response = 62834 (v52: 62834). Rank window 1326-1350 was fully populated (25/25) so the batch is complete; the ranked-count change is recorded as a source-behavior observation, not a gap."
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1326,
+      1350
+    ],
+    "known_ids_before_dedup": 1200,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 9,
+    "duplicates_skipped_count": 16,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "Set-difference deduplication by stable CoinPaprika asset id against the reconstructed v1-v52 observed-id union = 1200 known ids (25-id universe_frontier.json master frontier plus all v1-v52 delta entries). Current ranks used for discovery ordering only; status rank_unverified_discovery_only.",
+  "candidates_discovered_delta": [
+    {
+      "id": "creo-creo-engine",
+      "rank": 1337,
+      "name": "Creo Engine",
+      "symbol": "CREO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "crclx-circle-tokenized-stock-xstock",
+      "rank": 1342,
+      "name": "Circle tokenized stock (xStock)",
+      "symbol": "CRCLX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vsys-v-systems",
+      "rank": 1344,
+      "name": "V Systems",
+      "symbol": "VSYS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xter1-xter",
+      "rank": 1345,
+      "name": "XTER",
+      "symbol": "XTER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mito-mitosis",
+      "rank": 1346,
+      "name": "Mitosis",
+      "symbol": "MITO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ric-riecoin",
+      "rank": 1347,
+      "name": "Riecoin",
+      "symbol": "RIC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bts-bitcast",
+      "rank": 1348,
+      "name": "Bitcast",
+      "symbol": "BTS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "soul-phantasma",
+      "rank": 1349,
+      "name": "Phantasma",
+      "symbol": "SOUL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dbc-deepbrain-chain",
+      "rank": 1350,
+      "name": "DeepBrain Chain",
+      "symbol": "DBC",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "gun-gunz",
+      "rank": 1326,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "otc-otc",
+      "rank": 1327,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ctp-ctomorrow-platform",
+      "rank": 1328,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "babyshark1-baby-shark-meme",
+      "rank": 1329,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "seed-garden",
+      "rank": 1330,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "perp-perpetual-protocol",
+      "rank": 1331,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "jmpt-jumptoken",
+      "rank": 1332,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "rdd-reddcoin",
+      "rank": 1333,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "aios-aios-foundation",
+      "rank": 1334,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "yfii-dfimoney",
+      "rank": 1335,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "nox-nonos",
+      "rank": 1336,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "xdag-dagger-by-xdag",
+      "rank": 1338,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "hold-holdstation",
+      "rank": 1339,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "nodl-nodle-network",
+      "rank": 1340,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "al-archloot",
+      "rank": 1341,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "tru-truefi",
+      "rank": 1343,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1209,
+    "top_rank_covered": 1350,
+    "next_batch_start_rank": 1351,
+    "next_batch_end_rank": 1375,
+    "rank_frontier_exhausted": false
+  }
+}
