@@ -1,0 +1,206 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V55",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-11-30T08:56:32.203733Z",
+  "task_activation": 3493,
+  "purpose": "Advance rank frontier discovery batch (ranks 1376-1400) after documented cooldown since v54 (v54 retrieval 2026-11-30T00:30:51Z; cooldown ~3.5h; current retrieval past deadline). Discovery-only; NOT PIT membership/rank.",
+  "prior_artifact": {
+    "path": "universe_frontier_advance_v54.json",
+    "sha256_raw_bytes": "f8bcee5f49794bd7ab2d8f5e1cb06a4a5f3dcc21d580bdc259af0e5397b0e784",
+    "sha256_compact_content": "6abc344188855e3d1727444b29333761b74c1bdac842544e3c4fe1ec7e5f5e57",
+    "discovered_id_count_v54": 1218,
+    "top_rank_covered_v54": 1375,
+    "next_batch_start_rank_v54": 1376
+  },
+  "source": {
+    "name": "CoinPaprika public API",
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-11-30T08:56:32.203733Z",
+    "response_sha256": "205de2e84c2e91dcdcf306e086e0a5614cf8456a1bd552b87c4517a79595c1f5",
+    "total_items_in_response": 62834,
+    "ranked_items_in_response": 10779,
+    "note": "Current market-cap ranking for candidate discovery only; NOT historical PIT membership/rank. /v1/coins items carry an integer rank field but the response is not pre-sorted by rank; items were sorted by rank before window selection. Raw response not stored in-repo; only its checksum is recorded. Fresh retrieval at activation 3493, past the ~3.5h cooldown since v54 retrieval at 2026-11-30T00:30:51Z. Source observation: ranked_items_in_response (rank>=1) = 10779 at this retrieval vs 10600 at v54; total_items_in_response = 62834 (v54: 62834). Rank window 1376-1400 was fully populated (25/25) so the batch is complete; the ranked-count change is recorded as a source-behavior observation, not a gap."
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1376,
+      1400
+    ],
+    "known_ids_before_dedup": 1218,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 16,
+    "duplicates_skipped_count": 9,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "Set-difference deduplication by stable CoinPaprika asset id against the reconstructed v1-v54 observed-id union = 1218 known ids (25-id universe_frontier.json master frontier plus all v1-v54 delta entries). Current ranks used for discovery ordering only; status rank_unverified_discovery_only.",
+  "candidates_discovered_delta": [
+    {
+      "id": "pump-pumpbtc",
+      "rank": 1381,
+      "name": "PumpBTC",
+      "symbol": "PUMP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "insur-insurace",
+      "rank": 1382,
+      "name": "InsurAce",
+      "symbol": "INSUR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tcom-tcom-global",
+      "rank": 1384,
+      "name": "TCOM Global",
+      "symbol": "TCOM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ibs-ibs",
+      "rank": 1385,
+      "name": "IBS",
+      "symbol": "IBS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "spyx-sp500-tokenized-stock-xstock",
+      "rank": 1386,
+      "name": "SP500 tokenized stock (xStock)",
+      "symbol": "SPYX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "btx-beatswap",
+      "rank": 1388,
+      "name": "BeatSwap",
+      "symbol": "BTX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wai-world3",
+      "rank": 1389,
+      "name": "World3",
+      "symbol": "WAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "luca-luca",
+      "rank": 1391,
+      "name": "LUCA",
+      "symbol": "LUCA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "clore-clore-blockchain",
+      "rank": 1392,
+      "name": "Clore.ai",
+      "symbol": "CLORE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fone-apeonfone",
+      "rank": 1393,
+      "name": "apeonfone",
+      "symbol": "FONE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hln-nosys",
+      "rank": 1394,
+      "name": "\u0112nosys",
+      "symbol": "HLN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hft1-hashflow",
+      "rank": 1395,
+      "name": "Hashflow",
+      "symbol": "HFT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wncg-wrapped-ncg",
+      "rank": 1397,
+      "name": "Wrapped NCG",
+      "symbol": "WNCG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shm-shardeum",
+      "rank": 1398,
+      "name": "Shardeum",
+      "symbol": "SHM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dmc-delorean",
+      "rank": 1399,
+      "name": "DeLorean",
+      "symbol": "DMC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "a47-agenda-47",
+      "rank": 1400,
+      "name": "AGENDA 47",
+      "symbol": "A47",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "moodeng-moo-deng-moodengvip",
+      "rank": 1376,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "miggles-mister-miggles",
+      "rank": 1377,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "rdd-reddcoin",
+      "rank": 1378,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "zfi-zyfai",
+      "rank": 1379,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "benji-basenji",
+      "rank": 1380,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "honey-hivemapper",
+      "rank": 1383,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "tru-truefi",
+      "rank": 1387,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "soul-phantasma",
+      "rank": 1390,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "aios-aios-foundation",
+      "rank": 1396,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1234,
+    "top_rank_covered": 1400,
+    "next_batch_start_rank": 1401,
+    "next_batch_end_rank": 1425,
+    "rank_frontier_exhausted": false
+  }
+}
