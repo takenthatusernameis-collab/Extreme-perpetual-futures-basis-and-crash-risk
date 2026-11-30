@@ -1,7 +1,7 @@
-## Activation 3487 pending
+## Activation 3488 pending
 
-- **Task source:** durable handoff `research_state/agent_handoff.md` activation 3486 completion record.
-- **Prior task completed (activation 3486):** NO-OP — frontier advance v55 (ranks 1376–1400) not actionable; clock gate checked first (NOT met). Current UTC 2026-11-30T00:33:11Z < v55 cooldown deadline ≈2026-11-30T04:00:51Z (v54 retrieval 2026-11-30T00:30:51Z; cooldown ≈3.5 h). Cheap checks verified (config 753d9357…, git clean, diff --check exit 0, v54 artifact f8bcee5f…, v55 absent). Operator explicitly requested handoff + next-task-message refresh; no other state change.
+- **Task source:** durable handoff `research_state/agent_handoff.md` activation 3487 completion record.
+- **Prior task completed (activation 3487):** NO-OP — frontier advance v55 (ranks 1376–1400) not actionable; clock gate checked first (NOT met). Current UTC 2026-11-30T00:34:48Z < v55 cooldown deadline ≈2026-11-30T04:00:51Z (v54 retrieval 2026-11-30T00:30:51Z; cooldown ≈3.5 h). Cheap checks verified (config 753d9357…, git clean, diff --check exit 0, v54 artifact f8bcee5f…, v55 absent). Operator explicitly requested handoff + next-task-message refresh; no other state change.
 - **Clock gate — CHECK FIRST:** v55 (ranks 1376–1400) NOT actionable before ≈2026-11-30T04:00:51Z (v54 retrieval 2026-11-30T00:30:51Z + 3.5h). If before deadline and no state change: cheap check then NO-OP.
 - **Cheap check:** date -u; sha256sum configs/basis_crash_grid_v1.json (expect 753d9357…); git status --short --untracked-files=all clean; git diff --check; sha256sum research_state/universe_frontier_advance_v54.json (expect f8bcee5f…); confirm v55 artifact absent.
 - **Objective:** (a) Frontier advance v55 ranks 1376–1400 if now ≥ cooldown deadline, using v54 procedure, known-id union 1218 (reconstruct v1–v54). Record retrieval UTC + response_sha256, total_items_in_response, ranked_items_in_response (varies per retrieval — record it), window fill, net_new_candidates, duplicates_skipped_count, symbol_collisions; write `research_state/universe_frontier_advance_v55.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V55`, status `rank_unverified_discovery_only`; cursor → `discovered_id_count`, `top_rank_covered` 1400, next batch 1401–1425; record raw + compact content sha256 externally in handoff (no self-referential hash fields). (b) New permitted task only if real new input. (c) NO-OP default.
@@ -10,3 +10,5 @@
 - **Verified baseline unchanged:** exclusions n=336 (28 basis_incomplete + 308 incomplete_forward_horizon); integrated 5,010 rows / 5,346 basis obs; anchor co-primary adjusted p-values crash_incidence_15pct 0.24830545694889028 and expected_shortfall_5pct_forward_mae 0.9485; EBCR-H001 tested_not_supported; H002/H003/H004 registered_secondary_not_tested; next_hypothesis_sequence 5; PIT rank CLOSED.
 - **Required checks (only when a deliverable is produced):** python3 scripts/generate_grid_manifest.py --output /tmp/basis-grid-manifest.json (expect 324 cells, config_sha256 55caedf8…); .venv/bin/python -m pytest -q tests (expect 18 passed; recreate .venv if absent, gitignored); git diff --check.
 - **Reporting:** Report only verified findings. Do not commit unless explicitly asked.
+
+(End of file - total 12 lines)
