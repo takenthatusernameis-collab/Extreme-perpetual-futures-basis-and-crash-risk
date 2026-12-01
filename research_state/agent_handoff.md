@@ -1346,3 +1346,9 @@ Report only verified findings. Do not commit unless explicitly asked.
 - Cheap checks verified: `date -u` = 2026-12-01T10:29:35Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output); `git diff --check` exit 0; frontier v57 sha256 `08017231340b5e7493e63260fff90e2fbc7480ebd16de7d08ab37489c97a44d1` matches; v58 artifact absent (expected).
 - State unchanged. No frozen edit, no commit. Do not commit unless explicitly asked.
 - Activation 3520 pending: same clock gate; re-check at/after ≈2026-12-01T13:47:48Z for frontier advance v58 (ranks 1451–1475), next batch 1476–1500 after v58.
+
+## Activation 3520 completion record (2026-12-01T10:30:45Z)
+- Prior task: NO-OP at activation 3519; clock gate checked first (NOT met then). Gate still not met at activation 3520: current UTC 2026-12-01T10:30:45Z < v58 cooldown deadline ≈2026-12-01T13:47:48Z (v57 retrieval 2026-12-01T10:17:48Z; cooldown ≈3.5 h). ~3 h 17 m remaining. No CoinPaprika probe performed for v58.
+- Cheap checks verified: `date -u` = 2026-12-01T10:30:45Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output); `git diff --check` exit 0; frontier v57 sha256 `08017231340b5e7493e63260fff90e2fbc7480ebd16de7d08ab37489c97a44d1` matches; v58 artifact absent (expected).
+- State unchanged. No frozen edit, no commit. Do not commit unless explicitly asked.
+- Activation 3521 pending: same clock gate; re-check at/after ≈2026-12-01T13:47:48Z for frontier advance v58 (ranks 1451–1475), next batch 1476–1500 after v58.
