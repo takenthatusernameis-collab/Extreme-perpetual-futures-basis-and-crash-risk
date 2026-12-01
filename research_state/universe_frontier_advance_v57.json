@@ -1,0 +1,200 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V57",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-01T10:17:48.511Z",
+  "task_activation": 3512,
+  "purpose": "Advance rank frontier discovery batch (ranks 1426-1450) after documented cooldown since v56 (v56 retrieval 2026-11-30T21:52:42Z; cooldown ~3.5h; current retrieval past deadline). Discovery-only; NOT PIT membership/rank.",
+  "prior_artifact": {
+    "path": "universe_frontier_advance_v56.json",
+    "sha256_raw_bytes": "ab52def87757cc7edc0be8603f0adc10cad841c9e25fd5238364ebfb926ee529",
+    "sha256_compact_content": "282652cdf2f1edace11fd8f21d1775b312a7b263cf8c557bb26f882df8af1163",
+    "discovered_id_count_v56": 1250,
+    "top_rank_covered_v56": 1425,
+    "next_batch_start_rank_v56": 1426
+  },
+  "source": {
+    "name": "CoinPaprika public API",
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-01T10:17:48.511Z",
+    "response_sha256": "b4d982b2ef0fa1d0b6dcddd46e29afbf402d00bae063260ce3a9e0b6d97297c4",
+    "total_items_in_response": 62880,
+    "ranked_items_in_response": 11267,
+    "note": "Current market-cap ranking for candidate discovery only; NOT historical PIT membership/rank. /v1/coins items carry an integer rank field but the response is not pre-sorted by rank; items were sorted by rank before window selection. Raw response not stored in-repo; only its checksum is recorded. Fresh retrieval at activation 3512, past the ~3.5h cooldown since v56 retrieval at 2026-11-30T21:52:42Z. Source observation: ranked_items_in_response (rank>=1) = 11267 at this retrieval vs 10841 at v56; total_items_in_response = 62880 (v56: 62867). Rank window 1426-1450 was fully populated (25/25) so the batch is complete; the ranked-count change is recorded as a source-behavior observation, not a gap."
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1426,
+      1450
+    ],
+    "known_ids_before_dedup": 1250,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 13,
+    "duplicates_skipped_count": 12,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "Set-difference deduplication by stable CoinPaprika asset id against the reconstructed v1-v56 observed-id union = 1250 known ids (25-id universe_frontier.json master frontier plus all v1-v56 delta entries). Current ranks used for discovery ordering only; status rank_unverified_discovery_only.",
+  "candidates_discovered_delta": [
+    {
+      "id": "biollm-biollm",
+      "rank": 1432,
+      "name": "BioLLM",
+      "symbol": "BIOLLM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "zer-zerotrust",
+      "rank": 1437,
+      "name": "ZeroTrust",
+      "symbol": "ZERØ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shroom-mushroom",
+      "rank": 1438,
+      "name": "MUSHROOM",
+      "symbol": "SHROOM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hachik-hachiko-inu",
+      "rank": 1441,
+      "name": "Hachiko Inu",
+      "symbol": "HACHIKŌ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hehe7-hehe",
+      "rank": 1442,
+      "name": "hehe",
+      "symbol": "HEHE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "x33-shadow-liquid-staking-token",
+      "rank": 1443,
+      "name": "Shadow Liquid Staking Token",
+      "symbol": "X33",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ast-airswap",
+      "rank": 1444,
+      "name": "AirSwap",
+      "symbol": "AST",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "abnbon-airbnb-tokenized-stock-ondo",
+      "rank": 1445,
+      "name": "Airbnb Tokenized Stock (Ondo)",
+      "symbol": "ABNBON",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "otk-octokn",
+      "rank": 1446,
+      "name": "Octokn",
+      "symbol": "OTK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dogegf-dogegf",
+      "rank": 1447,
+      "name": "DogeGF",
+      "symbol": "DOGEGF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "usdt-tether-usd-wormhole",
+      "rank": 1448,
+      "name": "Tether USD (Wormhole)",
+      "symbol": "USDT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pepu-pepe-unchained-new",
+      "rank": 1449,
+      "name": "Pepe Unchained (New)",
+      "symbol": "PEPU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vrton-vertiv-tokenized-stock-ondo",
+      "rank": 1450,
+      "name": "Vertiv Tokenized Stock (Ondo)",
+      "symbol": "VRTON",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "shm-shardeum",
+      "rank": 1426,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "wncg-wrapped-ncg",
+      "rank": 1427,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "suku-suku",
+      "rank": 1428,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "coinx-coinbase-tokenized-stock-xstock",
+      "rank": 1429,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "sundog-sundog",
+      "rank": 1430,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "lot-league-of-traders",
+      "rank": 1431,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "whitewhale-the-white-whale",
+      "rank": 1433,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "obol-obol-technologies",
+      "rank": 1434,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "kata-katana-inu",
+      "rank": 1435,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "tava-altava",
+      "rank": 1436,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "a47-agenda-47",
+      "rank": 1439,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "propc-propchain",
+      "rank": 1440,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1263,
+    "top_rank_covered": 1450,
+    "next_batch_start_rank": 1451,
+    "next_batch_end_rank": 1475,
+    "rank_frontier_exhausted": false
+  }
+}
