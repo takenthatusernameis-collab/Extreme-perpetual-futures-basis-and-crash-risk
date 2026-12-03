@@ -1,0 +1,210 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V58",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-03T10:08:41.000Z",
+  "task_activation": 3521,
+  "purpose": "Advance rank frontier discovery batch (ranks 1451-1475) after documented cooldown since v57 (v57 retrieval 2026-12-01T10:17:48Z; cooldown ~3.5h; current retrieval past deadline). Discovery-only; NOT PIT membership/rank.",
+  "prior_artifact": {
+    "path": "universe_frontier_advance_v57.json",
+    "sha256_raw_bytes": "08017231340b5e7493e63260fff90e2fbc7480ebd16de7d08ab37489c97a44d1",
+    "sha256_compact_content": "282652cdf2f1edace11fd8f21d1775b312a7b263cf8c557bb26f882df8af1163",
+    "discovered_id_count_v57": 1263,
+    "top_rank_covered_v57": 1450,
+    "next_batch_start_rank_v57": 1451
+  },
+  "source": {
+    "name": "CoinPaprika public API",
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-03T10:08:41.000Z",
+    "response_sha256": "cd63a318b46a329becdb2975964b2667f8a98a1c158a8355da78e9cf7e68ec2b",
+    "total_items_in_response": 62926,
+    "ranked_items_in_response": 13309,
+    "note": "Current market-cap ranking for candidate discovery only; NOT historical PIT membership/rank. /v1/coins items carry an integer rank field but the response is not pre-sorted by rank; items were sorted by rank before window selection. Raw response not stored in-repo; only its checksum is recorded. Fresh retrieval at activation 3521, past the ~3.5h cooldown since v57 retrieval at 2026-12-01T10:17:48Z. Source observation: ranked_items_in_response (rank>=1) = 13309 at this retrieval vs 11267 at v57; total_items_in_response = 62926 (v57: 62880). Rank window 1451-1475 was fully populated (25/25) so the batch is complete; the ranked-count change is recorded as a source-behavior observation, not a gap."
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1451,
+      1475
+    ],
+    "known_ids_before_dedup": 1263,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 18,
+    "duplicates_skipped_count": 7,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "Set-difference deduplication by stable CoinPaprika asset id against the reconstructed v1-v57 observed-id union = 1263 known ids (25-id universe_frontier.json master frontier plus all v1-v57 delta entries). Current ranks used for discovery ordering only; status rank_unverified_discovery_only.",
+  "candidates_discovered_delta": [
+    {
+      "id": "a8-ancient8",
+      "rank": 1453,
+      "name": "Ancient8",
+      "symbol": "A8",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "swell-swell-network",
+      "rank": 1454,
+      "name": "Swell Network",
+      "symbol": "SWELL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "soex-soex",
+      "rank": 1457,
+      "name": "SOEX",
+      "symbol": "SOEX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pxp-pointpay",
+      "rank": 1458,
+      "name": "PointPay",
+      "symbol": "PXP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vert-vertus",
+      "rank": 1459,
+      "name": "Vertus",
+      "symbol": "VERT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vader-vaderai-by-virtuals",
+      "rank": 1460,
+      "name": "VaderAI by Virtuals",
+      "symbol": "VADER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tybg-base-god",
+      "rank": 1461,
+      "name": "Base God",
+      "symbol": "TYBG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "public-publicai",
+      "rank": 1462,
+      "name": "PublicAI",
+      "symbol": "PUBLIC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "may-mayflower-ai",
+      "rank": 1465,
+      "name": "Mayflower AI",
+      "symbol": "MAY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rfrm-reform-dao7448",
+      "rank": 1466,
+      "name": "Reform DAO",
+      "symbol": "RFRM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "jagent-jagent",
+      "rank": 1467,
+      "name": "JAGENT",
+      "symbol": "JAGENT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "btcp-bitcoin-pro",
+      "rank": 1468,
+      "name": "Bitcoin Pro",
+      "symbol": "BTCP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shib-shiba-on-base",
+      "rank": 1469,
+      "name": "SHIBA ON BASE",
+      "symbol": "SHIB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "okloon-oklo-tokenized-stock-ondo",
+      "rank": 1470,
+      "name": "Oklo Tokenized Stock (Ondo)",
+      "symbol": "OKLOON",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pirate-piratecash",
+      "rank": 1471,
+      "name": "PirateCash",
+      "symbol": "PIRATE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "react-reactive-network",
+      "rank": 1473,
+      "name": "Reactive Network",
+      "symbol": "REACT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vcg-vcgamers",
+      "rank": 1474,
+      "name": "VCGamers",
+      "symbol": "VCG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lto-lto-network",
+      "rank": 1475,
+      "name": "LTO Network",
+      "symbol": "LTO",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "coinx-coinbase-tokenized-stock-xstock",
+      "rank": 1451,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dmc-delorean",
+      "rank": 1452,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "propc-propchain",
+      "rank": 1455,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "otk-octokn",
+      "rank": 1456,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "x33-shadow-liquid-staking-token",
+      "rank": 1463,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "hehe7-hehe",
+      "rank": 1464,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "whitewhale-the-white-whale",
+      "rank": 1472,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1281,
+    "top_rank_covered": 1475,
+    "next_batch_start_rank": 1476,
+    "next_batch_end_rank": 1500,
+    "rank_frontier_exhausted": false
+  }
+}
