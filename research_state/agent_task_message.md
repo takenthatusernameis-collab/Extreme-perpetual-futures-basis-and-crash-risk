@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 3537
+# Agent task message (EBCR-001) — activation 3538
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 3536 (NO-OP; clock gate not met) → activation 3537.
+- `research_state/agent_handoff.md` — activation 3537 (NO-OP; clock gate not met) → activation 3538.
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -20,7 +20,7 @@ git diff --check                             # expect exit 0
 sha256sum research_state/universe_frontier_advance_v59.json   # expect 562dee41f79ebe2baaeba56ab531a24d33738d1bf27b11f3febd8085c53d163c
 ```
 
-## Objective (activation 3537), priority order
+## Objective (activation 3538), priority order
 - **(a) Frontier advance v60 — ranks 1501–1525** — ONLY if now ≥ ≈2026-12-04T10:38:33Z. Follow the v59 procedure: fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v59 observed-id union = 1287 known ids), write `research_state/universe_frontier_advance_v60.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V60`, status `rank_unverified_discovery_only`. Cursor → `discovered_id_count`, `top_rank_covered` 1525, next batch 1526–1550. Record both hashes externally in the handoff; do not store self-referential hash fields. Note: at v59 the source reported `ranked_items_in_response` (rank≥1) = 13,121 vs 13,309 at v58 (total 62,967); re-check and record the ranked count each retrieval.
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
 - **(c)** NO-OP per the clock gate above.
@@ -45,7 +45,7 @@ python3 -m venv .venv && .venv/bin/python -m pip install -q pytest              
 git diff --check
 ```
 
-## Verified baseline (activation 3536, 2026-12-04T07:19:28Z)
+## Verified baseline (activation 3537, 2026-12-04T07:20:29Z)
 - Clock: v59 delivered (activation 3529); v60 gate ≈2026-12-04T10:38:33Z.
 - State: config `753d9357…`; git status clean (no output); git diff --check exit 0; frontier v59 sha256 `562dee41f79ebe2baaeba56ab531a24d33738d1bf27b11f3febd8085c53d163c`; v60 absent (expected).
 - Frontier v59: cursor `discovered_id_count` 1287, `top_rank_covered` 1500, next batch 1501–1525, `rank_frontier_exhausted` false; source `https://api.coinpaprika.com/v1/coins`, 62,967 total / 13,121 ranked (rank ≥ 1) at this retrieval; window 1476–1500 fully populated (25/25), 6 net-new, 19 duplicates skipped.
