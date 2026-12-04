@@ -1,0 +1,220 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V60",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-04T15:54:08.633Z",
+  "task_activation": 3538,
+  "purpose": "Advance rank frontier discovery batch (ranks 1501-1525) after documented cooldown since v59 (v59 retrieval 2026-12-04T07:08:33Z; cooldown ~3.5h; current retrieval past deadline). Discovery-only; NOT PIT membership/rank.",
+  "prior_artifact": {
+    "path": "universe_frontier_advance_v59.json",
+    "sha256_raw_bytes": "562dee41f79ebe2baaeba56ab531a24d33738d1bf27b11f3febd8085c53d163c",
+    "sha256_compact_content": "282652cdf2f1edace11fd8f21d1775b312a7b263cf8c557bb26f882df8af1163",
+    "discovered_id_count_v59": 1287,
+    "top_rank_covered_v59": 1500,
+    "next_batch_start_rank_v59": 1501
+  },
+  "source": {
+    "name": "CoinPaprika public API",
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-04T15:54:08.633Z",
+    "response_sha256": "bbdfbedbbe01cf3cd4b6c5c4a56091242037e74a86375ab68b1d18752378b44a",
+    "total_items_in_response": 62981,
+    "ranked_items_in_response": 12348,
+    "note": "Current market-cap ranking for candidate discovery only; NOT historical PIT membership/rank. /v1/coins items carry an integer rank field but the response is not pre-sorted by rank; items were sorted by rank before window selection. Raw response not stored in-repo; only its checksum is recorded. Fresh retrieval at activation 3538, past the ~3.5h cooldown since v59 retrieval at 2026-12-04T07:08:33Z. Source observation: ranked_items_in_response (rank>=1) = 12348 at this retrieval vs 13121 at v59; total_items_in_response = 62981 (v59: 62967). Rank window 1501-1525 was fully populated (25/25) so the batch is complete; the ranked-count change is recorded as a source-behavior observation, not a gap."
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1501,
+      1525
+    ],
+    "known_ids_before_dedup": 1287,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 23,
+    "duplicates_skipped_count": 2,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "Set-difference deduplication by stable CoinPaprika asset id against the reconstructed v1-v59 observed-id union = 1287 known ids (25-id universe_frontier.json master frontier plus all v1-v59 delta entries). Current ranks used for discovery ordering only; status rank_unverified_discovery_only.",
+  "candidates_discovered_delta": [
+    {
+      "id": "lobo-lobothewolfpup-runes",
+      "rank": 1501,
+      "name": "LOBO•THE•WOLF•PUP (Runes)",
+      "symbol": "LOBO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hint-hive-intelligence",
+      "rank": 1502,
+      "name": "Hive Intelligence",
+      "symbol": "HINT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wmc-wrapped-mistcoin",
+      "rank": 1503,
+      "name": "Wrapped MistCoin",
+      "symbol": "WMC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "abyss-the-abyss",
+      "rank": 1505,
+      "name": "Abyss Token",
+      "symbol": "ABYSS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mochi3-mochi",
+      "rank": 1506,
+      "name": "Mochi",
+      "symbol": "MOCHI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "berry-strawberry-ai",
+      "rank": 1507,
+      "name": "Strawberry AI",
+      "symbol": "BERRY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vitarna-vitarna",
+      "rank": 1508,
+      "name": "VitaRNA",
+      "symbol": "VITARNA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "trencher-trencher",
+      "rank": 1509,
+      "name": "trencher",
+      "symbol": "TRENCHER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nap-napoli-fan-token",
+      "rank": 1510,
+      "name": "Napoli Fan Token",
+      "symbol": "NAP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "trcl-treecle",
+      "rank": 1511,
+      "name": "Treecle",
+      "symbol": "TRCL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rpc-ripio-coin",
+      "rank": 1512,
+      "name": "Ripio Coin",
+      "symbol": "RPC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "md-market-dominance",
+      "rank": 1513,
+      "name": "Market Dominance",
+      "symbol": "MD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gog-guild-of-guardians",
+      "rank": 1514,
+      "name": "Guild of Guardians",
+      "symbol": "GOG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sca-scallop",
+      "rank": 1515,
+      "name": "Scallop",
+      "symbol": "SCA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rion-hyperion",
+      "rank": 1516,
+      "name": "Hyperion",
+      "symbol": "RION",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "broccoli-broccoli-broccolibnborg",
+      "rank": 1517,
+      "name": "Broccoli (broccolibnb.org)",
+      "symbol": "BROCCOLI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lky-luckycoin",
+      "rank": 1518,
+      "name": "Luckycoin",
+      "symbol": "LKY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "guac-guacamole",
+      "rank": 1519,
+      "name": "Guacamole",
+      "symbol": "GUAC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lmao-lmao-1",
+      "rank": 1520,
+      "name": "LMAO!",
+      "symbol": "LMAO!",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "chillhouse-chill-house",
+      "rank": 1521,
+      "name": "Chill House",
+      "symbol": "CHILLHOUSE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "base-base-exchange-token",
+      "rank": 1523,
+      "name": "BASE Exchange Token",
+      "symbol": "BASE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "roko-roko",
+      "rank": 1524,
+      "name": "ROKO",
+      "symbol": "ROKO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "agc-agentic-coin",
+      "rank": 1525,
+      "name": "Agentic Coin",
+      "symbol": "AGC",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "shroom-mushroom",
+      "rank": 1504,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "whitewhale-the-white-whale",
+      "rank": 1522,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1310,
+    "top_rank_covered": 1525,
+    "next_batch_start_rank": 1526,
+    "next_batch_end_rank": 1550,
+    "rank_frontier_exhausted": false
+  }
+}
