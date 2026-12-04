@@ -1,0 +1,186 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V59",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-04T07:08:48.491073Z",
+  "task_activation": 3503,
+  "purpose": "Advance rank frontier discovery batch (ranks 1476-1500) after documented cooldown since v58 (v58 retrieval 2026-11-30T08:56:32Z; cooldown ~3.5h; current retrieval past deadline). Discovery-only; NOT PIT membership/rank.",
+  "prior_artifact": {
+    "path": "universe_frontier_advance_v58.json",
+    "sha256_raw_bytes": "50fdbfbd8bb04937e6b72d90f9e5ea708e1a4e6628cffbce04a4fec8fa568310",
+    "sha256_compact_content": "21d1254c7112e505f29b9c1b57d0fb588142d3c5e6b458ba6e86ef98bc11393a",
+    "discovered_id_count_v58": 1281,
+    "top_rank_covered_v58": 1475,
+    "next_batch_start_rank_v58": 1476
+  },
+  "source": {
+    "name": "CoinPaprika public API",
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-04T07:08:48.491073Z",
+    "response_sha256": "1f336a12531585bd0e1fd8d6cf33963216d367fd62f80f541322970eff2050d8",
+    "total_items_in_response": 62967,
+    "ranked_items_in_response": 13121,
+    "note": "Current market-cap ranking for candidate discovery only; NOT historical PIT membership/rank. /v1/coins items carry an integer rank field but the response is not pre-sorted by rank; items were sorted by rank before window selection. Raw response not stored in-repo; only its checksum is recorded. Fresh retrieval at activation 3503, past the ~3.5h cooldown since v58 retrieval at 2026-11-30T08:56:32Z. Source observation: ranked_items_in_response (rank>=1) = 13121 at this retrieval vs 10779 at v58; total_items_in_response = 62967 (v58: 62834). Rank window 1476-1500 was fully populated (25/25) so the batch is complete; the ranked-count change is recorded as a source-behavior observation, not a gap."
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1476,
+      1500
+    ],
+    "known_ids_before_dedup": 1281,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 6,
+    "duplicates_skipped_count": 19,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "Set-difference deduplication by stable CoinPaprika asset id against the reconstructed v1-v58 observed-id union = 1281 known ids (25-id universe_frontier.json master frontier plus all v1-v58 delta entries). Current ranks used for discovery ordering only; status rank_unverified_discovery_only.",
+  "candidates_discovered_delta": [
+    {
+      "id": "sigma-sigmadotmoney",
+      "rank": 1479,
+      "name": "SigmaDotMoney",
+      "symbol": "SIGMA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rxd-radiant",
+      "rank": 1480,
+      "name": "Radiant",
+      "symbol": "RXD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "titn-thorwallet",
+      "rank": 1483,
+      "name": "THORWallet",
+      "symbol": "TITN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lords-lords",
+      "rank": 1486,
+      "name": "LORDS",
+      "symbol": "LORDS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cream-cream",
+      "rank": 1490,
+      "name": "CREAM",
+      "symbol": "CREAM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "zeus-pepes-dog",
+      "rank": 1500,
+      "name": "Pepes Dog",
+      "symbol": "ZEUS",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "tava-altava",
+      "rank": 1476,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "lot-league-of-traders",
+      "rank": 1477,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "soul-phantasma",
+      "rank": 1478,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "x33-shadow-liquid-staking-token",
+      "rank": 1481,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "propc-propchain",
+      "rank": 1482,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "jagent-jagent",
+      "rank": 1484,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mery-mistery-on-cro",
+      "rank": 1485,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "pepu-pepe-unchained-new",
+      "rank": 1487,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "public-publicai",
+      "rank": 1488,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "coinx-coinbase-tokenized-stock-xstock",
+      "rank": 1489,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "otk-octokn",
+      "rank": 1491,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "pxp-pointpay",
+      "rank": 1492,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "a8-ancient8",
+      "rank": 1493,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dogegf-dogegf",
+      "rank": 1494,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "shib-shiba-on-base",
+      "rank": 1495,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "hehe7-hehe",
+      "rank": 1496,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "tybg-base-god",
+      "rank": 1497,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dmc-delorean",
+      "rank": 1498,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "vert-vertus",
+      "rank": 1499,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1287,
+    "top_rank_covered": 1500,
+    "next_batch_start_rank": 1426,
+    "next_batch_end_rank": 1450,
+    "rank_frontier_exhausted": false
+  }
+}
