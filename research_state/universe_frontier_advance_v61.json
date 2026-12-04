@@ -1,0 +1,204 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V61",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-04T22:51:49.211747Z",
+  "task_activation": 3546,
+  "purpose": "Advance rank frontier discovery batch (ranks 1526-1550) after documented cooldown since v60 (v60 retrieval 2026-12-04T15:54:08Z; cooldown ~3.5h; current retrieval past deadline). Discovery-only; NOT PIT membership/rank.",
+  "prior_artifact": {
+    "path": "universe_frontier_advance_v60.json",
+    "sha256_raw_bytes": "8da97394db13b184c00e80435d0504866acb6994daf85cbb9e1706f8581ed1c6",
+    "sha256_compact_content": "d009d28aeccf49cecc51d0673b6f4ae96dd7d62310f8610217cc8566fd153136",
+    "discovered_id_count_v60": 1310,
+    "top_rank_covered_v60": 1525,
+    "next_batch_start_rank_v60": 1526
+  },
+  "source": {
+    "name": "CoinPaprika public API",
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-04T22:51:49.211747Z",
+    "response_sha256": "f68c0241aaef7d4e03505b119b0b835e1d67ecb248a7b87f4100cb6a374376c4",
+    "total_items_in_response": 62993,
+    "ranked_items_in_response": 13463,
+    "note": "Current market-cap ranking for candidate discovery only; NOT historical PIT membership/rank. /v1/coins items carry an integer rank field but the response is not pre-sorted by rank; items were sorted by rank before window selection. Raw response not stored in-repo; only its checksum is recorded. Fresh retrieval at activation 3546, past the ~3.5h cooldown since v60 retrieval at 2026-12-04T15:54:08Z. Source observation: ranked_items_in_response (rank>=1) = 13463 at this retrieval vs 12348 at v60; total_items_in_response = 62993 (v60: 62981). Rank window 1526-1550 was fully populated (25/25) so the batch is complete; the ranked-count change is recorded as a source-behavior observation, not a gap."
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1526,
+      1550
+    ],
+    "known_ids_before_dedup": 1310,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 15,
+    "duplicates_skipped_count": 10,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "Set-difference deduplication by stable CoinPaprika asset id against the reconstructed v1-v60 observed-id union = 1310 known ids (25-id universe_frontier.json master frontier plus all v1-v60 delta entries). Current ranks used for discovery ordering only; status rank_unverified_discovery_only.",
+  "candidates_discovered_delta": [
+    {
+      "id": "chatoshi-chatoshi",
+      "rank": 1529,
+      "name": "ChAtoshI",
+      "symbol": "CHATOSHI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xel-xelis",
+      "rank": 1531,
+      "name": "XELIS",
+      "symbol": "XEL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bnc-bitfrost",
+      "rank": 1533,
+      "name": "Bitfrost",
+      "symbol": "BNC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mazze-mazze",
+      "rank": 1537,
+      "name": "Mazze",
+      "symbol": "MAZZE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sa-superalgos",
+      "rank": 1538,
+      "name": "Saito",
+      "symbol": "SAITO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shadow-shadow",
+      "rank": 1539,
+      "name": "Shadow",
+      "symbol": "SHADOW",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "btx-bitcore",
+      "rank": 1540,
+      "name": "Bitcore",
+      "symbol": "BTX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wigl-wigl",
+      "rank": 1541,
+      "name": "Wigl",
+      "symbol": "WIGL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "revo-revomon",
+      "rank": 1542,
+      "name": "Revomon",
+      "symbol": "REVO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "skop-skull-of-pepe-token",
+      "rank": 1543,
+      "name": "Skull of Pepe Token",
+      "symbol": "SKOP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rdnt-radiant-capital",
+      "rank": 1544,
+      "name": "Radiant Capital",
+      "symbol": "RDNT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kilo-kiloex",
+      "rank": 1546,
+      "name": "KiloEx",
+      "symbol": "KILO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shy-shytoshi-kusama",
+      "rank": 1548,
+      "name": "Shytoshi Kusama",
+      "symbol": "SHY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ir-infrared",
+      "rank": 1549,
+      "name": "Infrared",
+      "symbol": "IR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "man-matrix-ai-network",
+      "rank": 1550,
+      "name": "Matrix AI Network",
+      "symbol": "MAN",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "trencher-trencher",
+      "rank": 1526,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "azero-aleph-zero",
+      "rank": 1527,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "roko-roko",
+      "rank": 1528,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "broccoli-broccoli-broccolibnborg",
+      "rank": 1530,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "drgn-dragonchain",
+      "rank": 1532,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "chillhouse-chill-house",
+      "rank": 1534,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "whitewhale-the-white-whale",
+      "rank": 1535,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "wmc-wrapped-mistcoin",
+      "rank": 1536,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "lmao-lmao-1",
+      "rank": 1545,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "honey-hivemapper",
+      "rank": 1547,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1325,
+    "top_rank_covered": 1550,
+    "next_batch_start_rank": 1551,
+    "next_batch_end_rank": 1575,
+    "rank_frontier_exhausted": false
+  }
+}
