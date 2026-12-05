@@ -1701,3 +1701,10 @@ Report only verified findings. Do not commit unless explicitly asked.
 - Cheap checks verified: `date -u` = 2026-12-05T13:01:52Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status` clean (no output); `git diff --check` exit 0; frontier v63 sha256 `6e6cb01e4bf67fae9cbf83a8d4c6cf11393a8e0ff28eb5f35e081f0b5d89e47b` matches; v64 artifact absent (expected).
 - State unchanged since activation 3577. No frozen edit, no commit. Do not commit unless explicitly asked.
 - Activation 3579 pending: same clock gate; re-check at/after ≈2026-12-05T16:16:38Z (v63 retrieval 2026-12-05T12:46:38Z; cooldown ≈3.5 h) for frontier advance v64 (ranks 1601–1625), next batch 1626–1650 after v64.
+
+## Activation 3579 completion record (2026-12-05T20:56:58Z)
+- Frontier advance v64 (ranks 1601–1625) executed. CoinPaprika `/v1/coins` fresh retrieval, HTTP 200. response_sha256 `d593f6e4a160382142a82f9c2fc3557c3a5b39eb960d4a1b42d35b4e6bd394df`; total_items_in_response 62993; ranked_items_in_response 15047 (source-behavior change from 14,869 at v63, recorded). Known-id union reconstructed v1–v63 = 1345 ids. Window 1601–1625 fully populated 25/25; net_new_candidates 10; duplicates_skipped_count 15; symbol_collisions 0.
+- Artifact written: `research_state/universe_frontier_advance_v64.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V64`, status `rank_unverified_discovery_only`. V64 artifact sha256 `e8555960004380f4ea886f735ee5edb8b42d8c00ba958ed16754ea28049e36ca`.
+- Cursor advanced: `discovered_id_count` 1355, `top_rank_covered` 1625, next batch 1626–1650, `rank_frontier_exhausted` false.
+- Cheap checks passed: config sha256 `753d9357…`; git diff --check exit 0; frontier v63 sha256 `6e6cb01e4b…89e47b` matches.
+- State unchanged otherwise (no frozen edit). No commit unless explicitly asked.

@@ -1,0 +1,193 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V64",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-05T20:57:13.955Z",
+  "task_activation": 3579,
+  "purpose": "Advance rank frontier discovery batch (ranks 1601-1625) after documented cooldown since v63 (v63 retrieval 2026-12-05T12:46:38Z; cooldown ~3.5h; current retrieval past deadline). Discovery-only; NOT PIT membership/rank.",
+  "prior_artifact": {
+    "path": "universe_frontier_advance_v63.json",
+    "sha256_raw_bytes": "6e6cb01e4bf67fae9cbf83a8d4c6cf11393a8e0ff28eb5f35e081f0b5d89e47b",
+    "discovered_id_count_v63": 1345,
+    "top_rank_covered_v63": 1600,
+    "next_batch_start_rank_v63": 1601
+  },
+  "source": {
+    "name": "CoinPaprika public API",
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-05T20:57:13.955Z",
+    "response_sha256": "d593f6e4a160382142a82f9c2fc3557c3a5b39eb960d4a1b42d35b4e6bd394df",
+    "total_items_in_response": 62993,
+    "ranked_items_in_response": 15047,
+    "note": "Current market-cap ranking for candidate discovery only; NOT historical PIT membership/rank. /v1/coins items carry an integer rank field but the response is not pre-sorted by rank; items were sorted by rank before window selection. Raw response not stored in-repo; only its checksum is recorded. Fresh retrieval at activation 3579, past the ~3.5h cooldown since v63 retrieval at 2026-12-05T12:46:38Z. Source observation: ranked_items_in_response (rank>=1) = 15047 at this retrieval vs 14869 at v63; total_items_in_response = 62993 (v63: 62993). Rank window 1601-1625 was fully populated (25/25) so the batch is complete."
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1601,
+      1625
+    ],
+    "known_ids_before_dedup": 1345,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 10,
+    "duplicates_skipped_count": 15,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "Set-difference deduplication by stable CoinPaprika asset id against the reconstructed v1-v63 observed-id union = 1345 known ids (25-id universe_frontier.json master frontier plus all v1-v63 delta entries). Current ranks used for discovery ordering only; status rank_unverified_discovery_only.",
+  "candidates_discovered_delta": [
+    {
+      "id": "polymarket-polymarket-prestocks",
+      "rank": 1606,
+      "name": "Polymarket PreStocks",
+      "symbol": "POLYMARKET",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wchi-wrapped-chi",
+      "rank": 1607,
+      "name": "Wrapped CHI",
+      "symbol": "WCHI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mcdon-mcdonalds-tokenized-stock-ondo",
+      "rank": 1617,
+      "name": "McDonald's Tokenized Stock (Ondo)",
+      "symbol": "MCDON",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ichi-ichi",
+      "rank": 1618,
+      "name": "ICHI",
+      "symbol": "ICHI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "eefi-elastic-finance",
+      "rank": 1620,
+      "name": "Elastic Finance",
+      "symbol": "EEFI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "area-areon-network",
+      "rank": 1621,
+      "name": "Areon Network",
+      "symbol": "AREA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "circle-burning-circle",
+      "rank": 1622,
+      "name": "Burning Circle",
+      "symbol": "CIRCLE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xiuxian-xiuxian",
+      "rank": 1623,
+      "name": "\u4fee\u4ed9 (XiuXian)",
+      "symbol": "\u4fee\u4ed9",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bad-bad-idea-ai",
+      "rank": 1624,
+      "name": "Bad Idea AI",
+      "symbol": "BAD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "upt-uprock",
+      "rank": 1625,
+      "name": "UPROCK",
+      "symbol": "UPT",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "vibestr-vibestrategy",
+      "rank": 1601,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mazze-mazze",
+      "rank": 1602,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "val-store-of-value",
+      "rank": 1603,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "kilo-kiloex",
+      "rank": 1604,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mini1-mini",
+      "rank": 1605,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "agc-agentic-coin",
+      "rank": 1608,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "fck925-fck925",
+      "rank": 1609,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "xna-neurai",
+      "rank": 1610,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "fwc-qatar-2022-token",
+      "rank": 1611,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "rizzmas-rizzmas",
+      "rank": 1612,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "jdon-jdcom-tokenized-stock-ondo",
+      "rank": 1613,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "skop-skull-of-pepe-token",
+      "rank": 1614,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "xel-xelis",
+      "rank": 1615,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "boss-boss",
+      "rank": 1616,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "hacd-hacash-diamond",
+      "rank": 1619,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1355,
+    "top_rank_covered": 1625,
+    "next_batch_start_rank": 1626,
+    "next_batch_end_rank": 1650,
+    "rank_frontier_exhausted": false
+  }
+}

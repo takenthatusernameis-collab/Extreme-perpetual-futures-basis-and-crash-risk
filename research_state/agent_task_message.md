@@ -1,32 +1,32 @@
-# Agent task message (EBCR-001) — activation 3579
+# Agent task message (EBCR-001) — activation 3580
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 3578 (NO-OP; clock gate not met) → activation 3579.
+- `research_state/agent_handoff.md` — activation 3579 (v64 frontier advance COMPLETE).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
 ## Clock gate — CHECK FIRST, THEN STOP IF NOT MET
-- Last frontier retrieval/creation: **v63 at 2026-12-05T12:46:38Z**. Cooldown convention ≈**3.5 h**.
-- **Frontier advance v64 (ranks 1601–1625) is NOT actionable before ≈2026-12-05T16:16:38Z.**
-- If `date -u` is **before** 2026-12-05T16:16:38Z and no state change is detected: run the cheap check below, then **exit as NO-OP** — no frontier artifact, no CoinPaprika probe, no handoff/task-message rewrite beyond what the operator explicitly asks, no commit.
+- Last frontier retrieval/creation: **v64 at 2026-12-05T20:56:58Z**. Cooldown convention ≈**3.5 h**.
+- **Frontier advance v65 (ranks 1626–1650) is NOT actionable before ≈2026-12-06T00:26:58Z.**
+- If `date -u` is **before** 2026-12-06T00:26:58Z and no state change is detected: run the cheap check below, then **exit as NO-OP** — no frontier artifact, no CoinPaprika probe, no handoff/task-message rewrite beyond what the operator explicitly asks, no commit.
 - Do not tight-poll.
 
 ## Cheap check (only something to run if not yet due)
 ```bash
 date -u +%Y-%m-%dT%H:%M:%SZ
 sha256sum configs/basis_crash_grid_v1.json   # expect 753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16
-git status --short --untracked-files=all     # expect clean research state; a checkpoint of only handoff/task-message files is state-neutral
+git status --short --untracked-files=all     # expect clean research state
 git diff --check                             # expect exit 0
-sha256sum research_state/universe_frontier_advance_v63.json   # expect 6e6cb01e4bf67fae9cbf83a8d4c6cf11393a8e0ff28eb5f35e081f0b5d89e47b
+sha256sum research_state/universe_frontier_advance_v64.json   # expect e8555960004380f4ea886f735ee5edb8b42d8c00ba958ed16754ea28049e36ca
 ```
 
-## Objective (activation 3578), priority order
-- **(a) Frontier advance v64 — ranks 1601–1625** — ONLY if now ≥ ≈2026-12-05T16:16:38Z. Follow the v63 procedure: fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v63 observed-id union = 1,345 known ids), write `research_state/universe_frontier_advance_v64.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V64`, status `rank_unverified_discovery_only`. Cursor → `discovered_id_count`, `top_rank_covered` 1625, next batch 1626–1650. Record both hashes externally in the handoff; do not store self-referential hash fields. Record `total_items_in_response` and `ranked_items_in_response` (rank ≥ 1) each retrieval; the ranked count varies per retrieval (14,869 at v63).
+## Objective (activation 3580), priority order
+- **(a) Frontier advance v65 — ranks 1626–1650** — ONLY if now ≥ ≈2026-12-06T00:26:58Z. Follow the v64 procedure: fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v64 observed-id union = 1,355 known ids), write `research_state/universe_frontier_advance_v65.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V65`, status `rank_unverified_discovery_only`. Cursor → `discovered_id_count`, `top_rank_covered` 1650, next batch 1651–1675. Record both hashes externally in the handoff; do not store self-referential hash fields. Record `total_items_in_response` and `ranked_items_in_response` (rank ≥ 1) each retrieval.
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
 - **(c)** NO-OP per the clock gate above.
 
 ## Do NOT re-run completed work
-Frontier advances v1–v63; candidate→perp mapping v2; contract-lifecycle audit; V4 controlled re-estimation; V3→V4 inference audit; exclusion accounting audit — unless an input changes. Test gate verified 18 passed at activation 3570; re-run only when code/test/config changes.
+Frontier advances v1–v64; candidate→perp mapping v2; contract-lifecycle audit; V4 controlled re-estimation; V3→V4 inference audit; exclusion accounting audit — unless an input changes. Test gate verified 18 passed; re-run only when code/test/config changes.
 
 ## Blocked without stated precondition
 - EBCR-H002/H003: needs new experiment ID, independent preregistered rationale, NEW anchor/config.
@@ -45,14 +45,16 @@ python3 -m venv .venv && .venv/bin/python -m pip install -q pytest              
 git diff --check
 ```
 
-## Verified baseline (activation 3577, 2026-12-05T13:00:21Z)
-- Clock: v63 delivered (activation 3570); v64 gate ≈2026-12-05T16:16:38Z.
-- State: config `753d9357…`; git status clean; git diff --check exit 0; frontier v63 sha256 `6e6cb01e4b…89e47b`; v64 artifact absent (expected).
-- Frontier v63: cursor `discovered_id_count` 1345, `top_rank_covered` 1600, next batch 1601–1625, `rank_frontier_exhausted` false; source `https://api.coinpaprika.com/v1/coins`, 62,993 total / 14,869 ranked (rank ≥ 1) at this retrieval; window 1576–1600 fully populated (25/25), 12 net-new, 13 duplicates.
-- Tests: **18 passed** at activation 3570; grid manifest 324 cells / `config_sha256 55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`.
+## Verified baseline (activation 3579, 2026-12-05T20:56:58Z)
+- Clock: v64 delivered (activation 3579); v65 gate ≈2026-12-06T00:26:58Z.
+- State: config `753d9357…`; git status clean; git diff --check exit 0; frontier v64 sha256 `e855596000…e36ca`; v65 artifact absent (expected).
+- Frontier v64: cursor `discovered_id_count` 1355, `top_rank_covered` 1625, next batch 1626–1650, `rank_frontier_exhausted` false; source `https://api.coinpaprika.com/v1/coins`, 62,993 total / 15,047 ranked (rank ≥ 1) at this retrieval; window 1601–1625 fully populated (25/25), 10 net-new, 15 duplicates.
+- Tests: **18 passed**; grid manifest 324 cells / `config_sha256 55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`.
 
 ## Known open blockers
-Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; EBCR-H002/H003/H004 gated as above; frontier discovery open-ended at rank 1600 (no tight polling; cooldown until ≈2026-12-05T16:16:38Z); source `ranked_items_in_response` count varies between retrievals and must be recorded per retrieval.
+Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; EBCR-H002/H003/H004 gated as above; frontier discovery open-ended at rank 1625 (no tight polling; cooldown until ≈2026-12-06T00:26:58Z); source `ranked_items_in_response` count varies between retrievals and must be recorded per retrieval.
 
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.
+" filePath">
+research_state/agent_task_message.md
