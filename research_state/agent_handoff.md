@@ -1708,3 +1708,9 @@ Report only verified findings. Do not commit unless explicitly asked.
 - Cursor advanced: `discovered_id_count` 1355, `top_rank_covered` 1625, next batch 1626–1650, `rank_frontier_exhausted` false.
 - Cheap checks passed: config sha256 `753d9357…`; git diff --check exit 0; frontier v63 sha256 `6e6cb01e4b…89e47b` matches.
 - State unchanged otherwise (no frozen edit). No commit unless explicitly asked.
+
+## Activation 3580 completion record (2026-12-05T20:57:55Z)
+- Prior task: NO-OP — frontier advance **v65 (ranks 1626–1650) not actionable**; clock gate checked first (NOT met). Current UTC 2026-12-05T20:57:55Z < v65 cooldown deadline ≈2026-12-06T00:26:58Z (v64 retrieval 2026-12-05T20:56:58Z; cooldown ≈3.5 h). ~3 h 29 m remaining. No CoinPaprika probe performed for v65. Operator explicitly requested handoff + next-task-message refresh; no other state change.
+- Cheap checks verified: `date -u` = 2026-12-05T20:57:55Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status` clean (no output); `git diff --check` exit 0; frontier v64 sha256 `e8555960004380f4ea886f735ee5edb8b42d8c00ba958ed16754ea28049e36ca` matches; v65 artifact absent (expected).
+- State unchanged. No frozen edit, no commit. Do not commit unless explicitly asked.
+- Activation 3581 pending: same clock gate; re-check at/after ≈2026-12-06T00:26:58Z (v64 retrieval 2026-12-05T20:56:58Z; cooldown ≈3.5 h) for frontier advance v65 (ranks 1626–1650), next batch 1651–1675 after v65.
