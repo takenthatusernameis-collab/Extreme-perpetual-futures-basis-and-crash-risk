@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 3582
+# Agent task message (EBCR-001) — activation 3583
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 3581 (NO-OP; clock gate not met).
+- `research_state/agent_handoff.md` — activation 3582 (NO-OP; clock gate not met).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -15,12 +15,12 @@
 ```bash
 date -u +%Y-%m-%dT%H:%M:%SZ
 sha256sum configs/basis_crash_grid_v1.json   # expect 753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16
-git status --short --untracked-files=all     # expect clean research state
+git status --short --untracked-files=all     # expect clean research state; a checkpoint of only handoff/task-message files is state-neutral
 git diff --check                             # expect exit 0
 sha256sum research_state/universe_frontier_advance_v64.json   # expect e8555960004380f4ea886f735ee5edb8b42d8c00ba958ed16754ea28049e36ca
 ```
 
-## Objective (activation 3582), priority order
+## Objective (activation 3583), priority order
 - **(a) Frontier advance v65 — ranks 1626–1650** — ONLY if now ≥ ≈2026-12-06T00:26:58Z. Follow the v64 procedure: fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v64 observed-id union = 1,355 known ids), write `research_state/universe_frontier_advance_v65.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V65`, status `rank_unverified_discovery_only`. Cursor → `discovered_id_count`, `top_rank_covered` 1650, next batch 1651–1675. Record both hashes externally in the handoff; do not store self-referential hash fields. Record `total_items_in_response` and `ranked_items_in_response` (rank ≥ 1) each retrieval.
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
 - **(c)** NO-OP per the clock gate above.
@@ -45,8 +45,8 @@ python3 -m venv .venv && .venv/bin/python -m pip install -q pytest              
 git diff --check
 ```
 
-## Verified baseline (activation 3581, 2026-12-05T20:57:55Z)
-- Clock: v64 delivered (activation 3579); v65 gate ≈2026-12-06T00:26:58Z.
+## Verified baseline (activation 3582, 2026-12-05T21:00:15Z)
+- Clock: v64 delivered (activation 3579); v65 gate ≈2026-12-06T00:26:58Z. Gate NOT met at activation 3582 (current UTC 2026-12-05T21:00:15Z < deadline).
 - State: config `753d9357…`; git status clean; git diff --check exit 0; frontier v64 sha256 `e855596000…e36ca`; v65 artifact absent (expected).
 - Frontier v64: cursor `discovered_id_count` 1355, `top_rank_covered` 1625, next batch 1626–1650, `rank_frontier_exhausted` false; source `https://api.coinpaprika.com/v1/coins`, 62,993 total / 15,047 ranked (rank ≥ 1) at this retrieval; window 1601–1625 fully populated (25/25), 10 net-new, 15 duplicates.
 - Tests: **18 passed**; grid manifest 324 cells / `config_sha256 55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`.
