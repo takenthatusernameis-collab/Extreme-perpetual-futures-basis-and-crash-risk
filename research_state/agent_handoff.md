@@ -1650,3 +1650,12 @@ Report only verified findings. Do not commit unless explicitly asked.
 - Cheap checks verified: `date -u` = 2026-12-05T04:05:13Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status` clean; `git diff --check` exit 0; frontier v62 sha256 `f5158fbe2dc9d0e242f0b70827c02b3314bef5317bb14216caa4ef103991aa2d` matches; v63 artifact absent (expected).
 - State unchanged. No frozen edit, no commit. Do not commit unless explicitly asked.
 - Activation 3570 pending: same clock gate; re-check at/after ≈2026-12-05T07:23:54Z for frontier advance v63 (ranks 1576–1600), next batch 1601–1625 after v63.
+
+## Activation 3570 completion record (2026-12-05T12:46:38Z)
+- Prior task: NO-OP at activation 3569; clock gate checked first (NOT met then). Gate met at activation 3570: current UTC 2026-12-05T12:46:11Z ≥ v63 cooldown deadline ≈2026-12-05T07:23:54Z.
+- Frontier advance v63 (ranks 1576–1600) executed. CoinPaprika `/v1/coins` fresh retrieval at 2026-12-05T12:46:38.070578Z, HTTP 200. response_sha256 `b10ceabf7b0b59a4bb1c812e930c29867dd567619f5589cfc6ba6446c420e47f`; total_items_in_response 62993; ranked_items_in_response 14869 (source-behavior change from 14,501 at v62, recorded). Known-id union reconstructed v1–v62 = 1333 ids. Window 1576–1600 fully populated 25/25; net_new_candidates 12; duplicates_skipped_count 13; symbol_collisions 0.
+- Artifact written: `research_state/universe_frontier_advance_v63.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V63`, status `rank_unverified_discovery_only`. V63 artifact sha256 `6e6cb01e4bf67fae9cbf83a8d4c6cf11393a8e0ff28eb5f35e081f0b5d89e47b`; compact content sha256 `01d2f5fadba3b3b2d0589ddbf47700aa24f178fe807e617df9de53c27e35289b` (recorded externally here; not stored self-referentially in the artifact). Script: `scripts/advance_frontier_v63.py`.
+- Cursor advanced: `discovered_id_count` 1345, `top_rank_covered` 1600, next batch 1601–1625, `rank_frontier_exhausted` false.
+- Required checks passed: grid manifest 324 cells / config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; `.venv/bin/python -m pytest -q tests` 18 passed; `git diff --check` exit 0.
+- State unchanged otherwise (no frozen edit). No commit unless explicitly asked.
+- Activation 3571 pending: same clock gate; re-check at/after ≈2026-12-05T16:16:38Z (v63 retrieval 2026-12-05T12:46:38Z; cooldown ≈3.5 h) for frontier advance v64 (ranks 1601–1625), next batch 1626–1650 after v64.
