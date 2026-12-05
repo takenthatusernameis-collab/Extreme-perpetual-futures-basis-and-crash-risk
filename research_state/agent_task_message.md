@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 3566
+# Agent task message (EBCR-001) — activation 3567
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 3565 (NO-OP; clock gate not met) → activation 3566.
+- `research_state/agent_handoff.md` — activation 3566 (NO-OP; clock gate not met) → activation 3567.
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -45,7 +45,7 @@ python3 -m venv .venv && .venv/bin/python -m pip install -q pytest              
 git diff --check
 ```
 
-## Verified baseline (activation 3565, 2026-12-05T04:01:55Z)
+## Verified baseline (activation 3566, 2026-12-05T04:02:36Z)
 - Clock: v62 delivered (activation 3558); v63 gate ≈2026-12-05T07:23:54Z.
 - State: config `753d9357…`; git status clean; git diff --check exit 0; frontier v62 sha256 `f5158fbe2dc9…aa2d`; v63 absent (expected).
 - Frontier v62: cursor `discovered_id_count` 1333, `top_rank_covered` 1575, next batch 1576–1600, `rank_frontier_exhausted` false; source `https://api.coinpaprika.com/v1/coins`, 62,993 total / 14,501 ranked (rank ≥ 1) at this retrieval; window 1551–1575 fully populated (25/25), 8 net-new, 17 duplicates.
