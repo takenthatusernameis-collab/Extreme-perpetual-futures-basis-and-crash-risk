@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 3578
+# Agent task message (EBCR-001) — activation 3579
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 3577 (NO-OP; clock gate not met) → activation 3578.
+- `research_state/agent_handoff.md` — activation 3578 (NO-OP; clock gate not met) → activation 3579.
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
