@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 3571
+# Agent task message (EBCR-001) — activation 3572
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 3570 (frontier advance v63 COMPLETE) → activation 3571.
+- `research_state/agent_handoff.md` — activation 3571 (NO-OP; clock gate not met) → activation 3572.
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -20,7 +20,7 @@ git diff --check                             # expect exit 0
 sha256sum research_state/universe_frontier_advance_v63.json   # expect 6e6cb01e4bf67fae9cbf83a8d4c6cf11393a8e0ff28eb5f35e081f0b5d89e47b
 ```
 
-## Objective (activation 3571), priority order
+## Objective (activation 3572), priority order
 - **(a) Frontier advance v64 — ranks 1601–1625** — ONLY if now ≥ ≈2026-12-05T16:16:38Z. Follow the v63 procedure: fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v63 observed-id union = 1,345 known ids), write `research_state/universe_frontier_advance_v64.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V64`, status `rank_unverified_discovery_only`. Cursor → `discovered_id_count`, `top_rank_covered` 1625, next batch 1626–1650. Record both hashes externally in the handoff; do not store self-referential hash fields. Record `total_items_in_response` and `ranked_items_in_response` (rank ≥ 1) each retrieval; the ranked count varies per retrieval (14,869 at v63).
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
 - **(c)** NO-OP per the clock gate above.
@@ -56,3 +56,5 @@ Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not rep
 
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.
+EOF
+echo done
