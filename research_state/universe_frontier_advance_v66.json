@@ -1,0 +1,217 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V66",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-06T10:13:56Z",
+  "task_activation": 3600,
+  "purpose": "Advance rank frontier discovery batch (ranks 1651-1675) after documented cooldown since v65 (v65 retrieval 2026-12-06T02:03:53Z; cooldown ~3.5h; current retrieval past deadline). Discovery-only; NOT PIT membership/rank.",
+  "prior_artifact": {
+    "path": "universe_frontier_advance_v65.json",
+    "sha256_raw_bytes": "9842cd1729c7c3cb10a6736c3a107100e5e49854ccc8e6eeb95d5537a8cb5b65",
+    "discovered_id_count_v65": 1380,
+    "top_rank_covered_v65": 1650,
+    "next_batch_start_rank_v65": 1651
+  },
+  "source": {
+    "name": "CoinPaprika public API",
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-06T10:13:56Z",
+    "response_sha256": "b994f7f9961751b1265253d1b22691f4e308410ce45e7f88442e1f51fda3fd51",
+    "total_items_in_response": 62993,
+    "ranked_items_in_response": 13552,
+    "note": "Current market-cap ranking for candidate discovery only; NOT historical PIT membership/rank. Fresh retrieval past cooldown. ranked_items_in_response (rank>=1) = 13552 (v65: 14090); total_items_in_response = 62993 (v65: 62993). Rank window 1651-1675 fully populated (25/25)."
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1651,
+      1675
+    ],
+    "known_ids_before_dedup": 1357,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 23,
+    "duplicates_skipped_count": 2,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "Set-difference deduplication by stable CoinPaprika asset id against reconstructed v1-v65 observed-id union = 1357 known ids. Current ranks used for discovery ordering only; status rank_unverified_discovery_only.",
+  "candidates_discovered_delta": [
+    {
+      "id": "hmnd-humanode-token",
+      "rank": 1652,
+      "name": "Humanode Token",
+      "symbol": "HMND",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dpr-deeper-network",
+      "rank": 1653,
+      "name": "Deeper Network",
+      "symbol": "DPR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hope2-history-of-pepe",
+      "rank": 1655,
+      "name": "History of Pepe",
+      "symbol": "HOPE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "veil2-veil-token",
+      "rank": 1656,
+      "name": "Veil Token",
+      "symbol": "VEIL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ai16z-ai16z",
+      "rank": 1657,
+      "name": "ai16z",
+      "symbol": "AI16Z",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bitboard-bitboard",
+      "rank": 1658,
+      "name": "BitBoard",
+      "symbol": "BITBOARD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fio-fio-protocol",
+      "rank": 1659,
+      "name": "FIO Protocol",
+      "symbol": "FIO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gmrx-gaimin",
+      "rank": 1660,
+      "name": "Gaimin",
+      "symbol": "GMRX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mlc-my-lovely-coin",
+      "rank": 1661,
+      "name": "My Lovely Coin",
+      "symbol": "MLC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "maga-make-aliens-great-again",
+      "rank": 1662,
+      "name": "Make Aliens Great Again",
+      "symbol": "MAGA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "syl-xsl-labs",
+      "rank": 1663,
+      "name": "XSL Labs",
+      "symbol": "SYL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ai-any-inu",
+      "rank": 1664,
+      "name": "Any Inu",
+      "symbol": "AI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "senso-senso",
+      "rank": 1665,
+      "name": "SENSO",
+      "symbol": "SENSO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "1-ucan-fix-life-in1day",
+      "rank": 1666,
+      "name": "Ucan fix life in1day",
+      "symbol": "1",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "awr-all-will-retire",
+      "rank": 1667,
+      "name": "All Will Retire",
+      "symbol": "AWR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mubarakah-mubarakah",
+      "rank": 1668,
+      "name": "Mubarakah",
+      "symbol": "MUBARAKAH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "aura-aura-finance",
+      "rank": 1669,
+      "name": "Aura Finance",
+      "symbol": "AURA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "qrx-quiverx",
+      "rank": 1670,
+      "name": "QuiverX",
+      "symbol": "QRX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shic-shibacoin",
+      "rank": 1671,
+      "name": "Shibacoin",
+      "symbol": "SHIC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "robotmoney-robot-money",
+      "rank": 1672,
+      "name": "Robot Money",
+      "symbol": "ROBOTMONEY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "luce-luce",
+      "rank": 1673,
+      "name": "Luce",
+      "symbol": "LUCE ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mtd-minted",
+      "rank": 1674,
+      "name": "Minted",
+      "symbol": "MTD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kwan2-kwan-20",
+      "rank": 1675,
+      "name": "KWAN 2.0",
+      "symbol": "KWAN2",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "nrg-energi",
+      "rank": 1651
+    },
+    {
+      "id": "ast-airswap",
+      "rank": 1654
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1380,
+    "top_rank_covered": 1675,
+    "next_batch_start_rank": 1676,
+    "next_batch_end_rank": 1700,
+    "rank_frontier_exhausted": false
+  }
+}

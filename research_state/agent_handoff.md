@@ -1828,3 +1828,10 @@ Report only verified findings. Do not commit unless explicitly asked.
 - Cheap checks verified: `date -u` = 2026-12-06T02:17:38Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status` clean (no output); `git diff --check` exit 0; frontier v65 sha256 `9842cd1729c7c3cb10a6736c3a107100e5e49854ccc8e6eeb95d5537a8cb5b65` matches; v66 artifact absent (expected). v65 cursor re-confirmed: `discovered_id_count` 1380, `top_rank_covered` 1650, next batch 1651–1675, `rank_frontier_exhausted` false.
 - State unchanged. No frozen edit, no commit. Do not commit unless explicitly asked.
 - Activation 3600 pending: same clock gate; re-check at/after ≈2026-12-06T05:33:53Z (v65 retrieval 2026-12-06T02:03:53Z; cooldown ≈3.5 h) for frontier advance v66 (ranks 1651–1675), next batch 1676–1700 after v66.
+
+## Activation 3600 completion record (2026-12-06T10:13:29Z)
+- Frontier advance v66 (ranks 1651–1675) executed. CoinPaprika `/v1/coins` fresh retrieval at 2026-12-06T10:13:29Z, HTTP 200. response_sha256 `b994f7f9961751b1265253d1b22691f4e308410ce45e7f88442e1f51fda3fd51`; total_items_in_response 62993; ranked_items_in_response 13552. Known-id union reconstructed v1–v65 = 1357 ids. Window 1651–1675 fully populated 25/25; net_new_candidates 23; duplicates_skipped_count 2 (`nrg-energi` rank 1651, `ast-airswap` rank 1654); symbol_collisions 0.
+- Artifact written: `research_state/universe_frontier_advance_v66.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V66`, status `rank_unverified_discovery_only`. V66 artifact sha256 `3dd7626d519cbfc4e724a49daaa19be9a2e9660f4fb506c5957a1e8a08b4d65c`.
+- Cursor advanced: `discovered_id_count` 1380, `top_rank_covered` 1675, next batch 1676–1700, `rank_frontier_exhausted` false.
+- Required checks passed: grid manifest 324 cells / config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; pytest 18 passed; git diff --check exit 0.
+- State unchanged otherwise (no frozen edit). No commit unless explicitly asked.
