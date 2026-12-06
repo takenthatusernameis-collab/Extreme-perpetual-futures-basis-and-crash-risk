@@ -1766,3 +1766,11 @@ Report only verified findings. Do not commit unless explicitly asked.
 - Cheap checks verified: `date -u` = 2026-12-05T21:08:14Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status` clean (no output); `git diff --check` exit 0; frontier v64 sha256 `e8555960004380f4ea886f735ee5edb8b42d8c00ba958ed16754ea28049e36ca` matches; v65 artifact absent (expected).
 - State unchanged. No frozen edit, no commit. Do not commit unless explicitly asked.
 - Activation 3590 pending: same clock gate; re-check at/after ≈2026-12-06T00:26:58Z (v64 retrieval 2026-12-05T20:56:58Z; cooldown ≈3.5 h) for frontier advance v65 (ranks 1626–1650), next batch 1651–1675 after v65.
+
+## Activation 3590 completion record (2026-12-06T02:03:53Z)
+- Prior task: clock gate met at activation 3590: current UTC 2026-12-06T02:03:53Z >= v65 cooldown deadline ≈2026-12-06T00:26:58Z.
+- Frontier advance v65 (ranks 1626–1650) executed. CoinPaprika `/v1/coins` fresh retrieval at 2026-12-06T02:03:53Z, HTTP 200. response_sha256 `8365b5f57a61bee639259267a463af4736d1fd62876a91faa2487a812529adc1`; total_items_in_response 62993; ranked_items_in_response 14090 (source-behavior change from 15,047 at v64, recorded). Known-id union reconstructed v1–v64 = 1,355 ids. Window 1626–1650 fully populated 25/25; net_new_candidates 25; duplicates_skipped_count 0; symbol_collisions 0.
+- Artifact written: `research_state/universe_frontier_advance_v65.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V65`, status `rank_unverified_discovery_only`. V65 artifact sha256 `9842cd1729c7c3cb10a6736c3a107100e5e49854ccc8e6eeb95d5537a8cb5b65`; compact content sha256 not stored self-referentially.
+- Cursor advanced: `discovered_id_count` 1380, `top_rank_covered` 1650, next batch 1651–1675, `rank_frontier_exhausted` false.
+- Required checks: git diff --check exit 0 (no code/config changes). No commit unless explicitly asked.
+- Activation 3591 pending: same clock gate; re-check at/after ≈2026-12-06T05:33:53Z (v65 retrieval 2026-12-06T02:03:53Z; cooldown ≈3.5 h) for frontier advance v66 (ranks 1651–1675), next batch 1676–1700 after v66.

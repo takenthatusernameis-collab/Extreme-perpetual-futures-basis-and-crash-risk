@@ -1,0 +1,222 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V65",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-06T02:03:53Z",
+  "task_activation": 3590,
+  "purpose": "Advance rank frontier discovery batch (ranks 1626-1650) after documented cooldown since v64 (v64 retrieval 2026-12-05T20:56:58Z; cooldown ~3.5h; current retrieval past deadline). Discovery-only; NOT PIT membership/rank.",
+  "prior_artifact": {
+    "path": "universe_frontier_advance_v64.json",
+    "sha256_raw_bytes": "e8555960004380f4ea886f735ee5edb8b42d8c00ba958ed16754ea28049e36ca",
+    "discovered_id_count_v64": 1355,
+    "top_rank_covered_v64": 1625,
+    "next_batch_start_rank_v64": 1626
+  },
+  "source": {
+    "name": "CoinPaprika public API",
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-06T02:03:53Z",
+    "response_sha256": "8365b5f57a61bee639259267a463af4736d1fd62876a91faa2487a812529adc1",
+    "total_items_in_response": 62993,
+    "ranked_items_in_response": 14090,
+    "note": "Current market-cap ranking for candidate discovery only; NOT historical PIT membership/rank. Fresh retrieval past cooldown. ranked_items_in_response (rank>=1) = 14090 (v64: 15047); total_items_in_response = 62993 (v64: 62993). Rank window 1626-1650 fully populated (25/25)."
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1626,
+      1650
+    ],
+    "known_ids_before_dedup": 1355,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 25,
+    "duplicates_skipped_count": 0,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "Set-difference deduplication by stable CoinPaprika asset id against reconstructed v1-v64 observed-id union = 1355 known ids. Current ranks used for discovery ordering only; status rank_unverified_discovery_only.",
+  "candidates_discovered_delta": [
+    {
+      "id": "frin-fringe",
+      "rank": 1626,
+      "name": "Fringe",
+      "symbol": "FRIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "node-nodelyai",
+      "rank": 1627,
+      "name": "NodelyAI",
+      "symbol": "$NODE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bnbtc-bnbitcoin-token-minable-bitcoin-on-bsc",
+      "rank": 1628,
+      "name": "BNbitcoin",
+      "symbol": "BNBTC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wadu-wadu",
+      "rank": 1629,
+      "name": "WADU",
+      "symbol": "WADU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "chad-chad-coin",
+      "rank": 1630,
+      "name": "Chad Coin",
+      "symbol": "CHAD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "una-unagi-token",
+      "rank": 1631,
+      "name": "Unagi Token",
+      "symbol": "UNA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "usdo-usd-open-dollar",
+      "rank": 1632,
+      "name": "USD Open Dollar",
+      "symbol": "USDO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nrg-energi",
+      "rank": 1633,
+      "name": "Energi",
+      "symbol": "NRG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hvh-havah",
+      "rank": 1634,
+      "name": "HAVAH",
+      "symbol": "HVH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ubu-ubuntu",
+      "rank": 1635,
+      "name": "Ubuntu",
+      "symbol": "UBU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "podge-pepe-on-doge",
+      "rank": 1636,
+      "name": "Pepe on Doge",
+      "symbol": "PODGE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "r1-ratio1",
+      "rank": 1637,
+      "name": "Ratio1",
+      "symbol": "R1",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nav-navcoin",
+      "rank": 1638,
+      "name": "NavCoin",
+      "symbol": "NAV",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rt-rhetor",
+      "rank": 1639,
+      "name": "Rhetor",
+      "symbol": "RT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mat-matchain",
+      "rank": 1640,
+      "name": "Matchain",
+      "symbol": "MAT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "don-don-key",
+      "rank": 1641,
+      "name": "Don-key",
+      "symbol": "DON",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "babyansem-the-black-calf",
+      "rank": 1642,
+      "name": "The Black Calf",
+      "symbol": "BABYANSEM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nomai-nomai",
+      "rank": 1643,
+      "name": "nomAI",
+      "symbol": "NOMAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dx-dxchain-token",
+      "rank": 1644,
+      "name": "DxChain Token",
+      "symbol": "DX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "goal-topgoal-token",
+      "rank": 1645,
+      "name": "TopGoal Token",
+      "symbol": "GOAL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mft-metafight-token",
+      "rank": 1646,
+      "name": "MetaFight Token",
+      "symbol": "MFT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hedge1-hedgefi",
+      "rank": 1647,
+      "name": "HedgeFi",
+      "symbol": "HEDGE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "opt-openpreedict",
+      "rank": 1648,
+      "name": "OpenPreedict",
+      "symbol": "OPT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "octo-octonetai",
+      "rank": 1649,
+      "name": "OctonetAI",
+      "symbol": "OCTO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "corx-corionx",
+      "rank": 1650,
+      "name": "CorionX",
+      "symbol": "CORX",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1380,
+    "top_rank_covered": 1650,
+    "next_batch_start_rank": 1651,
+    "next_batch_end_rank": 1675,
+    "rank_frontier_exhausted": false
+  }
+}
