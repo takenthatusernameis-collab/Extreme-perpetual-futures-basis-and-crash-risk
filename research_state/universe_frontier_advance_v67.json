@@ -1,0 +1,211 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V67",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-06T18:44:32Z",
+  "task_activation": 3609,
+  "purpose": "Advance rank frontier discovery batch (ranks 1676-1700) after documented cooldown since v66 (v66 retrieval 2026-12-06T10:13:56Z; cooldown ~3.5h; current retrieval past deadline). Discovery-only; NOT PIT membership/rank.",
+  "prior_artifact": {
+    "path": "universe_frontier_advance_v66.json",
+    "sha256_raw_bytes": "3dd7626d519cbfc4e724a49daaa19be9a2e9660f4fb506c5957a1e8a08b4d65c",
+    "discovered_id_count_v66": 1380,
+    "top_rank_covered_v66": 1675,
+    "next_batch_start_rank_v66": 1676
+  },
+  "source": {
+    "name": "CoinPaprika public API",
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-06T18:44:32Z",
+    "response_sha256": "af3361716045c0b18045f6cf9fc5f555a5cfa8dee61eb6ff066334dcdafd0f56",
+    "total_items_in_response": 62993,
+    "ranked_items_in_response": 12715,
+    "note": "Current market-cap ranking for candidate discovery only; NOT historical PIT membership/rank. Fresh retrieval past cooldown. ranked_items_in_response (rank>=1) = 12715 (v66: 13552); total_items_in_response = 62993 (v66: 62993). Rank window 1676-1700 fully populated (25/25)."
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1676,
+      1700
+    ],
+    "known_ids_before_dedup": 1403,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 21,
+    "duplicates_skipped_count": 4,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "Set-difference deduplication by stable CoinPaprika asset id against reconstructed v1-v66 observed-id union = 1403 known ids. Current ranks used for discovery ordering only; status rank_unverified_discovery_only.",
+  "candidates_discovered_delta": [
+    {
+      "id": "dom-ancient-kingdom",
+      "rank": 1676,
+      "name": "Ancient Kingdom",
+      "symbol": "DOM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "j-jambo",
+      "rank": 1677,
+      "name": "Jambo",
+      "symbol": "J",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pac-pactus",
+      "rank": 1680,
+      "name": "Pactus",
+      "symbol": "PAC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hton-hipo-staked-ton",
+      "rank": 1681,
+      "name": "Hipo Staked TON",
+      "symbol": "HTON",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wealth2-generational-wealth",
+      "rank": 1682,
+      "name": "Generational Wealth",
+      "symbol": "WEALTH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lvlusd-level-usd",
+      "rank": 1684,
+      "name": "Level USD",
+      "symbol": "LVLUSD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "blast-safeblast",
+      "rank": 1685,
+      "name": "SafeBlast",
+      "symbol": "BLAST",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tenge-tenge-tenge",
+      "rank": 1686,
+      "name": "TENGE TENGE",
+      "symbol": "TENGE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sfx9-space-frog-x",
+      "rank": 1687,
+      "name": "Space Frog X",
+      "symbol": "SFX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "roobee-roobee",
+      "rank": 1688,
+      "name": "ROOBEE",
+      "symbol": "ROOBEE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "well-well3",
+      "rank": 1689,
+      "name": "WELL3",
+      "symbol": "WELL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ansem-soylanamanletcaptainz",
+      "rank": 1690,
+      "name": "SoylanaManletCaptainZ",
+      "symbol": "ANSEM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fakeai-deepfakeai",
+      "rank": 1691,
+      "name": "DeepFakeAI",
+      "symbol": "FAKEAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "acq-acquirefi",
+      "rank": 1693,
+      "name": "Acquire.Fi",
+      "symbol": "ACQ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kex-kira",
+      "rank": 1694,
+      "name": "KIRA",
+      "symbol": "KEX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rin-aldrin",
+      "rank": 1695,
+      "name": "Aldrin",
+      "symbol": "RIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bshib2-based-shiba-inu",
+      "rank": 1696,
+      "name": "Based Shiba Inu",
+      "symbol": "BSHIB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vvaifu-dasha",
+      "rank": 1697,
+      "name": "Dasha",
+      "symbol": "VVAIFU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pasternak-ben-pasternak-cloutme",
+      "rank": 1698,
+      "name": "Launch Coin on Believe",
+      "symbol": "LAUNCHCOIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gtai-gt-protocol",
+      "rank": 1699,
+      "name": "GT Protocol",
+      "symbol": "GTAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "empire-empire-token",
+      "rank": 1700,
+      "name": "Empire Token",
+      "symbol": "EMPIRE",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "fiona-fiona-the-hippo",
+      "rank": 1678
+    },
+    {
+      "id": "mlc-my-lovely-coin",
+      "rank": 1679
+    },
+    {
+      "id": "nrg-energi",
+      "rank": 1683
+    },
+    {
+      "id": "kwan2-kwan-20",
+      "rank": 1692
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1424,
+    "top_rank_covered": 1700,
+    "next_batch_start_rank": 1701,
+    "next_batch_end_rank": 1725,
+    "rank_frontier_exhausted": false
+  }
+}
