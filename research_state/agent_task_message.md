@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 3630
+# Agent task message (EBCR-001) — activation 3631
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 3629 (v69 frontier advance COMPLETE).
+- `research_state/agent_handoff.md` — activation 3630 (v69 frontier advance COMPLETE at activation 3629; activation 3630 NO-OP, clock gate not met).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -20,7 +20,7 @@ git diff --check                             # expect exit 0
 sha256sum research_state/universe_frontier_advance_v69.json   # expect 79627f64562282f9a77b9e258b9f5e8838da72a43c442a3451532875005ab8b4
 ```
 
-## Objective (activation 3630), priority order
+## Objective (activation 3631), priority order
 - **(a) Frontier advance v70 — ranks 1751–1775** — ONLY if now ≥ ≈2026-12-07T12:28:47Z. Follow the v69 procedure: fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v69 observed-id union = 1467 known ids), write `research_state/universe_frontier_advance_v70.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V70`, status `rank_unverified_discovery_only`. Cursor → `discovered_id_count`, `top_rank_covered` 1775, next batch 1776–1800. Record both hashes externally in the handoff; do not store self-referential hash fields. Record `total_items_in_response` and `ranked_items_in_response` (rank ≥ 1) each retrieval.
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
 - **(c)** NO-OP per the clock gate above.
