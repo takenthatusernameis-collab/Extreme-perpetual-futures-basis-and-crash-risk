@@ -2013,3 +2013,12 @@ Report only verified findings. Do not commit unless explicitly asked.
 - Cheap checks verified: `date -u` = 2026-12-07T00:56:48Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output); `git diff --check` exit 0; frontier v68 sha256 `83ee1f6cd44d7cd93117b53033ee867a2af1dbad305e2455021d5af45f06b844` matches; v69 artifact absent (expected).
 - State unchanged. No frozen edit, no commit. Do not commit unless explicitly asked.
 - Activation 3628 pending: same clock gate; re-check at/after ≈2026-12-07T04:12:13Z for frontier advance v69 (ranks 1726–1750), next batch 1751–1775 after v69.
+
+## Activation 3629 completion record (2026-12-07T08:58:47Z)
+- Prior task: NO-OP at prior activations; clock gate met at 2026-12-07T08:58:29Z >= v69 cooldown ≈2026-12-07T04:12:13Z.
+- Frontier advance v69 (ranks 1726–1750) executed. CoinPaprika `/v1/coins` fresh retrieval at 2026-12-07T08:58:47Z, HTTP 200. response_sha256 `b9664aa81806770ee959ef365439910f37cb3c9dbff3a703fea72aab146f8f78`; total_items_in_response 62995; ranked_items_in_response 12501. Known-id union reconstructed v1–v68 = 1448 ids. Window 1726–1750 fully populated 25/25; net_new_candidates 19; duplicates_skipped_count 6 (`ansem-soylanamanletcaptainz`, `layer-unilayer`, `obol-obol-technologies`, `roobee-roobee`, `ept-balance`, `xep-electra-protocol`); symbol_collisions 0.
+- Artifact written: `research_state/universe_frontier_advance_v69.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V69`, status `rank_unverified_discovery_only`. V69 artifact sha256 `79627f64562282f9a77b9e258b9f5e8838da72a43c442a3451532875005ab8b4`.
+- Cursor advanced: `discovered_id_count` 1467, `top_rank_covered` 1750, next batch 1751–1775, `rank_frontier_exhausted` false.
+- Required checks passed: grid manifest 324 cells / config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; `.venv/bin/python -m pytest -q tests` 18 passed; `git diff --check` exit 0.
+- State unchanged otherwise (no frozen edit). No commit unless explicitly asked.
+- Activation 3630 pending: same clock gate; re-check at/after ≈2026-12-07T12:28:47Z for frontier advance v70 (ranks 1751–1775), next batch 1776–1800 after v70.

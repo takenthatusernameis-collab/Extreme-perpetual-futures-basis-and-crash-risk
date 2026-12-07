@@ -1,0 +1,205 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V69",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-07T08:58:47Z",
+  "task_activation": 3628,
+  "purpose": "Advance rank frontier discovery batch (ranks 1726-1750) after documented cooldown since v68 (v68 retrieval 2026-12-07T00:42:13Z; cooldown ~3.5h; current retrieval past deadline). Discovery-only; NOT PIT membership/rank.",
+  "prior_artifact": {
+    "path": "universe_frontier_advance_v68.json",
+    "sha256_raw_bytes": "83ee1f6cd44d7cd93117b53033ee867a2af1dbad305e2455021d5af45f06b844",
+    "discovered_id_count_v68": 1448,
+    "top_rank_covered_v68": 1725,
+    "next_batch_start_rank_v68": 1726
+  },
+  "source": {
+    "name": "CoinPaprika public API",
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-07T08:58:47Z",
+    "response_sha256": "b9664aa81806770ee959ef365439910f37cb3c9dbff3a703fea72aab146f8f78",
+    "total_items_in_response": 62995,
+    "ranked_items_in_response": 12501,
+    "note": "Current market-cap ranking for candidate discovery only; NOT historical PIT membership/rank. Fresh retrieval past cooldown. ranked_items_in_response (rank>=1) = 12501 (v68: 12500); total_items_in_response = 62995 (v68: 62993). Rank window 1726-1750 fully populated (25/25)."
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1726,
+      1750
+    ],
+    "known_ids_before_dedup": 1448,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 19,
+    "duplicates_skipped_count": 6,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "Set-difference deduplication by stable CoinPaprika asset id against reconstructed v1-v68 observed-id union = 1448 known ids. Current ranks used for discovery ordering only; status rank_unverified_discovery_only.",
+  "candidates_discovered_delta": [
+    {
+      "id": "bonsai-bonsai-token",
+      "rank": 1726,
+      "name": "Bonsai Token",
+      "symbol": "BONSAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sitcom-degenerative-sitcom",
+      "rank": 1727,
+      "name": "degenerative SITCOM",
+      "symbol": "SITCOM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "copi-cornucopias",
+      "rank": 1728,
+      "name": "Cornucopias",
+      "symbol": "COPI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pln-plearn-token",
+      "rank": 1730,
+      "name": "Plearn Token",
+      "symbol": "PLEARN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "frok-frokai",
+      "rank": 1731,
+      "name": "Frok.ai",
+      "symbol": "FROK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "enrg-energycoin",
+      "rank": 1732,
+      "name": "Energycoin",
+      "symbol": "ENRG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ludwig-ludwig",
+      "rank": 1733,
+      "name": "LUDWIG",
+      "symbol": "LUDWIG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "best-bestcoin",
+      "rank": 1734,
+      "name": "Bestcoin",
+      "symbol": "BEST",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "corvus-corvus-latimer",
+      "rank": 1735,
+      "name": "Corvus Latimer",
+      "symbol": "CORVUS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pogai2-pogai-bsc",
+      "rank": 1736,
+      "name": "POGAI (BSC)",
+      "symbol": "POGAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dream-dream-cat",
+      "rank": 1737,
+      "name": "Dream Cat",
+      "symbol": "DREAM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dome-everdome",
+      "rank": 1738,
+      "name": "Everdome",
+      "symbol": "DOME",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "print-printer-ai",
+      "rank": 1741,
+      "name": "Printer AI",
+      "symbol": "PRINT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "brick-brickcoin",
+      "rank": 1742,
+      "name": "brickcoin",
+      "symbol": "BRICK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bro-neurobro",
+      "rank": 1743,
+      "name": "Neurobro",
+      "symbol": "BRO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wojak-wojak",
+      "rank": 1744,
+      "name": "Wojak",
+      "symbol": "WOJAK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "peace-peace-frog",
+      "rank": 1745,
+      "name": "Peace Frog",
+      "symbol": "PEACE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kwenta-kwenta",
+      "rank": 1746,
+      "name": "Kwenta",
+      "symbol": "KWENTA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "woofer-woofer",
+      "rank": 1750,
+      "name": "woofer",
+      "symbol": "WOOFER",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "ansem-soylanamanletcaptainz",
+      "rank": 1729
+    },
+    {
+      "id": "layer-unilayer",
+      "rank": 1739
+    },
+    {
+      "id": "obol-obol-technologies",
+      "rank": 1740
+    },
+    {
+      "id": "roobee-roobee",
+      "rank": 1747
+    },
+    {
+      "id": "ept-balance",
+      "rank": 1748
+    },
+    {
+      "id": "xep-electra-protocol",
+      "rank": 1749
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1467,
+    "top_rank_covered": 1750,
+    "next_batch_start_rank": 1751,
+    "next_batch_end_rank": 1775,
+    "rank_frontier_exhausted": false
+  }
+}
