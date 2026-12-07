@@ -1,0 +1,221 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V70",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-07T22:42:31.297993Z",
+  "task_activation": 3638,
+  "purpose": "Advance rank frontier discovery batch (ranks 1751-1775) after documented cooldown since v69 (v69 retrieval 2026-12-07T08:58:47Z; cooldown ~3.5h; current retrieval past deadline). Discovery-only; NOT PIT membership/rank.",
+  "prior_artifact": {
+    "path": "universe_frontier_advance_v69.json",
+    "sha256_raw_bytes": "79627f64562282f9a77b9e258b9f5e8838da72a43c442a3451532875005ab8b4",
+    "discovered_id_count_v69": 1467,
+    "top_rank_covered_v69": 1750,
+    "next_batch_start_rank_v69": 1751
+  },
+  "source": {
+    "name": "CoinPaprika public API",
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-07T22:42:31.297993Z",
+    "response_sha256": "40db0e809d5724bdf8f85376be44bbdbc57c2bdad833a0037ef261efff5c179d",
+    "total_items_in_response": 63010,
+    "ranked_items_in_response": 11801,
+    "note": "Current market-cap ranking for candidate discovery only; NOT historical PIT membership/rank. /v1/coins items carry an integer rank field but the response is not pre-sorted by rank; items were sorted by rank before window selection. Raw response not stored in-repo; only its checksum is recorded. Fresh retrieval at activation 3638, past the ~3.5h cooldown since v69 retrieval at 2026-12-07T08:58:47Z. Source observation: ranked_items_in_response (rank>=1) = 11801 at this retrieval vs 12501 at v69; total_items_in_response = 63010 (v69: 62995). Rank window 1751-1775 was fully populated (25/25) so the batch is complete; the ranked-count change is recorded as a source-behavior observation, not a gap."
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1751,
+      1775
+    ],
+    "known_ids_before_dedup": 1467,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 24,
+    "duplicates_skipped_count": 1,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "Set-difference deduplication by stable CoinPaprika asset id against the reconstructed v1-v69 observed-id union = 1467 known ids (25-id universe_frontier.json master frontier plus all v1-v69 delta entries). Current ranks used for discovery ordering only; status rank_unverified_discovery_only.",
+  "candidates_discovered_delta": [
+    {
+      "id": "wait-hourglass",
+      "rank": 1751,
+      "name": "Hourglass",
+      "symbol": "WAIT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sixp-sixpack-miner",
+      "rank": 1752,
+      "name": "Sixpack Miner",
+      "symbol": "SIXP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tom3-tom3",
+      "rank": 1753,
+      "name": "TOM3",
+      "symbol": "TOM3",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ginnan-ginnan-doge39s-brother",
+      "rank": 1754,
+      "name": "Ginnan Doge's Brother",
+      "symbol": "GINNAN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lf2-lf",
+      "rank": 1755,
+      "name": "LF",
+      "symbol": "LF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "isp-ispolink-token",
+      "rank": 1756,
+      "name": "Ispolink Token",
+      "symbol": "ISP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cfi-cyberfi",
+      "rank": 1757,
+      "name": "CyberFi",
+      "symbol": "CFI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "jesus-jesus-on-sol",
+      "rank": 1758,
+      "name": "JESUS ON SOL",
+      "symbol": "JESUS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "brkl-brokoli",
+      "rank": 1759,
+      "name": "Brokoli",
+      "symbol": "BRKL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "febu-febu",
+      "rank": 1760,
+      "name": "febu",
+      "symbol": "FEBU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pell-pell-network-token",
+      "rank": 1761,
+      "name": "Pell Network Token",
+      "symbol": "PELL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "anime-anime-bitcoin",
+      "rank": 1762,
+      "name": "Anime Bitcoin",
+      "symbol": "ANIME",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "imt-immortal-token",
+      "rank": 1763,
+      "name": "Immortal Token",
+      "symbol": "IMT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "unfi-unifi-protocol",
+      "rank": 1764,
+      "name": "Unifi Protocol",
+      "symbol": "UNFI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sin-sin-city",
+      "rank": 1765,
+      "name": "Sinverse",
+      "symbol": "SIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "port-port-finance",
+      "rank": 1766,
+      "name": "Port Finance",
+      "symbol": "PORT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ort-okratech",
+      "rank": 1768,
+      "name": "Okratech",
+      "symbol": "ORT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "neiro-neiro-on-sol",
+      "rank": 1769,
+      "name": "NEIRO on SOL",
+      "symbol": "NEIRO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xen-xen-crypto",
+      "rank": 1770,
+      "name": "XEN Crypto",
+      "symbol": "XEN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ame-amepay",
+      "rank": 1771,
+      "name": "Amepay",
+      "symbol": "AME",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "umxm-manadia",
+      "rank": 1772,
+      "name": "Manadia",
+      "symbol": "UMXM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dnx-dynex",
+      "rank": 1773,
+      "name": "Dynex",
+      "symbol": "DNX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "elx-elixir",
+      "rank": 1774,
+      "name": "Elixir",
+      "symbol": "ELX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rsmci-super-micro-tokenized-stock-reality",
+      "rank": 1775,
+      "name": "Super Micro Tokenized Stock (Reality)",
+      "symbol": "RSMCI",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "dome-everdome",
+      "rank": 1767,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1491,
+    "top_rank_covered": 1775,
+    "next_batch_start_rank": 1776,
+    "next_batch_end_rank": 1800,
+    "rank_frontier_exhausted": false
+  }
+}

@@ -2076,3 +2076,11 @@ Report only verified findings. Do not commit unless explicitly asked.
 - Cheap checks verified: `date -u` = 2026-12-07T09:15:05Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output); `git diff --check` exit 0; frontier v69 sha256 `79627f64562282f9a77b9e258b9f5e8838da72a43c442a3451532875005ab8b4` matches; v70 artifact absent (expected).
 - State unchanged. No frozen edit, no commit. Do not commit unless explicitly asked.
 - Activation 3639 pending: same clock gate; re-check at/after ≈2026-12-07T12:28:47Z for frontier advance v70 (ranks 1751–1775), next batch 1776–1800 after v70.
+
+## Activation 3639 completion record (2026-12-07T22:42:31Z)
+- Prior task: frontier advance **v70 (ranks 1751–1775)** — clock gate met (current UTC 2026-12-07T22:42:31Z >= v70 cooldown deadline ≈2026-12-07T12:28:47Z). Executed `scripts/advance_frontier_v70.py`. CoinPaprika `/v1/coins` fresh retrieval at 2026-12-07T22:42:31Z, HTTP 200. response_sha256 `40db0e809d5724bdf8f85376be44bbdbc57c2bdad833a0037ef261efff5c179d`; total_items_in_response 63010; ranked_items_in_response 11801 (vs 12501 at v69; total_items_in_response 63010 vs 62995 at v69). Known-id union reconstructed v1–v69 = 1467 ids. Window 1751–1775 fully populated 25/25; net_new_candidates 24; duplicates_skipped_count 1 (`dome-everdome` rank 1767 — already in v69 window); symbol_collisions 0.
+- Artifact written: `research_state/universe_frontier_advance_v70.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V70`, status `rank_unverified_discovery_only`. V70 artifact raw sha256 `9ece2dece330c658bdd548f3764cc4ddf62374f624f35496bf455a23d44d83d6`.
+- Cursor advanced: `discovered_id_count` 1491, `top_rank_covered` 1775, next batch 1776–1800, `rank_frontier_exhausted` false.
+- Required checks passed: grid manifest 324 cells / config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; `.venv/bin/python -m pytest -q tests` 18 passed; `git diff --check` exit 0.
+- State unchanged otherwise (no frozen edit). No commit unless explicitly asked.
+- Activation 3640 pending: same clock gate; re-check at/after ≈2026-12-08T02:12:31Z (v70 retrieval 2026-12-07T22:42:31Z + ≈3.5h cooldown) for frontier advance v71 (ranks 1776–1800), next batch 1801–1825 after v71.
