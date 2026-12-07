@@ -1,0 +1,220 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V68",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-07T00:42:13Z",
+  "task_activation": 3618,
+  "purpose": "Advance rank frontier discovery batch (ranks 1701-1725) after documented cooldown since v67 (v67 retrieval 2026-12-06T18:44:32Z; cooldown ~3.5h; current retrieval past deadline). Discovery-only; NOT PIT membership/rank.",
+  "prior_artifact": {
+    "path": "universe_frontier_advance_v67.json",
+    "sha256_raw_bytes": "ddc50d4cf457f938b5caeee944eec8a88f64eb694dcc40606e8e37f87f6d00da",
+    "discovered_id_count_v67": 1424,
+    "top_rank_covered_v67": 1700,
+    "next_batch_start_rank_v67": 1701
+  },
+  "source": {
+    "name": "CoinPaprika public API",
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-07T00:42:13Z",
+    "response_sha256": "7c5940304367a96cfcce1e4278a0b32bf4e0333b4274fd5a9bc005a38e094369",
+    "total_items_in_response": 62993,
+    "ranked_items_in_response": 12500,
+    "note": "Current market-cap ranking for candidate discovery only; NOT historical PIT membership/rank. Fresh retrieval past cooldown. ranked_items_in_response (rank>=1) = 12500 (v67: 12715); total_items_in_response = 62993 (v67: 62993). Rank window 1701-1725 fully populated (25/25)."
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1701,
+      1725
+    ],
+    "known_ids_before_dedup": 1424,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 24,
+    "duplicates_skipped_count": 1,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "Set-difference deduplication by stable CoinPaprika asset id against reconstructed v1-v67 observed-id union = 1424 known ids. Current ranks used for discovery ordering only; status rank_unverified_discovery_only.",
+  "candidates_discovered_delta": [
+    {
+      "id": "slap-catslap",
+      "rank": 1701,
+      "name": "CatSlap",
+      "symbol": "SLAP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tde-trader",
+      "rank": 1702,
+      "name": "Trader",
+      "symbol": "TDE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lotto5-just-a-lotto",
+      "rank": 1703,
+      "name": "Just a LOTTO",
+      "symbol": "LOTTO5",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "jewel-defi-kingdoms",
+      "rank": 1704,
+      "name": "DeFi Kingdoms",
+      "symbol": "JEWEL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vibe-vibe-ai",
+      "rank": 1705,
+      "name": "VIBE AI",
+      "symbol": "VIBE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "atdoge-atdoge",
+      "rank": 1706,
+      "name": "ATDOGE",
+      "symbol": "ATDOGE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "trio-trio-ordinals",
+      "rank": 1707,
+      "name": "Trio (Ordinals)",
+      "symbol": "TRIO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "froc-based-froc",
+      "rank": 1708,
+      "name": "Based Froc",
+      "symbol": "FROC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "milk-illumicati",
+      "rank": 1709,
+      "name": "Illumicati",
+      "symbol": "MILK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pbr-polkabridge",
+      "rank": 1710,
+      "name": "PolkaBridge",
+      "symbol": "PBR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gm-gm-machine",
+      "rank": 1711,
+      "name": "GM Machine",
+      "symbol": "GM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "satox-satox-coin",
+      "rank": 1712,
+      "name": "SATOX COIN",
+      "symbol": "SATOX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ibgt-infrared-bgt",
+      "rank": 1714,
+      "name": "Infrared BGT",
+      "symbol": "IBGT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "duel-duel-token",
+      "rank": 1715,
+      "name": "DUEL Token",
+      "symbol": "DUEL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fbx-fairbrix",
+      "rank": 1716,
+      "name": "Fairbrix",
+      "symbol": "FBX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "npi-non-playable-inu",
+      "rank": 1717,
+      "name": "Non-Playable Inu",
+      "symbol": "NPI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pan-pankito",
+      "rank": 1718,
+      "name": "Pankito",
+      "symbol": "PAN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dogemars-doge-to-mars",
+      "rank": 1719,
+      "name": "DOGE TO MARS",
+      "symbol": "DOGEMARS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "forky1-forky",
+      "rank": 1720,
+      "name": "Forky",
+      "symbol": "FORKY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "momo-momo-the-cat",
+      "rank": 1721,
+      "name": "momo the cat",
+      "symbol": "MOMO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dxl-dexlab",
+      "rank": 1722,
+      "name": "Dexlab",
+      "symbol": "DXL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "saint-satoshi-ai-agent-by-virtuals",
+      "rank": 1723,
+      "name": "Satoshi AI agent by Virtuals",
+      "symbol": "SAINT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "zbc-zebec",
+      "rank": 1724,
+      "name": "ZEBEC",
+      "symbol": "ZBC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xwin-xwin-finance",
+      "rank": 1725,
+      "name": "xWIN Finance",
+      "symbol": "XWIN",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "bshib2-based-shiba-inu",
+      "rank": 1713
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1448,
+    "top_rank_covered": 1725,
+    "next_batch_start_rank": 1726,
+    "next_batch_end_rank": 1750,
+    "rank_frontier_exhausted": false
+  }
+}
