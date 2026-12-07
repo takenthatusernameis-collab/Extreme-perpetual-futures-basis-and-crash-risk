@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 3635
+# Agent task message (EBCR-001) — activation 3636
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 3634 (NO-OP; clock gate not met).
+- `research_state/agent_handoff.md` — activation 3635 (NO-OP; clock gate not met).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -20,7 +20,7 @@ git diff --check                             # expect exit 0
 sha256sum research_state/universe_frontier_advance_v69.json   # expect 79627f64562282f9a77b9e258b9f5e8838da72a43c442a3451532875005ab8b4
 ```
 
-## Objective (activation 3635), priority order
+## Objective (activation 3636), priority order
 - **(a) Frontier advance v70 — ranks 1751–1775** — ONLY if now ≥ ≈2026-12-07T12:28:47Z. Follow the v69 procedure: fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v69 observed-id union = 1467 known ids), write `research_state/universe_frontier_advance_v70.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V70`, status `rank_unverified_discovery_only`. Cursor → `discovered_id_count`, `top_rank_covered` 1775, next batch 1776–1800. Record both hashes externally in the handoff; do not store self-referential hash fields. Record `total_items_in_response` and `ranked_items_in_response` (rank ≥ 1) each retrieval.
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
 - **(c)** NO-OP per the clock gate above.
@@ -45,7 +45,7 @@ python3 -m venv .venv && .venv/bin/python -m pip install -q pytest              
 git diff --check
 ```
 
-## Verified baseline (activation 3634, 2026-12-07T09:07:12Z)
+## Verified baseline (activation 3635, 2026-12-07T09:10:00Z)
 - Clock: v69 delivered (activation 3629); v70 gate ≈2026-12-07T12:28:47Z.
 - State: config `753d9357…`; git status clean; git diff --check exit 0; frontier v69 sha256 `79627f64562282f9a77b9e258b9f5e8838da72a43c442a3451532875005ab8b4`; v70 artifact absent (expected).
 - Frontier v69: cursor `discovered_id_count` 1467, `top_rank_covered` 1750, next batch 1751–1775, `rank_frontier_exhausted` false; source `https://api.coinpaprika.com/v1/coins`, 62,995 total / 12,501 ranked (rank ≥ 1) at this retrieval; window 1726–1750 fully populated (25/25), 19 net-new, 6 duplicates.
