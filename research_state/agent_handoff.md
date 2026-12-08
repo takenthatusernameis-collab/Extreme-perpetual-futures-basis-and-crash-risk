@@ -2147,3 +2147,9 @@ Report only verified findings. Do not commit unless explicitly asked.
 - Grid manifest regenerated: 324 cells, config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`. Tests: 11 passed (unit test suite).
 - No frozen artifact edits, no commit unless explicitly asked.
 - Activation 3649 pending: frontier advance **v72 (ranks 1801–1825)** — clock gate will apply (cooldown from v71 retrieval at 2026-12-08T07:58:16Z; ≈3.5 h; deadline ≈2026-12-08T11:28:16Z). Next batch after v72: 1826–1850.
+
+## Activation 3649 completion record (2026-12-08T08:18:14Z)
+- Prior task: NO-OP — frontier advance **v72 (ranks 1801–1825) not actionable**; clock gate checked first (NOT met). Current UTC 2026-12-08T08:18:14Z < v72 cooldown deadline ≈2026-12-08T11:28:16Z (v71 retrieval 2026-12-08T07:58:16Z; cooldown ≈3.5 h). ~3 h 10 m remaining. No CoinPaprika probe performed for v72.
+- Cheap checks verified: `date -u` = 2026-12-08T08:18:14Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output); `git diff --check` exit 0; frontier v71 sha256 `58ed640e301c74003509c80bb7be0518b188ead39851527388f55a441b4cfebd` matches; v72 artifact absent (expected).
+- State unchanged. No frozen edit, no commit. Do not commit unless explicitly asked.
+- Activation 3650 pending: same clock gate; re-check at/after ≈2026-12-08T11:28:16Z for frontier advance v72 (ranks 1801–1825), next batch 1826–1850 after v72.
