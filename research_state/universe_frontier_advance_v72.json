@@ -1,0 +1,209 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V72",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-08T19:54:11.417020Z",
+  "task_activation": 3655,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V71",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-08T19:54:11.417020Z",
+    "response_sha256": "2679610b2abfcb4194361a3c9a613736c7d9a16b64065e0af4eba50e59986c97",
+    "total_items_in_response": 63022,
+    "ranked_items_in_response": 11535
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1801,
+      1825
+    ],
+    "known_ids_before_dedup": 1515,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 22,
+    "duplicates_skipped_count": 3,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "dcau-dragon-crypto-aurum",
+      "rank": 1801,
+      "name": "Dragon Crypto Aurum",
+      "symbol": "DCAU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fanc-fanc",
+      "rank": 1802,
+      "name": "fanC",
+      "symbol": "FANC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dti-donald-trump-inu",
+      "rank": 1803,
+      "name": "Donald Trump Inu",
+      "symbol": "DTI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "maya4-maya",
+      "rank": 1804,
+      "name": "Maya",
+      "symbol": "MAYA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gaia-gaia2",
+      "rank": 1805,
+      "name": "Gaia",
+      "symbol": "GAIA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "reef-reef",
+      "rank": 1807,
+      "name": "Reef",
+      "symbol": "REEF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sip-space-sip",
+      "rank": 1808,
+      "name": "Space SIP",
+      "symbol": "SIP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mystery-mystery",
+      "rank": 1809,
+      "name": "Mystery",
+      "symbol": "MYSTERY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hodless-hodless-coin",
+      "rank": 1810,
+      "name": "HODLess Coin",
+      "symbol": "HODLESS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "petunia1-petunia",
+      "rank": 1811,
+      "name": "Petunia",
+      "symbol": "PETUNIA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "scarf-dogwifscarf",
+      "rank": 1812,
+      "name": "Dogwifscarf",
+      "symbol": "$SCARF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wepeople-constitutiondao-wormhole",
+      "rank": 1813,
+      "name": "ConstitutionDAO (Wormhole)",
+      "symbol": "WEPEOPLE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tara-taraxa",
+      "rank": 1814,
+      "name": "Taraxa",
+      "symbol": "TARA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nap-snap",
+      "rank": 1815,
+      "name": "SNAP",
+      "symbol": "$NAP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "him-i-am-him",
+      "rank": 1816,
+      "name": "I am Him ",
+      "symbol": "HIM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pyr-vulcan-forged",
+      "rank": 1817,
+      "name": "Vulcan Forged",
+      "symbol": "PYR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "qbit-qubi-tokenize-rwa",
+      "rank": 1818,
+      "name": "QUBI - Tokenize RWA",
+      "symbol": "QBIT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "7-the-7-wanderers",
+      "rank": 1819,
+      "name": "The 7 Wanderers",
+      "symbol": "7",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "oort-oort",
+      "rank": 1822,
+      "name": "OORT",
+      "symbol": "OORT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wmster-white-monster",
+      "rank": 1823,
+      "name": "White Monster",
+      "symbol": "WMSTER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kek12-kek",
+      "rank": 1824,
+      "name": "KEK",
+      "symbol": "KEK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "time-chronotech",
+      "rank": 1825,
+      "name": "Chrono.tech",
+      "symbol": "TIME",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "public-publicai",
+      "rank": 1806,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "lmao-lmao-1",
+      "rank": 1820,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "hvh-havah",
+      "rank": 1821,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1537,
+    "top_rank_covered": 1825,
+    "next_batch_start_rank": 1826,
+    "next_batch_end_rank": 1850,
+    "rank_frontier_exhausted": false
+  }
+}

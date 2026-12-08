@@ -1,14 +1,14 @@
 # Agent task message (EBCR-001) — activation 3649
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 3648 (frontier advance v71 COMPLETE) → activation 3649 (v72 frontier advance pending).
+- `research_state/agent_handoff.md` — activation 3654/3655 (NO-OP; clock gate not met) → activation 3655 (frontier advance v72 COMPLETE) → activation 3656 (v73 frontier advance pending).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
 ## Clock gate — CHECK FIRST, THEN STOP IF NOT MET
-- Last frontier retrieval/creation: **v71 at 2026-12-08T07:58:16Z**. Cooldown convention ≈**3.5 h**.
-- **Frontier advance v72 (ranks 1801–1825) is NOT actionable before ≈2026-12-08T11:28:16Z.**
-- If `date -u` is **before** 2026-12-08T11:28:16Z and no state change is detected: run the cheap check below, then **exit as NO-OP** — no frontier artifact, no CoinPaprika probe, no handoff/task-message rewrite beyond what the operator explicitly asks, no commit.
+- Last frontier retrieval/creation: **v72 at 2026-12-08T19:54:11Z**. Cooldown convention ≈**3.5 h**.
+- **Frontier advance v73 (ranks 1826–1850) is NOT actionable before ≈2026-12-08T23:24:11Z.**
+- If `date -u` is **before** 2026-12-08T23:24:11Z and no state change is detected: run the cheap check below, then **exit as NO-OP** — no frontier artifact, no CoinPaprika probe, no handoff/task-message rewrite beyond what the operator explicitly asks, no commit.
 - Do not tight-poll.
 
 ## Cheap check (only something to run if not yet due)
@@ -18,10 +18,11 @@ sha256sum configs/basis_crash_grid_v1.json   # expect 753d9357e1d535ef4229a901e2
 git status --short --untracked-files=all     # expect clean research state; a checkpoint of only handoff/task-message files is state-neutral
 git diff --check                             # expect exit 0
 sha256sum research_state/universe_frontier_advance_v71.json   # expect 58ed640e301c74003509c80bb7be0518b188ead39851527388f55a441b4cfebd
+sha256sum research_state/universe_frontier_advance_v72.json   # expect 4303b461461056334ff960344d0908f90507f8aec48eed2379ba6d0528e9b97e
 ```
 
 ## Objective (activation 3649), priority order
-- **(a) Frontier advance v72 — ranks 1801–1825** — ONLY if now ≥ ≈2026-12-08T11:28:16Z. Follow the v71 procedure: fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v71 observed-id union = 1515 known ids), write `research_state/universe_frontier_advance_v72.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V72`, status `rank_unverified_discovery_only`. Cursor → `discovered_id_count`, `top_rank_covered` 1825, next batch 1826–1850. Record both hashes externally in the handoff; do not store self-referential hash fields. Note: at v71 the source reported `ranked_items_in_response` (rank≥1) = 11,638 vs 11,507 at v70 (total 63,016); re-check and record the ranked count each retrieval.
+- **(a) Frontier advance v73 — ranks 1826–1850** — ONLY if now ≥ ≈2026-12-08T23:24:11Z. Follow the v72 procedure: fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v72 observed-id union = 1537 known ids), write `research_state/universe_frontier_advance_v73.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V73`, status `rank_unverified_discovery_only`. Cursor → `discovered_id_count`, `top_rank_covered` 1850, next batch 1851–1875. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (11,535 at v72).
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
 - **(c)** NO-OP per the clock gate above.
 
@@ -45,14 +46,14 @@ python3 -m venv .venv && .venv/bin/python -m pip install -q pytest              
 git diff --check
 ```
 
-## Verified baseline (activation 3648, 2026-12-08T08:05:41Z)
-- Clock: v71 delivered (activation 3648); v72 gate ≈2026-12-08T11:28:16Z.
-- State: config `753d9357…`; git status clean (only handoff/task-message + new `universe_frontier_advance_v71.json` untracked); git diff --check exit 0; frontier v71 sha256 `58ed640e301c74003509c80bb7be0518b188ead39851527388f55a441b4cfebd`; v72 artifact absent (expected).
-- Frontier v71: cursor `discovered_id_count` 1515, `top_rank_covered` 1800, next batch 1801–1825, `rank_frontier_exhausted` false; source `https://api.coinpaprika.com/v1/coins`, 63,016 total / 11,638 ranked (rank ≥ 1) at this retrieval; window 1776–1800 fully populated (25/25), 24 net-new, 1 duplicate (`ibgt-infrared-bgt` rank 1787 — already in v68), 2 symbol collisions (DAO vs `dao-dao-maker-token` from v39; ME vs `me-magic-eden` from v37).
-- Tests: **11 passed** at activation 3648; grid manifest 324 cells / `config_sha256 55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`.
+## Verified baseline (activation 3655, 2026-12-08T19:54:11Z)
+- Clock: v72 delivered (activation 3655); v73 gate ≈2026-12-08T23:24:11Z.
+- State: config `753d9357…`; git status clean (only handoff/task-message + new `universe_frontier_advance_v72.json` untracked); git diff --check exit 0; frontier v71 sha256 `58ed640e301c74003509c80bb7be0518b188ead39851527388f55a441b4cfebd`; frontier v72 sha256 `4303b461461056334ff960344d0908f90507f8aec48eed2379ba6d0528e9b97e` (compact content sha256 `8efeb66068e8138db667bc46b57b2be45e996fab017d672c9794fa506ba93e14`); v73 artifact absent (expected).
+- Frontier v72: cursor `discovered_id_count` 1537, `top_rank_covered` 1825, next batch 1826–1850, `rank_frontier_exhausted` false; source `https://api.coinpaprika.com/v1/coins`, 63,022 total / 11,535 ranked (rank ≥ 1) at this retrieval; window 1801–1825 fully populated (25/25), 22 net-new, 3 duplicates (`public-publicai` rank 1806, `lmao-lmao-1` rank 1820, `hvh-havah` rank 1821), 0 symbol collisions.
+- Tests: **18 passed** at activation 3655; grid manifest 324 cells / `config_sha256 55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`.
 
 ## Known open blockers
-Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; EBCR-H002/H003/H004 gated as above; frontier discovery open-ended at rank 1800 (no tight polling; cooldown until ≈2026-12-08T11:28:16Z); source `ranked_items_in_response` count varies between retrievals (62,784 at v38 → 11,426 at v39 → 11,507 at v70 → 11,638 at v71) and must be recorded per retrieval.
+Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; EBCR-H002/H003/H004 gated as above; frontier discovery open-ended at rank 1825 (no tight polling; cooldown until ≈2026-12-08T23:24:11Z); source `ranked_items_in_response` count varies between retrievals (62,784 at v38 → 11,426 at v39 → 11,507 at v70 → 11,638 at v71 → 11,535 at v72) and must be recorded per retrieval.
 
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.
@@ -2183,3 +2184,12 @@ Report only verified findings. Do not commit unless explicitly asked.
 - Cheap checks verified: `date -u` = 2026-12-08T08:38:29Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output); `git diff --check` exit 0; frontier v71 sha256 `58ed640e301c74003509c80bb7be0518b188ead39851527388f55a441b4cfebd` matches; v72 artifact absent (expected).
 - State unchanged. No frozen edit, no commit. Do not commit unless explicitly asked.
 - Activation 3655 pending: same clock gate; re-check at/after ≈2026-12-08T11:28:16Z for frontier advance v72 (ranks 1801–1825), next batch 1826–1850 after v72.
+
+## Activation 3655 completion record (2026-12-08T19:54:11Z)
+- Prior task: frontier advance **v72 (ranks 1801–1825)**. Gate met: current UTC 2026-12-08T19:54:11Z ≥ v72 cooldown deadline ≈2026-12-08T11:28:16Z (v71 retrieval 2026-12-08T07:58:16Z; cooldown ≈3.5 h). Activation 3654/3655 previously NO-OP'd at 2026-12-08T08:38:29Z before the gate; re-checked at 19:51:42Z and executed.
+- CoinPaprika `/v1/coins` fresh retrieval at 2026-12-08T19:54:11.417020Z, HTTP 200. response_sha256 `2679610b2abfcb4194361a3c9a613736c7d9a16b64065e0af4eba50e59986c97`; total_items_in_response 63022; ranked_items_in_response 11535 (source-behavior change from 11,638 at v71; recorded). Known-id union reconstructed v1–v71 = 1515 known ids. Window 1801–1825 fully populated 25/25; net_new_candidates 22; duplicates_skipped_count 3 (`public-publicai` rank 1806, `lmao-lmao-1` rank 1820, `hvh-havah` rank 1821 — already in known-id union); symbol_collisions 0.
+- Artifact written: `research_state/universe_frontier_advance_v72.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V72`, status `rank_unverified_discovery_only`. V72 artifact sha256 `4303b461461056334ff960344d0908f90507f8aec48eed2379ba6d0528e9b97e`; compact content sha256 `8efeb66068e8138db667bc46b57b2be45e996fab017d672c9794fa506ba93e14` (recorded externally here; not stored self-referentially in the artifact).
+- Cursor advanced: `discovered_id_count` 1537, `top_rank_covered` 1825, next batch 1826–1850, `rank_frontier_exhausted` false.
+- Required checks passed: grid manifest 324 cells / `config_sha256 55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; `.venv/bin/python -m pytest -q tests` 18 passed; `git diff --check` exit 0; git status clean except new v72 artifact.
+- State unchanged otherwise (no frozen edit). No commit unless explicitly asked.
+- Activation 3656 pending: same clock gate; re-check at/after ≈2026-12-08T23:24:11Z (v72 retrieval 2026-12-08T19:54:11Z; cooldown ≈3.5 h) for frontier advance v73 (ranks 1826–1850), next batch 1851–1875 after v73.
