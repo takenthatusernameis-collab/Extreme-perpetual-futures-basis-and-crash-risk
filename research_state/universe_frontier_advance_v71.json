@@ -1,0 +1,224 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V71",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-08T08:05:41.130593Z",
+  "task_activation": 3648,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V70",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-08T08:05:41.130593Z",
+    "response_sha256": "b896acee7b4642d200dcd66628629255e0b0d146e06ae752263e051716d8743b",
+    "total_items_in_response": 63016,
+    "ranked_items_in_response": 11638
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1776,
+      1800
+    ],
+    "known_ids_before_dedup": 1491,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 24,
+    "duplicates_skipped_count": 1,
+    "symbol_collisions_count": 2
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "zat-zkapes-token",
+      "rank": 1776,
+      "name": "zkApes Token",
+      "symbol": "ZAT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "frog-frodo-the-virtual-samurai",
+      "rank": 1777,
+      "name": "Frodo the Virtual Samurai",
+      "symbol": "$FROG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hiber-hibernates",
+      "rank": 1778,
+      "name": "Hibernates",
+      "symbol": "HIBER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dao-distributed-autonomous-organization",
+      "rank": 1779,
+      "name": "Distributed Autonomous Organization",
+      "symbol": "DAO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "grv-grovecoin",
+      "rank": 1780,
+      "name": "GroveCoin",
+      "symbol": "GRV",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "me3-literally-me",
+      "rank": 1781,
+      "name": "Literally Me",
+      "symbol": "ME",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cvt-concertvr",
+      "rank": 1782,
+      "name": "concertVR",
+      "symbol": "CVT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "apepe3-angel-pepe",
+      "rank": 1783,
+      "name": "Angel Pepe",
+      "symbol": "APEPE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "blendr-blendr-network",
+      "rank": 1784,
+      "name": "Blendr Network",
+      "symbol": "BLENDR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bcn-bytecoin",
+      "rank": 1785,
+      "name": "Bytecoin",
+      "symbol": "BCN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bsty-globalboost-y",
+      "rank": 1786,
+      "name": "GlobalBoost",
+      "symbol": "BSTY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tulip-solfarm",
+      "rank": 1788,
+      "name": "SolFarm",
+      "symbol": "TULIP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sota-sota-finance",
+      "rank": 1789,
+      "name": "SOTA Finance",
+      "symbol": "SOTA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "catana-catana",
+      "rank": 1790,
+      "name": "Catana",
+      "symbol": "CATANA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "amapt-amnis-aptos-coin",
+      "rank": 1791,
+      "name": "Amnis Aptos Coin",
+      "symbol": "AMAPT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "atb-atbcoin",
+      "rank": 1792,
+      "name": "ATBCoin",
+      "symbol": "ATB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "arkcoin-arkcoin",
+      "rank": 1793,
+      "name": "ArkCoin",
+      "symbol": "ARKCOIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "szn-bnb-meme-szn",
+      "rank": 1794,
+      "name": "BNB MEME SZN",
+      "symbol": "SZN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vlt-veltor",
+      "rank": 1795,
+      "name": "Veltor",
+      "symbol": "VLT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hatchy-hatchy",
+      "rank": 1796,
+      "name": "Hatchy",
+      "symbol": "HATCHY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "skai-skainet",
+      "rank": 1797,
+      "name": "SKAINET",
+      "symbol": "SKAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "yafa-free-palestine",
+      "rank": 1798,
+      "name": "Free Palestine",
+      "symbol": "YAFA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "t3ai-trustinweb3",
+      "rank": 1799,
+      "name": "trustInWeb3",
+      "symbol": "T3AI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pt-penguin-tariff",
+      "rank": 1800,
+      "name": "penguin tariff",
+      "symbol": "PT",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "ibgt-infrared-bgt",
+      "rank": 1787,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [
+    {
+      "symbol": "DAO",
+      "new_id": "dao-distributed-autonomous-organization",
+      "existing_id": "dao-dao-maker-token"
+    },
+    {
+      "symbol": "ME",
+      "new_id": "me3-literally-me",
+      "existing_id": "me-magic-eden"
+    }
+  ],
+  "cursor": {
+    "discovered_id_count": 1515,
+    "top_rank_covered": 1800,
+    "next_batch_start_rank": 1801,
+    "next_batch_end_rank": 1825,
+    "rank_frontier_exhausted": false
+  }
+}
