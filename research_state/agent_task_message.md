@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 3664
+# Agent task message (EBCR-001) — activation 3665
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 3654/3655 (NO-OP; clock gate not met) → activation 3655 (frontier advance v72 COMPLETE) → activation 3656 (v73 frontier advance pending; NO-OP) → activation 3657 (v73 frontier advance pending; NO-OP) → activation 3658 (v73 frontier advance pending; NO-OP) → activation 3659 (v73 frontier advance pending; NO-OP) → activation 3660 (v73 frontier advance pending; NO-OP) → activation 3661 (v73 frontier advance pending; NO-OP) → activation 3662 (v73 frontier advance pending; NO-OP) → activation 3663 (v73 frontier advance pending; NO-OP) → activation 3664 (v73 frontier advance pending).
+- `research_state/agent_handoff.md` — activation 3654/3655 (NO-OP; clock gate not met) → activation 3655 (frontier advance v72 COMPLETE) → activation 3656 (v73 frontier advance pending; NO-OP) → activation 3657 (v73 frontier advance pending; NO-OP) → activation 3658 (v73 frontier advance pending; NO-OP) → activation 3659 (v73 frontier advance pending; NO-OP) → activation 3660 (v73 frontier advance pending; NO-OP) → activation 3661 (v73 frontier advance pending; NO-OP) → activation 3662 (v73 frontier advance pending; NO-OP) → activation 3663 (v73 frontier advance pending; NO-OP) → activation 3664 (v73 frontier advance pending; NO-OP) → activation 3665 (v73 frontier advance pending).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -21,7 +21,7 @@ sha256sum research_state/universe_frontier_advance_v71.json   # expect 58ed640e3
 sha256sum research_state/universe_frontier_advance_v72.json   # expect 4303b461461056334ff960344d0908f90507f8aec48eed2379ba6d0528e9b97e
 ```
 
-## Objective (activation 3664), priority order
+## Objective (activation 3665), priority order
 - **(a) Frontier advance v73 — ranks 1826–1850** — ONLY if now ≥ ≈2026-12-08T23:24:11Z. Follow the v72 procedure: fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v72 observed-id union = 1537 known ids), write `research_state/universe_frontier_advance_v73.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V73`, status `rank_unverified_discovery_only`. Cursor → `discovered_id_count`, `top_rank_covered` 1850, next batch 1851–1875. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (11,535 at v72; 11,638 at v71).
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
 - **(c)** NO-OP per the clock gate above.
