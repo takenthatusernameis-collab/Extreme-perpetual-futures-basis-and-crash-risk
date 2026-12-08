@@ -1,7 +1,7 @@
 # Agent task message (EBCR-001) — activation 3649
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 3654/3655 (NO-OP; clock gate not met) → activation 3655 (frontier advance v72 COMPLETE) → activation 3656 (v73 frontier advance pending; NO-OP) → activation 3657 (v73 frontier advance pending).
+- `research_state/agent_handoff.md` — activation 3654/3655 (NO-OP; clock gate not met) → activation 3655 (frontier advance v72 COMPLETE) → activation 3656 (v73 frontier advance pending; NO-OP) → activation 3657 (v73 frontier advance pending; NO-OP) → activation 3658 (v73 frontier advance pending; NO-OP) → activation 3659 (v73 frontier advance pending; NO-OP) → activation 3660 (v73 frontier advance pending; NO-OP).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -2211,5 +2211,11 @@ Report only verified findings. Do not commit unless explicitly asked.
 - Cheap checks verified: `date -u` = 2026-12-08T20:18:21Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output — only v72 artifact untracked); `git diff --check` exit 0; frontier v71 sha256 `58ed640e301c74003509c80bb7be0518b188ead39851527388f55a441b4cfebd` matches; frontier v72 sha256 `4303b461461056334ff960344d0908f90507f8aec48eed2379ba6d0528e9b97e` matches; v73 artifact absent (expected).
 - State unchanged. No frozen edit, no commit. Do not commit unless explicitly asked.
 - Activation 3660 pending: same clock gate; re-check at/after ≈2026-12-08T23:24:11Z for frontier advance v73 (ranks 1826–1850), next batch 1851–1875 after v73.
+
+## Activation 3660 completion record (2026-12-08T20:26:27Z)
+- Prior task: NO-OP — frontier advance **v73 (ranks 1826–1850) not actionable**; clock gate checked first (NOT met). Current UTC 2026-12-08T20:26:27Z < v73 cooldown deadline ≈2026-12-08T23:24:11Z (v72 retrieval 2026-12-08T19:54:11Z; cooldown ≈3.5 h). ~2 h 58 m remaining. No CoinPaprika probe performed for v73.
+- Cheap checks verified: `date -u` = 2026-12-08T20:26:27Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output — only v72 artifact untracked); `git diff --check` exit 0; frontier v71 sha256 `58ed640e301c74003509c80bb7be0518b188ead39851527388f55a441b4cfebd` matches; frontier v72 sha256 `4303b461461056334ff960344d0908f90507f8aec48eed2379ba6d0528e9b97e` matches; v73 artifact absent (expected).
+- State unchanged. No frozen edit, no commit. Do not commit unless explicitly asked.
+- Activation 3661 pending: same clock gate; re-check at/after ≈2026-12-08T23:24:11Z for frontier advance v73 (ranks 1826–1850), next batch 1851–1875 after v73.
 
 (End of file)
