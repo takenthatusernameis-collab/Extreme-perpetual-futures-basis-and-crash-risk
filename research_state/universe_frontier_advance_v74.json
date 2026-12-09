@@ -1,0 +1,209 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V74",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-09T18:19:00.779727Z",
+  "task_activation": 3676,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V73",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-09T18:19:00.779727Z",
+    "response_sha256": "ea26a6a9449936350c48b5c55c2248d79321b91cb9b53c9c6ee9d479c8c5bbf0",
+    "total_items_in_response": 63038,
+    "ranked_items_in_response": 12069
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1851,
+      1875
+    ],
+    "known_ids_before_dedup": 1558,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 22,
+    "duplicates_skipped_count": 3,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "yuru-yuru-coin",
+      "rank": 1851,
+      "name": "YURU COIN",
+      "symbol": "YURU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "udo-unido",
+      "rank": 1852,
+      "name": "Unido",
+      "symbol": "UDO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "albt-allianceblock",
+      "rank": 1853,
+      "name": "AllianceBlock",
+      "symbol": "ALBT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bit-biconomy-exchange-token",
+      "rank": 1854,
+      "name": "Biconomy Exchange Token",
+      "symbol": "BIT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "burn12-burncoin",
+      "rank": 1855,
+      "name": "Burncoin",
+      "symbol": "BURN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dck-dexcheck",
+      "rank": 1859,
+      "name": "DexCheck",
+      "symbol": "DCK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "toilet-toilet-dust",
+      "rank": 1860,
+      "name": "Toilet Dust",
+      "symbol": "TOILET",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "psp-paraswap",
+      "rank": 1861,
+      "name": "ParaSwap",
+      "symbol": "PSP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "jpyt-dephaser-jpy",
+      "rank": 1862,
+      "name": "Dephaser JPY",
+      "symbol": "JPYT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sanwch-ask-the-sandwich-by-virtuals",
+      "rank": 1863,
+      "name": "ask the Sandwich by Virtuals",
+      "symbol": "SANWCH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "honk-honk-sol",
+      "rank": 1864,
+      "name": "Honk",
+      "symbol": "HONK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ddl-defi-degen-land",
+      "rank": 1865,
+      "name": "DeFi Degen Land",
+      "symbol": "DDL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "oil-digital-oil-memecoin",
+      "rank": 1866,
+      "name": "Digital Oil Memecoin",
+      "symbol": "OIL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ndx-ndx6900",
+      "rank": 1867,
+      "name": "NDX6900",
+      "symbol": "NDX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hget-hedget",
+      "rank": 1868,
+      "name": "Hedget",
+      "symbol": "HGET",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "jgn-juggernaut7492",
+      "rank": 1869,
+      "name": "Juggernaut",
+      "symbol": "JGN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "aiav-ai-avatar",
+      "rank": 1870,
+      "name": "AI Avatar",
+      "symbol": "AIAV",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nvt-nervenetwork",
+      "rank": 1871,
+      "name": "NerveNetwork",
+      "symbol": "NVT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "esp-spain-coin",
+      "rank": 1872,
+      "name": "Spain Coin",
+      "symbol": "ESP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fra-france-coin",
+      "rank": 1873,
+      "name": "France Coin",
+      "symbol": "FRA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "olive-olive-cash",
+      "rank": 1874,
+      "name": "Olive Cash",
+      "symbol": "OLIVE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "happy-happycat",
+      "rank": 1875,
+      "name": "Happy Cat",
+      "symbol": "HAPPY",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "forky1-forky",
+      "rank": 1856,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "luce-luce",
+      "rank": 1857,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "jewel-defi-kingdoms",
+      "rank": 1858,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1580,
+    "top_rank_covered": 1875,
+    "next_batch_start_rank": 1876,
+    "next_batch_end_rank": 1900,
+    "rank_frontier_exhausted": false
+  }
+}
