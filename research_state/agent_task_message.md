@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 3669
+# Agent task message (EBCR-001) — activation 3670
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 3654/3655 (NO-OP; clock gate not met) → activation 3655 (frontier advance v72 COMPLETE) → ... → activation 3664 (v73 frontier advance pending) → activation 3665 (v73 frontier advance pending; NO-OP) → activation 3666 (frontier advance v73 COMPLETE) → activation 3667 (v74 frontier advance pending; NO-OP) → activation 3668 (v74 frontier advance pending; NO-OP) → activation 3669 (v74 frontier advance pending).
+- `research_state/agent_handoff.md` — ... → activation 3669 (v74 frontier advance pending; NO-OP) → activation 3670 (v74 frontier advance pending).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -21,7 +21,7 @@ sha256sum research_state/universe_frontier_advance_v72.json   # expect 4303b4614
 sha256sum research_state/universe_frontier_advance_v73.json   # expect 1da3fa3942866c6e35e84cdd0462f7ddd86bb4542bff3371f8876df161d9f59f
 ```
 
-## Objective (activation 3669), priority order
+## Objective (activation 3670), priority order
 - **(a) Frontier advance v74 — ranks 1851–1875** — ONLY if now ≥ ≈2026-12-09T07:55:45Z. Follow the v73 procedure: fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v73 observed-id union = 1558 known ids), write `research_state/universe_frontier_advance_v74.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V74`, status `rank_unverified_discovery_only`. Cursor → `discovered_id_count`, `top_rank_covered` 1875, next batch 1876–1900. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (11,526 at v73).
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
 - **(c)** NO-OP per the clock gate above.
@@ -46,14 +46,14 @@ python3 -m venv .venv && .venv/bin/python -m pip install -q pytest              
 git diff --check
 ```
 
-## Verified baseline (activation 3668, 2026-12-09T04:41:12Z)
+## Verified baseline (activation 3669, 2026-12-09T04:45:13Z)
 - Clock: v73 delivered (activation 3666); v74 gate ≈2026-12-09T07:55:45Z.
 - State: config `753d9357…`; git status clean (only handoff/task-message + new `universe_frontier_advance_v73.json` untracked); git diff --check exit 0; frontier v72 sha256 `4303b461461056334ff960344d0908f90507f8aec48eed2379ba6d0528e9b97e` (compact content sha256 `8efeb66068e8138db667bc46b57b2be45e996fab017d672c9794fa506ba93e14`); frontier v73 sha256 `1da3fa3942866c6e35e84cdd0462f7ddd86bb4542bff3371f8876df161d9f59f` (compact content sha256 `59c764a87882ed2a2c28c10c36e559e03f952f3cf7bc67b5892a9d50aa43ccd2`); v74 artifact absent (expected).
 - Frontier v73: cursor `discovered_id_count` 1558, `top_rank_covered` 1850, next batch 1851–1875, `rank_frontier_exhausted` false; source `https://api.coinpaprika.com/v1/coins`, 63,022 total / 11,526 ranked (rank ≥ 1) at this retrieval; window 1826–1850 fully populated (25/25), 21 net-new, 4 duplicates (`tara-taraxa` rank 1829, `oort-oort` rank 1834, `ame-amepay` rank 1841, `compasssol-solana-compass-staked-sol` rank 1844), 1 symbol collision (`CA`: new `ca-caila` rank 1849 collides with existing `ca3-ca-htb`).
 - Tests: **18 passed** at activation 3666; grid manifest 324 cells / `config_sha256 55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`.
 
 ## Known open blockers
-Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; EBCR-H002/H003/H004 gated as above; frontier discovery open-ended at rank 1850 (no tight polling; cooldown until ≈2026-12-09T07:55:45Z); source `ranked_items_in_response` count varies between retrievals (62,784 at v38 → 11,426 at v39 → 11,507 at v70 → 11,638 at v71 → 11,535 at v72 → 11,526 at v73) and must be recorded per retrieval.
+Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; EBCR-H002/H003/H004 gated as above; frontier discovery open-ended at rank 1850 (no tight polling; cooldown until ≈2026-12-09T07:55:45Z); source `ranked_items_in_response` count varies between retrievals and must be recorded per retrieval.
 
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.
