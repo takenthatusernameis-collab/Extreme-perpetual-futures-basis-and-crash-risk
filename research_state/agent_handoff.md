@@ -2325,3 +2325,9 @@ Report only verified findings. Do not commit unless explicitly asked.
 - Cursor advanced: `discovered_id_count` 1580, `top_rank_covered` 1875, next batch 1876–1900, `rank_frontier_exhausted` false.
 - Required checks passed: grid manifest 324 cells / config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; `.venv/bin/python -m pytest -q tests` 18 passed; `git diff --check` exit 0.
 - State unchanged otherwise (no frozen edit). No commit unless explicitly asked.
+
+## Activation 3678 completion record (2026-12-09T18:45:25Z)
+- Prior task: NO-OP — frontier advance **v75 (ranks 1876–1900) not actionable**; clock gate checked first (NOT met). Current UTC 2026-12-09T18:45:25Z < v75 cooldown deadline ≈2026-12-09T21:49:00Z (v74 retrieval 2026-12-09T18:19:00Z; cooldown ≈3.5 h). ~3 h 4 m remaining. No CoinPaprika probe performed for v75. Activation 3677 record is at line 620 of this file (inserted mid-file; not duplicated here).
+- Cheap checks verified: `date -u` = 2026-12-09T18:42:36Z, re-checked 2026-12-09T18:45:25Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output); `git diff --check` exit 0; frontier v73 sha256 `1da3fa3942866c6e35e84cdd0462f7ddd86bb4542bff3371f8876df161d9f59f` matches; frontier v74 sha256 `3891bd6e505af773b9cfa58c3bbc523e0c291629cb55df84d1e97dcee159bbd3` matches; v75 artifact absent (expected).
+- State unchanged. No frozen edit, no commit. Do not commit unless explicitly asked.
+- Activation 3679 pending: same clock gate; re-check at/after ≈2026-12-09T21:49:00Z for frontier advance v75 (ranks 1876–1900), next batch 1901–1925 after v75.
