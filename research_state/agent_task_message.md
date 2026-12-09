@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 3677
+# Agent task message (EBCR-001) — activation 3678
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 3654/3655 (NO-OP; clock gate not met) → activation 3655 (frontier advance v72 COMPLETE) → activation 3656 (v73 frontier advance pending; NO-OP) → activation 3657 (v73 frontier advance pending; NO-OP) → activation 3658 (v73 frontier advance pending; NO-OP) → activation 3659 (v73 frontier advance pending; NO-OP) → activation 3660 (v73 frontier advance pending; NO-OP) → activation 3661 (v73 frontier advance pending; NO-OP) → activation 3662 (v73 frontier advance pending; NO-OP) → activation 3663 (v73 frontier advance pending; NO-OP) → activation 3664 (v73 frontier advance pending) → activation 3665 → activation 3666 (v73 COMPLETE) → activation 3667 (v74 NO-OP) → activation 3668 (v74 NO-OP) → activation 3669 (v74 NO-OP) → activation 3670 (v74 NO-OP) → activation 3671 (v74 NO-OP) → activation 3672 (v74 NO-OP) → activation 3673 (v74 NO-OP) → activation 3674 (v74 NO-OP; gate NOT met) → activation 3675 (v74 NO-OP; gate NOT met) → activation 3676 (v74 frontier advance COMPLETE).
+- `research_state/agent_handoff.md` — activation 3654/3655 (NO-OP; clock gate not met) → activation 3655 (frontier advance v72 COMPLETE) → activation 3656 (v73 frontier advance pending; NO-OP) → activation 3657 (v73 frontier advance pending; NO-OP) → activation 3658 (v73 frontier advance pending; NO-OP) → activation 3659 (v73 frontier advance pending; NO-OP) → activation 3660 (v73 frontier advance pending; NO-OP) → activation 3661 (v73 frontier advance pending; NO-OP) → activation 3662 (v73 frontier advance pending; NO-OP) → activation 3663 (v73 frontier advance pending; NO-OP) → activation 3664 (v73 frontier advance pending) → activation 3665 → activation 3666 (v73 COMPLETE) → activation 3667 (v74 NO-OP) → activation 3668 (v74 NO-OP) → activation 3669 (v74 NO-OP) → activation 3670 (v74 NO-OP) → activation 3671 (v74 NO-OP) → activation 3672 (v74 NO-OP) → activation 3673 (v74 NO-OP) → activation 3674 (v74 NO-OP; gate NOT met) → activation 3675 (v74 NO-OP; gate NOT met) → activation 3676 (v74 frontier advance COMPLETE) → activation 3677 (v75 NO-OP; gate NOT met).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -21,7 +21,7 @@ sha256sum research_state/universe_frontier_advance_v73.json   # expect 1da3fa394
 sha256sum research_state/universe_frontier_advance_v74.json   # expect 3891bd6e505af773b9cfa58c3bbc523e0c291629cb55df84d1e97dcee159bbd3
 ```
 
-## Objective (activation 3677), priority order
+## Objective (activation 3678), priority order
 - **(a) Frontier advance v75 — ranks 1876–1900** — ONLY if now ≥ ≈2026-12-09T21:49:00Z. Follow the v74 procedure: fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v74 observed-id union = 1580 known ids), write `research_state/universe_frontier_advance_v75.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V75`, status `rank_unverified_discovery_only`. Cursor → `discovered_id_count`, `top_rank_covered` 1900, next batch 1901–1925. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (12,069 at v74).
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
 - **(c)** NO-OP per the clock gate above.
@@ -46,7 +46,7 @@ python3 -m venv .venv && .venv/bin/python -m pip install -q pytest              
 git diff --check
 ```
 
-## Verified baseline (activation 3676, 2026-12-09T18:21:00Z)
+## Verified baseline (activation 3677, 2026-12-09T18:35:37Z)
 - Clock: v74 delivered (activation 3676); v75 gate ≈2026-12-09T21:49:00Z.
 - State: config `753d9357…`; git status clean (only handoff/task-message + new `universe_frontier_advance_v74.json` untracked); git diff --check exit 0; frontier v73 sha256 `1da3fa3942866c6e35e84cdd0462f7ddd86bb4542bff3371f8876df161d9f59f` (compact content sha256 `59c764a87882ed2a2c28c10c36e559e03f952f3cf7bc67b5892a9d50aa43ccd2`); frontier v74 sha256 `3891bd6e505af773b9cfa58c3bbc523e0c291629cb55df84d1e97dcee159bbd3` (compact content sha256 `6799936920a17bf37ac7d0c2010e6e157adf0d5302ab7c5f0b7cafad6beb66ba`); v75 artifact absent (expected).
 - Frontier v74: cursor `discovered_id_count` 1580, `top_rank_covered` 1875, next batch 1876–1900, `rank_frontier_exhausted` false; source `https://api.coinpaprika.com/v1/coins`, 63,038 total / 12,069 ranked (rank ≥ 1) at this retrieval; window 1851–1875 fully populated (25/25), 22 net-new, 3 duplicates (`forky1-forky` rank 1856, `luce-luce` rank 1857, `jewel-defi-kingdoms` rank 1858), 0 symbol collisions.
