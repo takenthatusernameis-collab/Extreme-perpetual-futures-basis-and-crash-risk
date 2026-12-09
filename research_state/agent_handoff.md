@@ -327,6 +327,16 @@ Report only verified findings. Do not commit unless explicitly asked.
 - State unchanged. No frozen edit, no commit. Do not commit unless explicitly asked.
 - Activation 3666 pending: same clock gate; re-check at/after ≈2026-12-08T23:24:11Z for frontier advance v73 (ranks 1826–1850), next batch 1851–1875 after v73.
 
+## Activation 3666 completion record (2026-12-09T04:25:45Z)
+- Prior task: frontier advance **v73 (ranks 1826–1850) actionable**; clock gate met at current UTC 2026-12-09T04:24:01Z ≥ v73 cooldown deadline ≈2026-12-08T23:24:11Z (v72 retrieval 2026-12-08T19:54:11Z; cooldown ≈3.5 h).
+- Frontier advance v73 executed. CoinPaprika `/v1/coins` fresh retrieval at 2026-12-09T04:25:45Z, HTTP 200. response_sha256 `2b679901a93dee9fa437c92c74d9abd16701164adc1a18cfd816cde22de402db`; total_items_in_response 63022; ranked_items_in_response 11526 (recorded). Known-id union reconstructed v1–v72 = 1537 ids. Window 1826–1850 fully populated 25/25; net_new_candidates 21; duplicates_skipped_count 4 (`tara-taraxa` rank 1829, `oort-oort` rank 1834, `ame-amepay` rank 1841, `compasssol-solana-compass-staked-sol` rank 1844); symbol_collisions_count 1 (`CA`: new `ca-caila` rank 1849 collides with existing `ca3-ca-htb`).
+- Artifact written: `research_state/universe_frontier_advance_v73.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V73`, status `rank_unverified_discovery_only`. V73 artifact sha256 `1da3fa3942866c6e35e84cdd0462f7ddd86bb4542bff3371f8876df161d9f59f`; compact content sha256 `59c764a87882ed2a2c28c10c36e559e03f952f3cf7bc67b5892a9d50aa43ccd2` (recorded externally here; not stored self-referentially in the artifact).
+- Cursor advanced: `discovered_id_count` 1558, `top_rank_covered` 1850, next batch 1851–1875, `rank_frontier_exhausted` false.
+- Required checks passed: grid manifest 324 cells / config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; `.venv/bin/python -m pytest -q tests` 18 passed; `git diff --check` exit 0.
+- State unchanged otherwise (no frozen edit). No commit unless explicitly asked.
+
+## Activation 3667 pending: same clock gate; re-check at/after ≈2026-12-09T07:55:45Z (v73 retrieval 2026-12-09T04:25:45Z; cooldown ≈3.5 h) for frontier advance v74 (ranks 1851–1875), next batch 1876–1900 after v74.
+
 ## Activation 3349 completion record (2026-11-26T00:27:57Z)
 - Prior task: NO-OP — frontier advance **v42 (ranks 1051–1075) not actionable**; clock gate checked first (NOT met). Current UTC 2026-11-26T00:27:57Z < v42 cooldown deadline ≈2026-11-26T02:11:22Z (v41 retrieval 2026-11-25T22:41:22Z; cooldown ≈3.5 h). ~1 h 43 m remaining. No CoinPaprika probe performed for v42.
 - Cheap checks verified: `date -u` = 2026-11-26T00:27:57Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status` clean (no output); `git diff --check` exit 0; frontier v41 sha256 `852d2880f7aa004484fa735749cc87743248b07f6b343843e781946954c160f9` matches; v42 artifact absent (expected).

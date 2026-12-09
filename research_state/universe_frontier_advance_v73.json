@@ -1,0 +1,216 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V73",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-09T04:25:45.000000Z",
+  "task_activation": 3665,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V72",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-09T04:25:45.000000Z",
+    "response_sha256": "2b679901a93dee9fa437c92c74d9abd16701164adc1a18cfd816cde22de402db",
+    "total_items_in_response": 63022,
+    "ranked_items_in_response": 11526
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1826,
+      1850
+    ],
+    "known_ids_before_dedup": 1537,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 21,
+    "duplicates_skipped_count": 4,
+    "symbol_collisions_count": 1
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "vouch-vouch",
+      "rank": 1826,
+      "name": "Vouch",
+      "symbol": "VOUCH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "eliza-eliza-ai16zeliza",
+      "rank": 1827,
+      "name": "Eliza (ai16zeliza)",
+      "symbol": "ELIZA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gluteu-gluteus-maximus-by-virtuals",
+      "rank": 1828,
+      "name": "Gluteus Maximus by Virtuals",
+      "symbol": "GLUTEU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "schizo-schizo",
+      "rank": 1830,
+      "name": "SCHIZO",
+      "symbol": "SCHIZO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fomo3dfun-fomo-3d",
+      "rank": 1831,
+      "name": "FOMO 3D",
+      "symbol": "FOMO3D.FUN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "plaguecoin-this-will-spread-duplicate-1",
+      "rank": 1832,
+      "name": "This Will Spread",
+      "symbol": "PLAGUECOIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "labs-labs-group",
+      "rank": 1833,
+      "name": "LABS Group",
+      "symbol": "LABS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "jrt-jarvis-reward-token",
+      "rank": 1835,
+      "name": "Jarvis Reward Token",
+      "symbol": "JRT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gton-gton-capital",
+      "rank": 1836,
+      "name": "GTON CAPITAL",
+      "symbol": "GTON",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "timmi-timmi",
+      "rank": 1837,
+      "name": "TIMMI",
+      "symbol": "TIMMI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "king10-king",
+      "rank": 1838,
+      "name": "KING (SOL)",
+      "symbol": "KING",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fine-fine",
+      "rank": 1839,
+      "name": "FINE",
+      "symbol": "FINE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "predi-predi-by-virtuals",
+      "rank": 1840,
+      "name": "Predi by Virtuals",
+      "symbol": "PREDI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "buz-buz-economy",
+      "rank": 1842,
+      "name": "Buz Economy",
+      "symbol": "BUZ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ant-ant",
+      "rank": 1843,
+      "name": "ANT",
+      "symbol": "ANT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rato-rato-the-rat",
+      "rank": 1845,
+      "name": "Rato The Rat",
+      "symbol": "RATO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sam-samsunspor-fan-token",
+      "rank": 1846,
+      "name": "Samsunspor Fan Token",
+      "symbol": "SAM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "jimmy-jimmy-rustles",
+      "rank": 1847,
+      "name": "Jimmy Rustles",
+      "symbol": "JIMMY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xio-blockzero-labs",
+      "rank": 1848,
+      "name": "Blockzero Labs",
+      "symbol": "XIO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ca-caila",
+      "rank": 1849,
+      "name": "Caila",
+      "symbol": "CA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bunny-pancake-bunny",
+      "rank": 1850,
+      "name": "Pancake Bunny",
+      "symbol": "BUNNY",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "tara-taraxa",
+      "rank": 1829,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "oort-oort",
+      "rank": 1834,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ame-amepay",
+      "rank": 1841,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "compasssol-solana-compass-staked-sol",
+      "rank": 1844,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [
+    {
+      "symbol": "CA",
+      "new_candidate_id": "ca-caila",
+      "new_candidate_rank": 1849,
+      "existing_candidate_ids": [
+        "ca3-ca-htb"
+      ]
+    }
+  ],
+  "cursor": {
+    "discovered_id_count": 1558,
+    "top_rank_covered": 1850,
+    "next_batch_start_rank": 1851,
+    "next_batch_end_rank": 1875,
+    "rank_frontier_exhausted": false
+  }
+}
