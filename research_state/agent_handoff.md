@@ -345,6 +345,12 @@ Report only verified findings. Do not commit unless explicitly asked.
 - State unchanged. No frozen edit, no commit. Do not commit unless explicitly asked.
 - Activation 3673 pending: same clock gate; re-check at/after ≈2026-12-09T07:55:45Z for frontier advance v74 (ranks 1851–1875), next batch 1876–1900 after v74.
 
+## Activation 3673 completion record (2026-12-09T04:59:24Z)
+- Prior task: NO-OP — frontier advance **v74 (ranks 1851–1875) not actionable**; clock gate checked first (NOT met). Current UTC 2026-12-09T04:59:24Z < v74 cooldown deadline ≈2026-12-09T07:55:45Z (v73 retrieval 2026-12-09T04:25:45Z; cooldown ≈3.5 h). ~2 h 56 m remaining. No CoinPaprika probe performed for v74.
+- Cheap checks verified: `date -u` = 2026-12-09T04:59:24Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status` clean (no output); `git diff --check` exit 0; frontier v72 sha256 `4303b461461056334ff960344d0908f90507f8aec48eed2379ba6d0528e9b97e` matches; frontier v73 sha256 `1da3fa3942866c6e35e84cdd0462f7ddd86bb4542bff3371f8876df161d9f59f` matches; v74 artifact absent (expected).
+- State unchanged. No frozen edit, no commit. Do not commit unless explicitly asked.
+- Activation 3674 pending: same clock gate; re-check at/after ≈2026-12-09T07:55:45Z for frontier advance v74 (ranks 1851–1875), next batch 1876–1900 after v74.
+
 ## Activation 3666 completion record (2026-12-09T04:25:45Z)
 - Prior task: frontier advance **v73 (ranks 1826–1850) actionable**; clock gate met at current UTC 2026-12-09T04:24:01Z ≥ v73 cooldown deadline ≈2026-12-08T23:24:11Z (v72 retrieval 2026-12-08T19:54:11Z; cooldown ≈3.5 h).
 - Frontier advance v73 executed. CoinPaprika `/v1/coins` fresh retrieval at 2026-12-09T04:25:45Z, HTTP 200. response_sha256 `2b679901a93dee9fa437c92c74d9abd16701164adc1a18cfd816cde22de402db`; total_items_in_response 63022; ranked_items_in_response 11526 (recorded). Known-id union reconstructed v1–v72 = 1537 ids. Window 1826–1850 fully populated 25/25; net_new_candidates 21; duplicates_skipped_count 4 (`tara-taraxa` rank 1829, `oort-oort` rank 1834, `ame-amepay` rank 1841, `compasssol-solana-compass-staked-sol` rank 1844); symbol_collisions_count 1 (`CA`: new `ca-caila` rank 1849 collides with existing `ca3-ca-htb`).
