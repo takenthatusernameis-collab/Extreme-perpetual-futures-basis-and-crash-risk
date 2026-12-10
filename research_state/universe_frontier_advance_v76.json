@@ -1,0 +1,205 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V76",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-10T11:18:34.763872Z",
+  "task_activation": 3710,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V75",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-10T11:18:34.763872Z",
+    "response_sha256": "e4eb4b5a6bd54acf6fda631a0553819d33e748c531f4e21a0d4c4236ad9b23f2",
+    "total_items_in_response": 63038,
+    "ranked_items_in_response": 12022
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1901,
+      1925
+    ],
+    "known_ids_before_dedup": 1602,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 20,
+    "duplicates_skipped_count": 5,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "cat-cat-token",
+      "rank": 1901,
+      "name": "Cat Token",
+      "symbol": "CAT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "q-qstar",
+      "rank": 1902,
+      "name": "QSTAR",
+      "symbol": "Q*",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "null-null-matrix",
+      "rank": 1905,
+      "name": "NULL MATRIX",
+      "symbol": "NULL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tolywifhat-baby-toly-wif-hat",
+      "rank": 1906,
+      "name": "baby toly wif hat",
+      "symbol": "TOLYWIFHAT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gum-gourmet-galaxy",
+      "rank": 1907,
+      "name": "Gourmet Galaxy",
+      "symbol": "GUM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dogebase-doge-base",
+      "rank": 1908,
+      "name": "Doge Base",
+      "symbol": "DOGEBASE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "evereth-evereth",
+      "rank": 1909,
+      "name": "EverETH",
+      "symbol": "EVERETH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "applesol-dog-with-apple-in-mouth",
+      "rank": 1910,
+      "name": "dog with apple in mouth",
+      "symbol": "APPLESOL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tits-we-love-tits",
+      "rank": 1911,
+      "name": "We Love Tits",
+      "symbol": "TITS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lambow-based-lambow",
+      "rank": 1913,
+      "name": "Based Lambow",
+      "symbol": "LAMBOW",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "botify-botify",
+      "rank": 1914,
+      "name": "BOTIFY",
+      "symbol": "BOTIFY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "heidrun-heidrun",
+      "rank": 1915,
+      "name": "Heidrun",
+      "symbol": "HEIDRUN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sbr-saber",
+      "rank": 1916,
+      "name": "Saber",
+      "symbol": "SBR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "urmom-urmom2",
+      "rank": 1917,
+      "name": "Urmom",
+      "symbol": "URMOM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "holy-holy-coin",
+      "rank": 1918,
+      "name": "Holy Coin",
+      "symbol": "HOLY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "drip-metadrip",
+      "rank": 1919,
+      "name": "Metadrip",
+      "symbol": "DRIP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wifi-wifi",
+      "rank": 1921,
+      "name": "WIFI",
+      "symbol": "WIFI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pnd-pandacoin",
+      "rank": 1922,
+      "name": "Pandacoin",
+      "symbol": "PND",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tmon-toyota-tokenized-stock-ondo",
+      "rank": 1923,
+      "name": "Toyota Tokenized Stock (Ondo) ",
+      "symbol": "TMON",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "k-sidekick",
+      "rank": 1925,
+      "name": "Sidekick",
+      "symbol": "K",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "fanc-fanc",
+      "rank": 1903,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "nomai-nomai",
+      "rank": 1904,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "compasssol-solana-compass-staked-sol",
+      "rank": 1912,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "wadu-wadu",
+      "rank": 1920,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "sanwch-ask-the-sandwich-by-virtuals",
+      "rank": 1924,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1622,
+    "top_rank_covered": 1925,
+    "next_batch_start_rank": 1926,
+    "next_batch_end_rank": 1950,
+    "rank_frontier_exhausted": false
+  }
+}
