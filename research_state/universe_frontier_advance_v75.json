@@ -1,0 +1,209 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V75",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-10T07:43:03.467538Z",
+  "task_activation": 3682,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V74",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-10T07:43:03.467538Z",
+    "response_sha256": "360ce05ac0a267e88d707e03850af027adf3c502b531c5be4345499dec451432",
+    "total_items_in_response": 63038,
+    "ranked_items_in_response": 12031
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1876,
+      1900
+    ],
+    "known_ids_before_dedup": 1580,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 22,
+    "duplicates_skipped_count": 3,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "starl-starlink",
+      "rank": 1876,
+      "name": "StarLink",
+      "symbol": "STARL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dip-doginthpool",
+      "rank": 1878,
+      "name": "doginthpool",
+      "symbol": "DIP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "doge-baby-doge-baby",
+      "rank": 1879,
+      "name": "Doge Baby",
+      "symbol": "DOGE BABY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sandy-sandy-codex",
+      "rank": 1880,
+      "name": "Sandy Codex",
+      "symbol": "SANDY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dope7-department-of-propaganda-everywhere",
+      "rank": 1881,
+      "name": "Department Of Propaganda Everywhere",
+      "symbol": "DOPE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bcd-bitcoin-diamond",
+      "rank": 1882,
+      "name": "Bitcoin Diamond",
+      "symbol": "BCD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shiro2-shiro-the-buddy",
+      "rank": 1883,
+      "name": "Shiro the Buddy",
+      "symbol": "SHIRO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pop-zypher-network",
+      "rank": 1884,
+      "name": "Zypher Network",
+      "symbol": "POP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "morse-morsedn404",
+      "rank": 1885,
+      "name": "MorseDN404",
+      "symbol": "MORSE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bop-boring-protocol",
+      "rank": 1886,
+      "name": "Boring Protocol ",
+      "symbol": "BOP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bitdog-bitdog",
+      "rank": 1887,
+      "name": "bitdog",
+      "symbol": "BITDOG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sphynx-sphynx-labs-v2",
+      "rank": 1888,
+      "name": "Sphynx Labs v2",
+      "symbol": "SPHYNX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "monasol-mona-arcane",
+      "rank": 1889,
+      "name": "Mona Arcane",
+      "symbol": "MONASOL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "aitech-solidus-ai-tech",
+      "rank": 1892,
+      "name": "Solidus AI Tech",
+      "symbol": "AITECH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pepo-pepo",
+      "rank": 1893,
+      "name": "PEPO",
+      "symbol": "PEPO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "achi-achi",
+      "rank": 1894,
+      "name": "achi",
+      "symbol": "ACHI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "frts-fruits",
+      "rank": 1895,
+      "name": "Fruits",
+      "symbol": "FRTS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cub-cub-finance",
+      "rank": 1896,
+      "name": "Cub Finance",
+      "symbol": "CUB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "grift1-orbit",
+      "rank": 1897,
+      "name": "ORBIT",
+      "symbol": "GRIFT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "clams-artificial-isle-clams",
+      "rank": 1898,
+      "name": "Artificial Isle Clams",
+      "symbol": "CLAMS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nub-nubcat",
+      "rank": 1899,
+      "name": "nubcat",
+      "symbol": "NUB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "maga-maga-hat",
+      "rank": 1900,
+      "name": "MAGA Hat",
+      "symbol": "MAGA",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "ant-ant",
+      "rank": 1877,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "time-chronotech",
+      "rank": 1890,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "tara-taraxa",
+      "rank": 1891,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1602,
+    "top_rank_covered": 1900,
+    "next_batch_start_rank": 1901,
+    "next_batch_end_rank": 1925,
+    "rank_frontier_exhausted": false
+  }
+}
