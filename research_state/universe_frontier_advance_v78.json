@@ -1,0 +1,201 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V78",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-11T15:44:14.503694Z",
+  "task_activation": 3734,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V77",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-11T15:44:14.503694Z",
+    "response_sha256": "36d0c5fa17d007649b0eb44ce43918bb5e06b7114b7bd9edfac5f1e1872ce3fa",
+    "total_items_in_response": 63075,
+    "ranked_items_in_response": 12438
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1951,
+      1975
+    ],
+    "known_ids_before_dedup": 1643,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 18,
+    "duplicates_skipped_count": 7,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "waifu1-waifu",
+      "rank": 1951,
+      "name": "Waifu",
+      "symbol": "WAIFU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pandu-pandu-pandas",
+      "rank": 1952,
+      "name": "Pandu Pandas",
+      "symbol": "PANDU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gobi-gverse-artist-take-over",
+      "rank": 1953,
+      "name": "GOBI",
+      "symbol": "GOBI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "peaceguy-peace-guy",
+      "rank": 1954,
+      "name": "Peace Guy",
+      "symbol": "PEACEGUY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "usr-resolv-usr",
+      "rank": 1955,
+      "name": "Resolv USR",
+      "symbol": "USR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wlfi-wen-lambo-financial",
+      "rank": 1957,
+      "name": "Wen Lambo Financial",
+      "symbol": "WLFI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sqrcat-sqrcat",
+      "rank": 1958,
+      "name": "SQRCAT",
+      "symbol": "SQRCAT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kimchi-kimchifinance",
+      "rank": 1960,
+      "name": "KIMCHI.finance",
+      "symbol": "KIMCHI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "legend2-legend",
+      "rank": 1961,
+      "name": "Legend",
+      "symbol": "LEGEND",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "df-dforce-token",
+      "rank": 1962,
+      "name": "dForce Token",
+      "symbol": "DF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "seamania-seamania",
+      "rank": 1963,
+      "name": "SEAMANIA",
+      "symbol": "SEAMANIA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "btcz-bitcoinz",
+      "rank": 1965,
+      "name": "BitcoinZ",
+      "symbol": "BTCZ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ppc-peercoin",
+      "rank": 1968,
+      "name": "Peercoin",
+      "symbol": "PPC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "koala-koalabear",
+      "rank": 1969,
+      "name": "Koalabear",
+      "symbol": "KOALA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nyc-newyorkcoin",
+      "rank": 1970,
+      "name": "NewYorkCoin",
+      "symbol": "NYC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "monsta-based-monsta",
+      "rank": 1971,
+      "name": "Based Monsta",
+      "symbol": "MONSTA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "zkwasm-zkwasm",
+      "rank": 1972,
+      "name": "ZKWASM",
+      "symbol": "ZKWASM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wint-whale-intel",
+      "rank": 1973,
+      "name": "Whale Intel",
+      "symbol": "WINT",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "ami-avax-meme-index",
+      "rank": 1956,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "albt-allianceblock",
+      "rank": 1959,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "sip-space-sip",
+      "rank": 1964,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "chai-chaisavings",
+      "rank": 1966,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "sph-spheroid-universe",
+      "rank": 1967,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "wepeople-constitutiondao-wormhole",
+      "rank": 1974,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dogebase-doge-base",
+      "rank": 1975,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1661,
+    "top_rank_covered": 1975,
+    "next_batch_start_rank": 1976,
+    "next_batch_end_rank": 2000,
+    "rank_frontier_exhausted": false
+  }
+}
