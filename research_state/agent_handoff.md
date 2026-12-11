@@ -66,6 +66,13 @@ Report only verified findings. Do not commit unless explicitly asked.
 - Activation 3743 pending: same clock gate; re-check at/after ≈2026-12-11T19:14:14Z for frontier advance v79 (ranks 1976–2000), next batch 2001–2025 after v79.
 - Initial task message for 3743 written to `research_state/agent_task_message.md` at operator request.
 
+## Activation 3743 completion record (2026-12-11T17:26:10Z)
+- Prior task: NO-OP — frontier advance **v79 (ranks 1976–2000) not actionable**; clock gate checked first (NOT met). Current UTC 2026-12-11T17:26:10Z < v79 cooldown deadline ≈2026-12-11T19:14:14Z (v78 retrieval 2026-12-11T15:44:14Z; cooldown ≈3.5 h). ~1 h 48 m remaining. No CoinPaprika probe performed for v79.
+- Cheap checks verified: `date -u` = 2026-12-11T17:26:10Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status` clean (no output); `git diff --check` exit 0; frontier v76 sha256 `018530bff8f1f3a253bf3efb186b7932075053490b3b75925b7d0227e50a9717` matches; frontier v77 sha256 `97a5cd2146f396fccbf4bf2280d45306fb08d8647fca669959a2b703bd876349` matches; frontier v78 sha256 `418dbc6359e7a2ccc0f11a80161ccdb5d87796d67386500e25d29a86db2be223` matches; v79 artifact absent (expected).
+- State unchanged. No frozen edit, no commit. Do not commit unless explicitly asked.
+- Activation 3744 pending: same clock gate; re-check at/after ≈2026-12-11T19:14:14Z for frontier advance v79 (ranks 1976–2000), next batch 2001–2025 after v79.
+- Initial task message for 3744 written to `research_state/agent_task_message.md` at operator request.
+
 ## Activation 3729 completion record (2026-12-11T01:05:42Z)
 - Prior task: NO-OP — frontier advance **v78 (ranks 1951–1975) not actionable**; clock gate checked first (NOT met). Current UTC 2026-12-11T01:05:42Z < v78 cooldown deadline ≈2026-12-11T04:06:12Z (v77 retrieval 2026-12-11T00:36:12Z; cooldown ≈3.5 h). ~3 h remaining. No CoinPaprika probe performed for v78.
 - Cheap checks verified: `date -u` = 2026-12-11T01:05:42Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status` clean (no output); `git diff --check` exit 0; frontier v75 sha256 `e5abaef0aee453afcc4a23f39a2fff806d0a7972ecc3a9b7326ec2c0d138c06c` matches; frontier v76 sha256 `018530bff8f1f3a253bf3efb186b7932075053490b3b75925b7d0227e50a9717` matches; frontier v77 sha256 `97a5cd2146f396fccbf4bf2280d45306fb08d8647fca669959a2b703bd876349` matches; v78 artifact absent (expected).
