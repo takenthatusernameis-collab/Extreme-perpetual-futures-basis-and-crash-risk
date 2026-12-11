@@ -1,0 +1,207 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V77",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-11T00:36:12.811899Z",
+  "task_activation": 3722,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V76",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-11T00:36:12.811899Z",
+    "response_sha256": "a8c7cf5ecee220f67340b19bf06a7a905e4da522d3a65b4965e38c18a9d53c4c",
+    "total_items_in_response": 63058,
+    "ranked_items_in_response": 12167
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1926,
+      1950
+    ],
+    "known_ids_before_dedup": 1622,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 21,
+    "duplicates_skipped_count": 4,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "coco-coco-coin",
+      "rank": 1926,
+      "name": "COCO COIN",
+      "symbol": "COCO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "quant3-gen-z-quant",
+      "rank": 1927,
+      "name": "Gen Z Quant",
+      "symbol": "QUANT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mschina-miss-china",
+      "rank": 1928,
+      "name": "Miss China",
+      "symbol": "MSCHINA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rageguy-fffffffffffffuuuuuuuuuuuuuuuu",
+      "rank": 1929,
+      "name": "FFFFFFFFFFFFFUUUUUUUUUUUUUUUU",
+      "symbol": "RAGEGUY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wizard-wizard-gang",
+      "rank": 1930,
+      "name": "Wizard Gang",
+      "symbol": "WIZARD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ami-avax-meme-index",
+      "rank": 1931,
+      "name": "AVAX Meme Index",
+      "symbol": "AMI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "chai-chaisavings",
+      "rank": 1932,
+      "name": "CHAISavings",
+      "symbol": "CHAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mxx-multiplier",
+      "rank": 1936,
+      "name": "Multiplier",
+      "symbol": "MXX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "collect-gocollect",
+      "rank": 1937,
+      "name": "GoCollect",
+      "symbol": "COLLECT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "esd-empty-set-dollar",
+      "rank": 1939,
+      "name": "Empty Set Dollar",
+      "symbol": "ESD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "block-blockasset",
+      "rank": 1940,
+      "name": "Blockasset",
+      "symbol": "BLOCK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "emp-empyreal",
+      "rank": 1941,
+      "name": "Empyreal",
+      "symbol": "EMP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dbs2-dead-butt-society",
+      "rank": 1942,
+      "name": "Dead Butt Society",
+      "symbol": "DBS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "orion-orion-money",
+      "rank": 1943,
+      "name": "Orion Money",
+      "symbol": "ORION",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sph-spheroid-universe",
+      "rank": 1944,
+      "name": "Spheroid Universe",
+      "symbol": "SPH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "astroid-astroid",
+      "rank": 1945,
+      "name": "Astroid",
+      "symbol": "ASTROID",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fxt-frog-x-toad-6900",
+      "rank": 1946,
+      "name": "Frog X Toad 6900",
+      "symbol": "FXT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "aimonica-aimonica-brands",
+      "rank": 1947,
+      "name": "Aimonica Brands",
+      "symbol": "AIMONICA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "goosepumps-goosepumpsai",
+      "rank": 1948,
+      "name": "GoosepumpsAI",
+      "symbol": "GOOSEPUMPS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "heria-astheria",
+      "rank": 1949,
+      "name": "Astheria",
+      "symbol": "HERIA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "aria-aria",
+      "rank": 1950,
+      "name": "Aria",
+      "symbol": "ARIA",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "bsty-globalboost-y",
+      "rank": 1933,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "biollm-biollm",
+      "rank": 1934,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "forky1-forky",
+      "rank": 1935,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ant-ant",
+      "rank": 1938,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1643,
+    "top_rank_covered": 1950,
+    "next_batch_start_rank": 1951,
+    "next_batch_end_rank": 1975,
+    "rank_frontier_exhausted": false
+  }
+}
