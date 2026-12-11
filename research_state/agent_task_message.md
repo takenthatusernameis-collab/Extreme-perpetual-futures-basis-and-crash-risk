@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 3751
+# Agent task message (EBCR-001) — activation 3752
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 3750 NO-OP record (2026-12-11T18:29:36Z) appended at end of file; activation 3734 EXECUTED v78 record is the latest material state change. See also `research_state/agent_task_message.md` (activation 3751, this file).
+- `research_state/agent_handoff.md` — activation 3751 NO-OP record (2026-12-11T18:45:02Z) appended at end of file; activation 3734 EXECUTED v78 record is the latest material state change. See also `research_state/agent_task_message.md` (activation 3752, this file).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -22,7 +22,7 @@ sha256sum research_state/universe_frontier_advance_v77.json   # expect 97a5cd214
 sha256sum research_state/universe_frontier_advance_v78.json   # expect 418dbc6359e7a2ccc0f11a80161ccdb5d87796d67386500e25d29a86db2be223
 ```
 
-## Objective (activation 3751), priority order
+## Objective (activation 3752), priority order
 - **(a) Frontier advance v79 — ranks 1976–2000** — ONLY if now ≥ ≈2026-12-11T19:14:14Z. Follow the v78 procedure (`scripts/advance_frontier_v78.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v78 observed-id union = 1661 known ids), write `research_state/universe_frontier_advance_v79.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V79`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation. Cursor → `discovered_id_count`, `top_rank_covered` 2000, next batch 2001–2025. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (12,438 at v78).
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
 - **(c)** NO-OP per the clock gate above.
@@ -47,11 +47,11 @@ python3 -m venv .venv && .venv/bin/python -m pip install -q pytest              
 git diff --check
 ```
 
-## Verified baseline (activation 3750, 2026-12-11T18:29:36Z)
-- Clock: v78 delivered (activation 3734); v79 gate ≈2026-12-11T19:14:14Z; 3750 was a NO-OP before the gate (~44 m remaining at check).
+## Verified baseline (activation 3751, 2026-12-11T18:45:02Z)
+- Clock: v78 delivered (activation 3734); v79 gate ≈2026-12-11T19:14:14Z; 3751 was a NO-OP before the gate (~29 m remaining at check).
 - State: config `753d9357…`; git status clean before the handoff/task-message update; git diff --check exit 0; frontier v76 sha256 `018530bff8f1f3a253bf3efb186b7932075053490b3b75925b7d0227e50a9717`; frontier v77 sha256 `97a5cd2146f396fccbf4bf2280d45306fb08d8647fca669959a2b703bd876349`; frontier v78 sha256 `418dbc6359e7a2ccc0f11a80161ccdb5d87796d67386500e25d29a86db2be223` (compact content sha256 `9ab7ea8270a6ce6b1f1d25cb57797bc050bcdc153ffd3fab34301c0c26d080ad`); v79 artifact absent (expected).
 - Frontier v78: cursor `discovered_id_count` 1661, `top_rank_covered` 1975, next batch 1976–2000, `rank_frontier_exhausted` false; source `https://api.coinpaprika.com/v1/coins`, 63,075 total / 12,438 ranked (rank ≥ 1) at this retrieval; window 1951–1975 fully populated (25/25), 18 net-new, 7 duplicates (`ami-avax-meme-index` rank 1956, `albt-allianceblock` rank 1959, `sip-space-sip` rank 1964, `chai-chaisavings` rank 1966, `sph-spheroid-universe` rank 1967, `wepeople-constitutiondao-wormhole` rank 1974, `dogebase-doge-base` rank 1975), 0 symbol collisions.
-- Tests: **18 passed** at activation 3734; grid manifest 324 cells / `config_sha256 55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`. Not re-run at 3750 (no code/test/config change).
+- Tests: **18 passed** at activation 3734; grid manifest 324 cells / `config_sha256 55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`. Not re-run at 3751 (no code/test/config change).
 
 ## Known open blockers
 Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; EBCR-H002/H003/H004 gated as above; frontier discovery open-ended at rank 1975 (no tight polling; cooldown until ≈2026-12-11T19:14:14Z); source `ranked_items_in_response` count varies between retrievals and must be recorded per retrieval.
