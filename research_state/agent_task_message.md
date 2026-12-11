@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 3729
+# Agent task message (EBCR-001) — activation 3730
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 3728 NO-OP record (2026-12-11T00:59:54Z) appended above the 3727 record; top snapshot dated 3720 is stale and superseded by the 3722 execution record. See also `research_state/agent_task_message.md` (activation 3729, this file).
+- `research_state/agent_handoff.md` — activation 3729 NO-OP record (2026-12-11T01:05:42Z) appended above the 3728 record; top snapshot dated 3720 is stale and superseded by the 3722 execution record. See also `research_state/agent_task_message.md` (activation 3730, this file).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -22,8 +22,8 @@ sha256sum research_state/universe_frontier_advance_v76.json   # expect 018530bff
 sha256sum research_state/universe_frontier_advance_v77.json   # expect 97a5cd2146f396fccbf4bf2280d45306fb08d8647fca669959a2b703bd876349
 ```
 
-## Objective (activation 3729), priority order
-- **(a) Frontier advance v78 — ranks 1951–1975** — ONLY if now ≥ ≈2026-12-11T04:06:12Z. Follow the v77 procedure (`scripts/advance_frontier_v77.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v77 observed-id union = 1643 known ids), write `research_state/universe_frontier_advance_v78.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V78`, status `rank_unverified_discovery_only`, `task_activation` 3729. Cursor → `discovered_id_count`, `top_rank_covered` 1975, next batch 1976–2000. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (12,167 at v77).
+## Objective (activation 3730), priority order
+- **(a) Frontier advance v78 — ranks 1951–1975** — ONLY if now ≥ ≈2026-12-11T04:06:12Z. Follow the v77 procedure (`scripts/advance_frontier_v77.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v77 observed-id union = 1643 known ids), write `research_state/universe_frontier_advance_v78.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V78`, status `rank_unverified_discovery_only`, `task_activation` 3730. Cursor → `discovered_id_count`, `top_rank_covered` 1975, next batch 1976–2000. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (12,167 at v77).
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
 - **(c)** NO-OP per the clock gate above.
 
@@ -47,7 +47,7 @@ python3 -m venv .venv && .venv/bin/python -m pip install -q pytest              
 git diff --check
 ```
 
-## Verified baseline (activation 3728, 2026-12-11T00:59:54Z)
+## Verified baseline (activation 3729, 2026-12-11T01:05:42Z)
 - Clock: v77 delivered (activation 3722); v78 gate ≈2026-12-11T04:06:12Z.
 - State: config `753d9357…`; git diff --check exit 0; frontier v75 sha256 `e5abaef0aee453afcc4a23f39a2fff806d0a7972ecc3a9b7326ec2c0d138c06c`; frontier v76 sha256 `018530bff8f1f3a253bf3efb186b7932075053490b3b75925b7d0227e50a9717`; frontier v77 sha256 `97a5cd2146f396fccbf4bf2280d45306fb08d8647fca669959a2b703bd876349` (compact content sha256 `e213312bfc200d0da015995c61838b1dfe5c03e9cd77e967a14fed26afae197d`); v78 artifact absent (expected).
 - Frontier v77: cursor `discovered_id_count` 1643, `top_rank_covered` 1950, next batch 1951–1975, `rank_frontier_exhausted` false; source `https://api.coinpaprika.com/v1/coins`, 63,058 total / 12,167 ranked (rank ≥ 1) at this retrieval; window 1926–1950 fully populated (25/25), 21 net-new, 4 duplicates (`bsty-globalboost-y` rank 1933, `biollm-biollm` rank 1934, `forky1-forky` rank 1935, `ant-ant` rank 1938), 0 symbol collisions.
