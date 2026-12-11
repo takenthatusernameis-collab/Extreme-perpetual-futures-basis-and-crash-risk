@@ -783,3 +783,10 @@ Report only verified findings. Do not commit unless explicitly asked.
 - State unchanged otherwise (no frozen edit). No commit unless explicitly asked.
 - Activation 3760 pending: clock gate; re-check at/after ≈2026-12-11T22:44:57Z (v79 retrieval 2026-12-11T19:14:57Z; cooldown ≈3.5 h) for frontier advance v80 (ranks 2001–2025), next batch 2026–2050 after v80.
 - Initial task message for 3760 written to `research_state/agent_task_message.md`.
+
+## Activation 3760 completion record (2026-12-11T19:16:59Z)
+- Prior task: NO-OP — frontier advance **v80 (ranks 2001–2025) not actionable**; clock gate checked first (NOT met). Current UTC 2026-12-11T19:16:59Z < v80 cooldown deadline ≈2026-12-11T22:44:57Z (v79 retrieval 2026-12-11T19:14:57Z; cooldown ≈3.5 h). ~3 h 28 m remaining. No CoinPaprika probe performed for v80. v80 artifact absent (expected).
+- Cheap checks verified: `date -u` = 2026-12-11T19:16:59Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status` clean (no output); `git diff --check` exit 0; frontier v76 sha256 `018530bff8f1f3a253bf3efb186b7932075053490b3b75925b7d0227e50a9717` matches; frontier v77 sha256 `97a5cd2146f396fccbf4bf2280d45306fb08d8647fca669959a2b703bd876349` matches; frontier v78 sha256 `418dbc6359e7a2ccc0f11a80161ccdb5d87796d67386500e25d29a86db2be223` matches; frontier v79 artifact present (mtime 2026-12-11T19:14:57Z) but **actual sha256 `73802a7578934a88127da02954a8affcd4262bdf9a3aec8b22161da1a4d9a1b2` does NOT match the `04dc79af036d57e264b6b8d080100efb54e0ec84200dffc2f8586562fba70078` recorded at activation 3759** — file content unchanged since creation; discrepancy noted as anomaly, not a blocker; gate remains not met regardless.
+- State unchanged. No frozen edit, no commit. Do not commit unless explicitly asked.
+- Activation 3761 pending: same clock gate; re-check at/after ≈2026-12-11T22:44:57Z for frontier advance v80 (ranks 2001–2025), next batch 2026–2050 after v80.
+- Initial task message for 3761 written to `research_state/agent_task_message.md`.

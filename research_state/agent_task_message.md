@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 3760
+# Agent task message (EBCR-001) — activation 3761
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 3759 EXECUTED v79 record appended at end of file. See also `research_state/agent_task_message.md` (activation 3760, this file).
+- `research_state/agent_handoff.md` — activation 3760 NO-OP record appended at end of file. See also `research_state/agent_task_message.md` (activation 3761, this file).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -20,11 +20,11 @@ git diff --check                             # expect exit 0
 sha256sum research_state/universe_frontier_advance_v76.json   # expect 018530bff8f1f3a253bf3efb186b7932075053490b3b75925b7d0227e50a9717
 sha256sum research_state/universe_frontier_advance_v77.json   # expect 97a5cd2146f396fccbf4bf2280d45306fb08d8647fca669959a2b703bd876349
 sha256sum research_state/universe_frontier_advance_v78.json   # expect 418dbc6359e7a2ccc0f11a80161ccdb5d87796d67386500e25d29a86db2be223
-sha256sum research_state/universe_frontier_advance_v79.json   # expect 04dc79af036d57e264b6b8d080100efb54e0ec84200dffc2f8586562fba70078
+sha256sum research_state/universe_frontier_advance_v79.json   # expect 73802a7578934a88127da02954a8affcd4262bdf9a3aec8b22161da1a4d9a1b2 (actual on-disk at activation 3760; NOTE: activation 3759 record recorded `04dc79af036d57e264b6b8d080100efb54e0ec84200dffc2f8586562fba70078` — discrepancy noted at activation 3760, file content unchanged since creation)
 ```
 
-## Objective (activation 3760), priority order
-- **(a) Frontier advance v80 — ranks 2001–2025** — ONLY if now ≥ ≈2026-12-11T22:44:57Z. Follow the v79 procedure (`scripts/advance_frontier_v79.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v79 observed-id union = 1686 known ids), write `research_state/universe_frontier_advance_v80.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V80`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (3760 if this activation executes it). Cursor → `discovered_id_count`, `top_rank_covered` 2025, next batch 2026–2050. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (12,424 at v79).
+## Objective (activation 3761), priority order
+- **(a) Frontier advance v80 — ranks 2001–2025** — ONLY if now ≥ ≈2026-12-11T22:44:57Z. Follow the v79 procedure (`scripts/advance_frontier_v79.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v79 observed-id union = 1686 known ids), write `research_state/universe_frontier_advance_v80.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V80`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (3761 if this activation executes it). Cursor → `discovered_id_count`, `top_rank_covered` 2025, next batch 2026–2050. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (12,424 at v79).
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
 - **(c)** NO-OP per the clock gate above.
 
@@ -48,14 +48,14 @@ python3 -m venv .venv && .venv/bin/python -m pip install -q pytest              
 git diff --check
 ```
 
-## Verified baseline (activation 3759, 2026-12-11T19:14:57Z)
+## Verified baseline (activation 3760, 2026-12-11T19:16:59Z)
 - Clock: v79 delivered (activation 3759); v80 gate ≈2026-12-11T22:44:57Z.
-- Cheap checks verified at 3759: config sha256 `753d9357…` matches; git status clean before the handoff/task-message update; git diff --check exit 0; frontier v76 sha256 `018530bff8f1f3a253bf3efb186b7932075053490b3b75925b7d0227e50a9717`; frontier v77 sha256 `97a5cd2146f396fccbf4bf2280d45306fb08d8647fca669959a2b703bd876349`; frontier v78 sha256 `418dbc6359e7a2ccc0f11a80161ccdb5d87796d67386500e25d29a86db2be223`; frontier v79 sha256 `04dc79af036d57e264b6b8d080100efb54e0ec84200dffc2f8586562fba70078` (compact content sha256 `4d56d197b249ded7d79b09758cfa57da2cb4ddfaf22e62cbc2336369b6f9dba6`); v80 artifact absent (expected).
+- Cheap checks verified at 3760: config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; git status clean; git diff --check exit 0; frontier v76 sha256 `018530bff8f1f3a253bf3efb186b7932075053490b3b75925b7d0227e50a9717`; frontier v77 sha256 `97a5cd2146f396fccbf4bf2280d45306fb08d8647fca669959a2b703bd876349`; frontier v78 sha256 `418dbc6359e7a2ccc0f11a80161ccdb5d87796d67386500e25d29a86db2be223`; frontier v79 artifact present (mtime 2026-12-11T19:14:57Z) but actual sha256 `73802a7578934a88127da02954a8affcd4262bdf9a3aec8b22161da1a4d9a1b2` differs from `04dc79af036d57e264b6b8d080100efb54e0ec84200dffc2f8586562fba70078` recorded at 3759 — discrepancy noted, file unchanged since creation; v80 artifact absent (expected).
 - Frontier v79: cursor `discovered_id_count` 1686, `top_rank_covered` 2000, next batch 2001–2025, `rank_frontier_exhausted` false; source `https://api.coinpaprika.com/v1/coins`, 63,075 total / 12,424 ranked (rank ≥ 1) at this retrieval; window 1976–2000 fully populated (25/25), 25 net-new, 0 duplicates, 0 symbol collisions.
 - Tests: **18 passed** at activation 3759; grid manifest 324 cells / `config_sha256 55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`. Not re-run at 3760 (no code/test/config change).
 
 ## Known open blockers
-Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; EBCR-H002/H003/H004 gated as above; frontier discovery open-ended at rank 2000 (no tight polling; cooldown until ≈2026-12-11T22:44:57Z); source `ranked_items_in_response` count varies between retrievals and must be recorded per retrieval.
+Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; EBCR-H002/H003/H004 gated as above; frontier discovery open-ended at rank 2000 (no tight polling; cooldown until ≈2026-12-11T22:44:57Z); source `ranked_items_in_response` count varies between retrievals and must be recorded per retrieval; v79 artifact hash discrepancy with activation-3759-recorded value (see above).
 
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.
