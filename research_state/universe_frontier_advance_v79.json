@@ -1,0 +1,214 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V79",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-11T19:14:57.868277Z",
+  "task_activation": 3759,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V78",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-11T19:14:57.868277Z",
+    "response_sha256": "a5a33f8a4a4ae63efa87176ae6063158d019f7dbee74eaefeceaba6d541a7e70",
+    "total_items_in_response": 63075,
+    "ranked_items_in_response": 12424
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      1976,
+      2000
+    ],
+    "known_ids_before_dedup": 1661,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 25,
+    "duplicates_skipped_count": 0,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "sharbi-sharbi",
+      "rank": 1976,
+      "name": "SHARBI",
+      "symbol": "SHARBI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "chkn-chickencoin",
+      "rank": 1977,
+      "name": "Chickencoin",
+      "symbol": "CHKN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dark-dark-eclipse",
+      "rank": 1978,
+      "name": "Dark Eclipse",
+      "symbol": "DARK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "flow-flow-agent",
+      "rank": 1979,
+      "name": "Flow Agent",
+      "symbol": "FLOW",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vega-vega-protocol",
+      "rank": 1980,
+      "name": "Vega Protocol",
+      "symbol": "VEGA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "prl-the-parallel",
+      "rank": 1981,
+      "name": "The Parallel",
+      "symbol": "PRL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rchv-archivas",
+      "rank": 1982,
+      "name": "Archivas",
+      "symbol": "RCHV",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gmon-magma",
+      "rank": 1983,
+      "name": "Magma",
+      "symbol": "GMON",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "urc-unrealcoin",
+      "rank": 1984,
+      "name": "Unrealcoin",
+      "symbol": "URC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cdpanda-cdpanda",
+      "rank": 1985,
+      "name": "CDPANDA",
+      "symbol": "$CDPANDA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xmw-morphware",
+      "rank": 1986,
+      "name": "Morphware",
+      "symbol": "XMW",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mwm-metaworldmemes",
+      "rank": 1987,
+      "name": "MetaWorldMemes",
+      "symbol": "MWM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wcfg-wrapped-centrifuge",
+      "rank": 1988,
+      "name": "Wrapped Centrifuge",
+      "symbol": "WCFG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pai-parrot-usd",
+      "rank": 1989,
+      "name": "Parrot USD",
+      "symbol": "PAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "noesis-noesis-network",
+      "rank": 1990,
+      "name": "NOESIS Network",
+      "symbol": "NOESIS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "poncho-poncho",
+      "rank": 1991,
+      "name": "Poncho",
+      "symbol": "PONCHO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tardi-tardi",
+      "rank": 1992,
+      "name": "Tardi",
+      "symbol": "TARDI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "stos-stratos",
+      "rank": 1993,
+      "name": "Stratos",
+      "symbol": "STOS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hunny-hunny-finance",
+      "rank": 1994,
+      "name": "Hunny Finance",
+      "symbol": "HUNNY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xnpcs-npcs-ai",
+      "rank": 1995,
+      "name": "NPCS AI",
+      "symbol": "XNPCS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "chaos4-chaos-and-disorder",
+      "rank": 1996,
+      "name": "chaos and disorder",
+      "symbol": "CHAOS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xtp-tap",
+      "rank": 1997,
+      "name": "Tap",
+      "symbol": "XTP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ucash-universal-cash",
+      "rank": 1998,
+      "name": "UNIVERSAL CASH",
+      "symbol": "UCASH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "intl-interlink",
+      "rank": 1999,
+      "name": "InterLink",
+      "symbol": "$INTL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gudtek-ai16zterminalfartarczerellmswarm",
+      "rank": 2000,
+      "name": "ai16zterminalfartARCzereLLMswarm",
+      "symbol": "GUDTEK",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1686,
+    "top_rank_covered": 2000,
+    "next_batch_start_rank": 2001,
+    "next_batch_end_rank": 2025,
+    "rank_frontier_exhausted": false
+  }
+}
