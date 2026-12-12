@@ -59,6 +59,12 @@ Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not rep
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.
 
+## Activation 3768 completion record (2026-12-12T09:11:57Z)
+- Prior task: NO-OP — frontier advance **v81 (ranks 2026–2050) not actionable**; clock gate checked first (NOT met). Current UTC 2026-12-12T09:11:57Z < v81 cooldown deadline ≈2026-12-12T11:44:26Z (v80 retrieval 2026-12-12T08:09:26Z; cooldown ≈3.5 h). ~2 h 33 m remaining. No CoinPaprika probe performed for v81.
+- Cheap checks verified: `date -u` = 2026-12-12T09:11:57Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status` clean (no output); `git diff --check` exit 0; frontier v80 sha256 `4ad21b00ee36f88b79f05a102390f82d42e2b86a10ebd640b92972aa24eb19f9` matches; v81 artifact absent (expected).
+- State unchanged. No frozen edit, no commit. Do not commit unless explicitly asked.
+- Activation 3769 pending: same clock gate; re-check at/after ≈2026-12-12T11:44:26Z for frontier advance v81 (ranks 2026–2050), next batch 2051–2075 after v81.
+
 ## Activation 3742 completion record (2026-12-11T17:17:38Z)
 - Prior task: NO-OP — frontier advance **v79 (ranks 1976–2000) not actionable**; clock gate checked first (NOT met). Current UTC 2026-12-11T17:17:38Z < v79 cooldown deadline ≈2026-12-11T19:14:14Z (v78 retrieval 2026-12-11T15:44:14Z; cooldown ≈3.5 h). ~1 h 57 m remaining. No CoinPaprika probe performed for v79.
 - Cheap checks verified: `date -u` = 2026-12-11T17:17:38Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status` clean (no output); `git diff --check` exit 0; frontier v76 sha256 `018530bff8f1f3a253bf3efb186b7932075053490b3b75925b7d0227e50a9717` matches; frontier v77 sha256 `97a5cd2146f396fccbf4bf2280d45306fb08d8647fca669959a2b703bd876349` matches; frontier v78 sha256 `418dbc6359e7a2ccc0f11a80161ccdb5d87796d67386500e25d29a86db2be223` matches; v79 artifact absent (expected).
