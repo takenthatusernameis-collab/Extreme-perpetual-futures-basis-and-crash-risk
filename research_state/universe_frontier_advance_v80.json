@@ -1,0 +1,203 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V80",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-12T08:09:26.850474Z",
+  "task_activation": 3763,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V79",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-12T08:09:26.850474Z",
+    "response_sha256": "6c973c5e65dd12f4fcc6b6c2226d3f397e4e3e268419f258901aea0a51df52fa",
+    "total_items_in_response": 63075,
+    "ranked_items_in_response": 11798
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2001,
+      2025
+    ],
+    "known_ids_before_dedup": 1686,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 19,
+    "duplicates_skipped_count": 6,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "vdr-vodra",
+      "rank": 2001,
+      "name": "Vodra",
+      "symbol": "VDR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ez-easyfi-v2",
+      "rank": 2002,
+      "name": "EasyFi V2",
+      "symbol": "EZ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "henlo1-henlo",
+      "rank": 2003,
+      "name": "Henlo",
+      "symbol": "HENLO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xios-xios",
+      "rank": 2004,
+      "name": "Xios",
+      "symbol": "XIOS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "jam5-jam-cat",
+      "rank": 2006,
+      "name": "jam cat",
+      "symbol": "JAM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ember-embercurve",
+      "rank": 2007,
+      "name": "embercurve",
+      "symbol": "EMBER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dio-decimated",
+      "rank": 2008,
+      "name": "Decimated",
+      "symbol": "DIO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "inpay-inpay",
+      "rank": 2010,
+      "name": "InPay",
+      "symbol": "INPAY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xby-xtrabytes",
+      "rank": 2011,
+      "name": "XTRABYTES",
+      "symbol": "XBY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "aixcb-aixcb-by-virtuals",
+      "rank": 2012,
+      "name": "aixCB by Virtuals",
+      "symbol": "AIXCB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dcty-dacitycoin",
+      "rank": 2013,
+      "name": "DacityCoin",
+      "symbol": "DCTY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bczero-buggyra-coin-zero",
+      "rank": 2014,
+      "name": "Buggyra Coin Zero",
+      "symbol": "BCZERO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mtrm-materium",
+      "rank": 2015,
+      "name": "Materium",
+      "symbol": "MTRM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "optimus-optimus",
+      "rank": 2016,
+      "name": "Optimus",
+      "symbol": "OPTIMUS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gpt-gopower",
+      "rank": 2017,
+      "name": "GoPower",
+      "symbol": "GPT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cone-bitcone",
+      "rank": 2020,
+      "name": "BitCone",
+      "symbol": "CONE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rbt-rimbit",
+      "rank": 2022,
+      "name": "Rimbit",
+      "symbol": "RBT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "artto-artto-ai",
+      "rank": 2023,
+      "name": "Artto AI",
+      "symbol": "ARTTO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "timi-metaarena",
+      "rank": 2025,
+      "name": "MetaArena",
+      "symbol": "TIMI",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "maya4-maya",
+      "rank": 2005,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "volt-volt-inu",
+      "rank": 2009,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "rxd-radiant",
+      "rank": 2018,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "sixp-sixpack-miner",
+      "rank": 2019,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mdt-measurable-data-token",
+      "rank": 2021,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "jotchua-jotchua",
+      "rank": 2024,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1705,
+    "top_rank_covered": 2025,
+    "next_batch_start_rank": 2026,
+    "next_batch_end_rank": 2050,
+    "rank_frontier_exhausted": false
+  }
+}
