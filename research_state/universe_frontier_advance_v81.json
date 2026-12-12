@@ -1,0 +1,211 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V81",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-12T23:38:45.949320Z",
+  "task_activation": 3776,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V80",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-12T23:38:45.949320Z",
+    "response_sha256": "472aed0f83bee76a568e4d1156aaa5fcd3fce946ce80a9b858536cb2bd6a7c14",
+    "total_items_in_response": 63080,
+    "ranked_items_in_response": 11321
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2026,
+      2050
+    ],
+    "known_ids_before_dedup": 1705,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 23,
+    "duplicates_skipped_count": 2,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "ghibli-ghiblicz",
+      "rank": 2026,
+      "name": "GhibliCZ",
+      "symbol": "GHIBLI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "exa-exa",
+      "rank": 2027,
+      "name": "EXA",
+      "symbol": "EXA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "drpal-saa-ai",
+      "rank": 2029,
+      "name": "SAA-AI",
+      "symbol": "DRPAL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hefe-hefe-the-walrus",
+      "rank": 2030,
+      "name": "Hefe The Walrus",
+      "symbol": "HEFE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "etf-eat-trade-fart",
+      "rank": 2031,
+      "name": "Eat, Trade, Fart",
+      "symbol": "ETF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dht-dhedge",
+      "rank": 2032,
+      "name": "dHEDGE",
+      "symbol": "DHT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dgi-defi-growth-index",
+      "rank": 2033,
+      "name": "DeFi Growth Index",
+      "symbol": "DGI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "itmt-in-the-meme-time",
+      "rank": 2034,
+      "name": "In The MEME Time",
+      "symbol": "ITMT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "num-num-token",
+      "rank": 2035,
+      "name": "NUM Token",
+      "symbol": "NUM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "liq-liquidus",
+      "rank": 2036,
+      "name": "Liquidus",
+      "symbol": "LIQ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "degenai-degen-spartan-ai",
+      "rank": 2037,
+      "name": "Degen Spartan AI",
+      "symbol": "DEGENAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "remilia-remilia",
+      "rank": 2038,
+      "name": "Remilia",
+      "symbol": "REMILIA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "flare1-flare-ai",
+      "rank": 2039,
+      "name": "Flare AI",
+      "symbol": "FLARE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nord-nord-finance",
+      "rank": 2040,
+      "name": "Nord Finance",
+      "symbol": "NORD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nabox-nabox",
+      "rank": 2041,
+      "name": "Nabox",
+      "symbol": "NABOX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rabbit-based-rabbit",
+      "rank": 2042,
+      "name": "BASED RABBIT",
+      "symbol": "RABBIT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fair-faircaster",
+      "rank": 2043,
+      "name": "Faircaster",
+      "symbol": "FAIR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "solnic-solnic",
+      "rank": 2044,
+      "name": "Solnic",
+      "symbol": "SOLNIC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "elmo-elmoerc",
+      "rank": 2046,
+      "name": "ElmoERC",
+      "symbol": "ELMO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "umb-umbrella-network",
+      "rank": 2047,
+      "name": "Umbrella Network",
+      "symbol": "UMB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "coc-catsofcrypto",
+      "rank": 2048,
+      "name": "CatsOfCrypto",
+      "symbol": "COC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pajamas-pajamas-cat",
+      "rank": 2049,
+      "name": "Pajamas Cat",
+      "symbol": "PAJAMAS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xtag-xhashtag",
+      "rank": 2050,
+      "name": "xHashtag",
+      "symbol": "XTAG",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "pnd-pandacoin",
+      "rank": 2028,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "sph-spheroid-universe",
+      "rank": 2045,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1728,
+    "top_rank_covered": 2050,
+    "next_batch_start_rank": 2051,
+    "next_batch_end_rank": 2075,
+    "rank_frontier_exhausted": false
+  }
+}
