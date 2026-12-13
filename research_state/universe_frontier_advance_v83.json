@@ -1,0 +1,211 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V83",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-13T13:52:00.962462Z",
+  "task_activation": 3796,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V82",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-13T13:52:00.962462Z",
+    "response_sha256": "db5489b88c7380073d3dbc7dba930c683baba67313c3310fcee5fee2cdcf70df",
+    "total_items_in_response": 63080,
+    "ranked_items_in_response": 11419
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2076,
+      2100
+    ],
+    "known_ids_before_dedup": 1748,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 23,
+    "duplicates_skipped_count": 2,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "dino-dinolfg",
+      "rank": 2077,
+      "name": "DinoLFG",
+      "symbol": "DINO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "aicz-artificial-cz",
+      "rank": 2078,
+      "name": "Artificial CZ",
+      "symbol": "AICZ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "1cat-bitcoin-cats",
+      "rank": 2079,
+      "name": "Bitcoin Cats",
+      "symbol": "1CAT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "poolx-poolz-finance",
+      "rank": 2080,
+      "name": "Poolz Finance",
+      "symbol": "POOLX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "show-vitanova",
+      "rank": 2081,
+      "name": "VitaNova",
+      "symbol": "SHOW",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tomb-tomb",
+      "rank": 2082,
+      "name": "Tomb",
+      "symbol": "TOMB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cloon-cloon",
+      "rank": 2083,
+      "name": "CLOON",
+      "symbol": "CLOON",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "monkey2-monkey",
+      "rank": 2084,
+      "name": "Monkey",
+      "symbol": "MONKEY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "jam-geojam",
+      "rank": 2085,
+      "name": "Geojam",
+      "symbol": "JAM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "taro-taro",
+      "rank": 2086,
+      "name": "Taro",
+      "symbol": "TARO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "scoin-sdriveapp",
+      "rank": 2088,
+      "name": "Sdrive.app",
+      "symbol": "SCOIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "seka-seka",
+      "rank": 2089,
+      "name": "SEKA",
+      "symbol": "SEKA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cheese1-cheese",
+      "rank": 2090,
+      "name": "Cheese",
+      "symbol": "CHEESE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ko-kyuzo39s-friends",
+      "rank": 2091,
+      "name": "Kyuzo's Friends",
+      "symbol": "KO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "buzz-hive-ai",
+      "rank": 2092,
+      "name": "Hive AI",
+      "symbol": "BUZZ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "second-metados",
+      "rank": 2093,
+      "name": "MetaDOS",
+      "symbol": "SECOND",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tlr-taler",
+      "rank": 2094,
+      "name": "Taler",
+      "symbol": "TLR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ldy-ledgity-yield",
+      "rank": 2095,
+      "name": "Ledgity Yield",
+      "symbol": "LDY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "unibot-unibot",
+      "rank": 2096,
+      "name": "Unibot",
+      "symbol": "UNIBOT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "edgen-layeredge",
+      "rank": 2097,
+      "name": "LayerEdge",
+      "symbol": "EDGEN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rtqqq-proshares-ultrapro-qqq-tokenized-stock-reality",
+      "rank": 2098,
+      "name": "ProShares UltraPro QQQ Tokenized Stock (Reality)",
+      "symbol": "RTQQQ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rexbt-rexbt-by-virtuals",
+      "rank": 2099,
+      "name": "rexbt by VIRTUALS",
+      "symbol": "REXBT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sani-sanin-inu",
+      "rank": 2100,
+      "name": "Sanin Inu",
+      "symbol": "SANI",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "sip-space-sip",
+      "rank": 2076,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "orion-orion-money",
+      "rank": 2087,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1771,
+    "top_rank_covered": 2100,
+    "next_batch_start_rank": 2101,
+    "next_batch_end_rank": 2125,
+    "rank_frontier_exhausted": false
+  }
+}
