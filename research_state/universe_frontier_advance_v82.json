@@ -1,0 +1,205 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V82",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-13T10:10:04.059764Z",
+  "task_activation": 3780,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V81",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-13T10:10:04.059764Z",
+    "response_sha256": "0a59c601a2a2d68c3d51c9b3fcca02d4b3b1cfad4df41abf8f7fe509aa2db289",
+    "total_items_in_response": 63080,
+    "ranked_items_in_response": 11399
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2051,
+      2075
+    ],
+    "known_ids_before_dedup": 1728,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 20,
+    "duplicates_skipped_count": 5,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "cave-crypto-cavemen",
+      "rank": 2052,
+      "name": "CaveWorld",
+      "symbol": "CAVE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "daku-daku",
+      "rank": 2054,
+      "name": "Daku",
+      "symbol": "DAKU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "amkt-alongside-crypto-market-index",
+      "rank": 2055,
+      "name": "Alongside Crypto Market Index",
+      "symbol": "AMKT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rope-rope-token",
+      "rank": 2057,
+      "name": "Rope Token",
+      "symbol": "ROPE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "broccoli-official-cz-dog",
+      "rank": 2058,
+      "name": "Official CZ Dog",
+      "symbol": "BROCCOLI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "num-num-token-via-chainportio",
+      "rank": 2059,
+      "name": "NUM Token [via ChainPort.io]",
+      "symbol": "NUM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "parrot-party-parrot",
+      "rank": 2060,
+      "name": "Party Parrot",
+      "symbol": "PARROT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bruvs-onlybruvs",
+      "rank": 2061,
+      "name": "OnlyBruvs",
+      "symbol": "BRUVS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ooe-openocean",
+      "rank": 2062,
+      "name": "OpenOcean",
+      "symbol": "OOE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "start-startcoin",
+      "rank": 2063,
+      "name": "Startcoin",
+      "symbol": "START",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gak-gakster",
+      "rank": 2064,
+      "name": "Gakster",
+      "symbol": "GAK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nftart-nft-art-finance",
+      "rank": 2065,
+      "name": "NFT Art Finance",
+      "symbol": "NFTART",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sbr3-strategic-bitcoin-reserve",
+      "rank": 2066,
+      "name": "Strategic Bitcoin Reserve",
+      "symbol": "SBR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "paw-pawswap",
+      "rank": 2067,
+      "name": "PAW",
+      "symbol": "PAW",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "2025-2025-token",
+      "rank": 2069,
+      "name": "2025 TOKEN",
+      "symbol": "2025",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gloria-gloria-ai",
+      "rank": 2070,
+      "name": "Gloria AI",
+      "symbol": "GLORIA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "neng-nengcoin",
+      "rank": 2071,
+      "name": "Nengcoin",
+      "symbol": "NENG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mefa-metaverse-face",
+      "rank": 2073,
+      "name": "Metaverse Face",
+      "symbol": "MEFA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "assdaq-assdaq",
+      "rank": 2074,
+      "name": "ASSDAQ",
+      "symbol": "ASSDAQ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dam-suibeaver",
+      "rank": 2075,
+      "name": "suibeaver",
+      "symbol": "DAM",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "szn-bnb-meme-szn",
+      "rank": 2051,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "aitech-solidus-ai-tech",
+      "rank": 2053,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "satox-satox-coin",
+      "rank": 2056,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "chatoshi-chatoshi",
+      "rank": 2068,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "grs-groestlcoin",
+      "rank": 2072,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1748,
+    "top_rank_covered": 2075,
+    "next_batch_start_rank": 2076,
+    "next_batch_end_rank": 2100,
+    "rank_frontier_exhausted": false
+  }
+}
