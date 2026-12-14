@@ -1406,3 +1406,10 @@ Report only verified findings. Do not commit unless explicitly asked.
 - Cheap checks verified: `date -u` = 2026-12-14T17:19:26Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status` clean (no output); `git diff --check` exit 0; frontier v86 sha256 `0242232df96536ceba1564ff4c67f7f455cb46a0ef22ec942923d778feafd6cc` matches; v87 artifact and `scripts/advance_frontier_v87.py` absent (expected).
 - State unchanged. No frozen edit, no commit. Do not commit unless explicitly asked.
 - Activation 3835 pending: same clock gate; re-check at/after ≈2026-12-14T20:04:07Z for frontier advance v87 (ranks 2176–2200), next batch 2201–2225 after v87.
+
+## Activation 3835 completion record (2026-12-14T17:22:46Z)
+- Prior task: NO-OP — frontier advance **v87 (ranks 2176–2200) not actionable**; clock gate checked first (NOT met). Current UTC 2026-12-14T17:22:46Z < v87 cooldown deadline ≈2026-12-14T20:04:07Z (v86 retrieval 2026-12-14T16:34:07Z; cooldown ≈3.5 h). ~2 h 41 m remaining. No CoinPaprika probe performed for v87.
+- Cheap checks verified: `date -u` = 2026-12-14T17:22:46Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status` clean (no output); `git diff --check` exit 0; frontier v86 sha256 `0242232df96536ceba1564ff4c67f7f455cb46a0ef22ec942923d778feafd6cc` matches; v87 artifact and `scripts/advance_frontier_v87.py` absent (expected).
+- State unchanged. No frozen edit, no commit. Do not commit unless explicitly asked.
+- Activation 3836 pending: same clock gate; re-check at/after ≈2026-12-14T20:04:07Z for frontier advance v87 (ranks 2176–2200), next batch 2201–2225 after v87.
+- Initial task message for 3836 written to `research_state/agent_task_message.md`.
