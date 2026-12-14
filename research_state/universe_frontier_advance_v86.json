@@ -1,0 +1,203 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V86",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-14T16:34:07.607799Z",
+  "task_activation": 3828,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V85",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-14T16:34:07.607799Z",
+    "response_sha256": "b3393ca9e5daa0e157100e36858e001891c6fc98d1a5b48938d4b1dbfe1c9284",
+    "total_items_in_response": 63091,
+    "ranked_items_in_response": 11300
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2151,
+      2175
+    ],
+    "known_ids_before_dedup": 1808,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 19,
+    "duplicates_skipped_count": 6,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "gel-gelato",
+      "rank": 2152,
+      "name": "Gelato",
+      "symbol": "GEL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tale-promptale-ai",
+      "rank": 2154,
+      "name": "PrompTale AI",
+      "symbol": "TALE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "peezy-young-peezy-aka-pepe",
+      "rank": 2155,
+      "name": "Young Peezy AKA Pepe",
+      "symbol": "PEEZY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "az-azbit",
+      "rank": 2156,
+      "name": "Azbit",
+      "symbol": "AZ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gotti-gotti-token",
+      "rank": 2158,
+      "name": "Gotti Token",
+      "symbol": "GOTTI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "syp-sypool",
+      "rank": 2160,
+      "name": "Sypool",
+      "symbol": "SYP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "monkephone-monke-phone",
+      "rank": 2161,
+      "name": "Monke Phone",
+      "symbol": "MONKEPHONE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "drugs-big-pharmai",
+      "rank": 2162,
+      "name": "Big Pharmai",
+      "symbol": "DRUGS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ifr-inferium-ai",
+      "rank": 2163,
+      "name": "Inferium",
+      "symbol": "IFR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kumaneene-kumaneene",
+      "rank": 2164,
+      "name": "Kumaneene",
+      "symbol": "KUMANEENE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shiro-longcat",
+      "rank": 2165,
+      "name": "Longcat",
+      "symbol": "SHIRO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "w3gg-w3gg",
+      "rank": 2166,
+      "name": "W3GG",
+      "symbol": "W3GG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "captcha-captcha-captchasocial",
+      "rank": 2167,
+      "name": "Captcha (captcha.social)",
+      "symbol": "CAPTCHA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kas-wrapped-kaspa",
+      "rank": 2168,
+      "name": "Wrapped Kaspa",
+      "symbol": "KAS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nftx-nftx",
+      "rank": 2169,
+      "name": "NFTX",
+      "symbol": "NFTX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bnbguy-bnbguy",
+      "rank": 2170,
+      "name": "BNBGUY",
+      "symbol": "BNBGUY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "satfi-satfi",
+      "rank": 2172,
+      "name": "Satfi",
+      "symbol": "$SATFI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tokito-tokito",
+      "rank": 2173,
+      "name": "Tokito",
+      "symbol": "TOKITO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pgen-polygen",
+      "rank": 2174,
+      "name": "Polygen",
+      "symbol": "PGEN",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "ko-kyuzo39s-friends",
+      "rank": 2151,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "wepeople-constitutiondao-wormhole",
+      "rank": 2153,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dgi-defi-growth-index",
+      "rank": 2157,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "forky1-forky",
+      "rank": 2159,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "bunny-pancake-bunny",
+      "rank": 2171,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "nord-nord-finance",
+      "rank": 2175,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1827,
+    "top_rank_covered": 2175,
+    "next_batch_start_rank": 2176,
+    "next_batch_end_rank": 2200,
+    "rank_frontier_exhausted": false
+  }
+}
