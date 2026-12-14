@@ -1251,3 +1251,12 @@ Report only verified findings. Do not commit unless explicitly asked.
 - State unchanged otherwise. No frozen edit, no frontier artifact, no CoinPaprika probe. No commit unless explicitly asked.
 - Activation 3817 pending: same clock gate; re-check at/after ≈2026-12-14T05:31:39Z for frontier advance v85 (ranks 2126–2150), next batch 2151–2175 after v85.
 - Initial task message for 3817 written to `research_state/agent_task_message.md` at operator request.
+
+## Activation 3817 completion record (2026-12-14T03:29:23Z)
+- Prior task: NO-OP — frontier advance **v85 (ranks 2126–2150) not actionable**; clock gate checked first (NOT met). Current UTC 2026-12-14T03:26:42Z–03:29:23Z < v85 cooldown deadline ≈2026-12-14T05:31:39Z (v84 retrieval 2026-12-14T02:01:39.700847Z; cooldown ≈3.5 h). ~2 h 2 m remaining at last check. No CoinPaprika probe performed for v85. Operator explicitly requested handoff + next-task-message update; no other state change. Did not wait or tight-poll for the gate within this activation.
+- Cheap checks verified: `date -u` = 2026-12-14T03:26:42Z / 03:28:26Z / 03:29:23Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output) before handoff/task-message update; `git diff --check` exit 0; frontier v84 sha256 `8db0e08eb459ea551e394b9d3edaaf759c5691280a35084ff435cb4be9ff26fe` matches; v84 cursor `discovered_id_count` 1790 / `top_rank_covered` 2125 confirmed from artifact (63,080 total / 11,192 ranked); v85 artifact absent (expected); `scripts/advance_frontier_v85.py` absent (expected, to be created only on execution following the v84 procedure).
+- No state change detected vs activation 3816 verified baseline (config, frontier v84 cursor, and git state unchanged); no new admissible source/input identified.
+- Full grid-manifest/pytest gates not re-run: no code/test/config/frontier change in this activation, per `continuous_research_operating_contract_v1_1_addendum.md` (last verified at activation 3806: 324 cells / config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; 18 passed).
+- State unchanged otherwise. No frozen edit, no frontier artifact, no CoinPaprika probe. No commit unless explicitly asked.
+- Activation 3818 pending: same clock gate; re-check at/after ≈2026-12-14T05:31:39Z for frontier advance v85 (ranks 2126–2150), next batch 2151–2175 after v85.
+- Initial task message for 3818 written to `research_state/agent_task_message.md` at operator request.
