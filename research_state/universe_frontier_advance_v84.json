@@ -1,0 +1,203 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V84",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-14T02:01:39.700847Z",
+  "task_activation": 3806,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V83",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-14T02:01:39.700847Z",
+    "response_sha256": "a2266b781b46ddcb14c582b7494dba73567ce36eeec7981bc3999ebd8d535c14",
+    "total_items_in_response": 63080,
+    "ranked_items_in_response": 11192
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2101,
+      2125
+    ],
+    "known_ids_before_dedup": 1771,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 19,
+    "duplicates_skipped_count": 6,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "fiw-777fuckilluminatiworldwide",
+      "rank": 2101,
+      "name": "777FuckIlluminatiWorldwide",
+      "symbol": "FIW",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "txjp-tenx-community-japan",
+      "rank": 2102,
+      "name": "TenX Community JAPAN",
+      "symbol": "TXJP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "elk-elk-finance",
+      "rank": 2103,
+      "name": "Elk Finance",
+      "symbol": "ELK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ent4-entropy",
+      "rank": 2104,
+      "name": "ENTROPY",
+      "symbol": "ENT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nire-notinretardeducation",
+      "rank": 2106,
+      "name": "NotInRetardEducation",
+      "symbol": "NIRE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rvst-revest-finance",
+      "rank": 2107,
+      "name": "Revest Finance",
+      "symbol": "RVST",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "atg1-graphite-network",
+      "rank": 2108,
+      "name": "Graphite Network",
+      "symbol": "ATG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cramer-cramer-coin",
+      "rank": 2109,
+      "name": "Cramer Coin",
+      "symbol": "CRAMER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "yeti5-yeti",
+      "rank": 2111,
+      "name": "YETI",
+      "symbol": "YETI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kdr-kaidro",
+      "rank": 2112,
+      "name": "Kaidro",
+      "symbol": "KDR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "byb-biorbank",
+      "rank": 2113,
+      "name": "BiorBank",
+      "symbol": "BYB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pefi-penguin-finance",
+      "rank": 2115,
+      "name": "Penguin Finance",
+      "symbol": "PEFI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bca-bitcoin-atom",
+      "rank": 2116,
+      "name": "Bitcoin Atom",
+      "symbol": "BCA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "long-belong-1",
+      "rank": 2117,
+      "name": "Belong",
+      "symbol": "LONG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "birdei-birdei",
+      "rank": 2118,
+      "name": "Birdei",
+      "symbol": "BIRDEI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "spine-spinedao-token",
+      "rank": 2120,
+      "name": "SpineDAO Token",
+      "symbol": "SPINE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fuego-fuego",
+      "rank": 2122,
+      "name": "Fuego",
+      "symbol": "FUEGO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nfe-edu3labs",
+      "rank": 2123,
+      "name": "Edu3Labs",
+      "symbol": "NFE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gray-gradient",
+      "rank": 2125,
+      "name": "Gradient",
+      "symbol": "GRAY",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "mxx-multiplier",
+      "rank": 2105,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "apepe3-angel-pepe",
+      "rank": 2110,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "botify-botify",
+      "rank": 2114,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "heidrun-heidrun",
+      "rank": 2119,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "chai-chaisavings",
+      "rank": 2121,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ldy-ledgity-yield",
+      "rank": 2124,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1790,
+    "top_rank_covered": 2125,
+    "next_batch_start_rank": 2126,
+    "next_batch_end_rank": 2150,
+    "rank_frontier_exhausted": false
+  }
+}
