@@ -1,0 +1,201 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V85",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-14T05:56:07.102937Z",
+  "task_activation": 3826,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V84",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-14T05:56:07.102937Z",
+    "response_sha256": "151965e7590c57b61a8b28cac0fecf3339268f9e2b020a2bc885b3efaf5fd4a9",
+    "total_items_in_response": 63080,
+    "ranked_items_in_response": 11199
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2126,
+      2150
+    ],
+    "known_ids_before_dedup": 1790,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 18,
+    "duplicates_skipped_count": 7,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "okane-okane",
+      "rank": 2126,
+      "name": "OKANE",
+      "symbol": "OKANE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wombat-wombat",
+      "rank": 2127,
+      "name": "Wombat",
+      "symbol": "WOMBAT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "roya-royale",
+      "rank": 2128,
+      "name": "Royale",
+      "symbol": "ROYA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "myth-mythos",
+      "rank": 2130,
+      "name": "Mythos",
+      "symbol": "MYTH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "trd-triad",
+      "rank": 2131,
+      "name": "Triad",
+      "symbol": "TRD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rem1-real-estate-metaverse",
+      "rank": 2132,
+      "name": "Real Estate Metaverse",
+      "symbol": "REM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sqr-magic-square",
+      "rank": 2135,
+      "name": "Magic Square",
+      "symbol": "SQR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sup-superfluid",
+      "rank": 2136,
+      "name": "Superfluid ",
+      "symbol": "SUP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "coar-chinese-oil-asset-reserve",
+      "rank": 2139,
+      "name": "Chinese Oil Asset Reserve",
+      "symbol": "COAR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bork-bork-SOL",
+      "rank": 2140,
+      "name": "Bork",
+      "symbol": "BORK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "peanut-1-tiktok-squirrel",
+      "rank": 2141,
+      "name": "#1 TikTok Squirrel",
+      "symbol": "PEANUT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bob-bitcoin-bob",
+      "rank": 2143,
+      "name": "Bitcoin Bob",
+      "symbol": "BOB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gnft-gnft",
+      "rank": 2144,
+      "name": "GNFT",
+      "symbol": "GNFT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hqx-hoqu",
+      "rank": 2145,
+      "name": "HOQU",
+      "symbol": "HQX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "stt-statter-network",
+      "rank": 2146,
+      "name": "Statter Network",
+      "symbol": "STT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ant-aragon",
+      "rank": 2148,
+      "name": "Aragon",
+      "symbol": "ANT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "usacoin-usacoin",
+      "rank": 2149,
+      "name": "USAcoin",
+      "symbol": "USACOIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bg-beast-games",
+      "rank": 2150,
+      "name": "Beast Games",
+      "symbol": "BG",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "bank-lorenzo-protocol",
+      "rank": 2129,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "long-belong-1",
+      "rank": 2133,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "lky-luckycoin",
+      "rank": 2134,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "rez-renzo",
+      "rank": 2137,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "hemi-hemi",
+      "rank": 2138,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "grnd-superwalk",
+      "rank": 2142,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "buzz-hive-ai",
+      "rank": 2147,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1808,
+    "top_rank_covered": 2150,
+    "next_batch_start_rank": 2151,
+    "next_batch_end_rank": 2175,
+    "rank_frontier_exhausted": false
+  }
+}
