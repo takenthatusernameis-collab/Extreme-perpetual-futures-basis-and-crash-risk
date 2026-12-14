@@ -1413,3 +1413,12 @@ Report only verified findings. Do not commit unless explicitly asked.
 - State unchanged. No frozen edit, no commit. Do not commit unless explicitly asked.
 - Activation 3836 pending: same clock gate; re-check at/after ≈2026-12-14T20:04:07Z for frontier advance v87 (ranks 2176–2200), next batch 2201–2225 after v87.
 - Initial task message for 3836 written to `research_state/agent_task_message.md`.
+
+## Activation 3836 completion record (2026-12-14T17:24:44Z)
+- Prior task: NO-OP — frontier advance **v87 (ranks 2176–2200) not actionable**; clock gate checked first (NOT met). Current UTC 2026-12-14T17:24:44Z < v87 cooldown deadline ≈2026-12-14T20:04:07Z (v86 retrieval 2026-12-14T16:34:07.607799Z; cooldown ≈3.5 h). ~2 h 39 m remaining. No CoinPaprika probe performed for v87. Operator explicitly requested handoff + next-task-message update; no other state change. Did not wait or tight-poll for the gate within this activation.
+- Cheap checks verified: `date -u` = 2026-12-14T17:24:39Z / 2026-12-14T17:24:44Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output) before handoff/task-message update; `git diff --check` exit 0; frontier v86 sha256 `0242232df96536ceba1564ff4c67f7f455cb46a0ef22ec942923d778feafd6cc` matches; v86 cursor `discovered_id_count` 1827 / `top_rank_covered` 2175 / next batch 2176–2200 confirmed from artifact; v87 artifact and `scripts/advance_frontier_v87.py` absent (expected).
+- No state change detected vs activation 3835 verified baseline (config, frontier v86 cursor, and git state unchanged); no new admissible source/input identified.
+- Full grid-manifest/pytest gates not re-run: no code/test/config/frontier change in this activation, per `continuous_research_operating_contract_v1_1_addendum.md` (last verified at activation 3828: 324 cells / config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; 18 passed).
+- State unchanged otherwise. No frozen edit, no frontier artifact, no CoinPaprika probe. No commit unless explicitly asked.
+- Activation 3837 pending: same clock gate; re-check at/after ≈2026-12-14T20:04:07Z for frontier advance v87 (ranks 2176–2200), next batch 2201–2225 after v87.
+- Initial task message for 3837 written to `research_state/agent_task_message.md` at operator request.
