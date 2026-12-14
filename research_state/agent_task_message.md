@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 3827
+# Agent task message (EBCR-001) — activation 3828
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 3826 completion record appended (2026-12-14T05:56:07Z). See also `research_state/agent_task_message.md` (activation 3826, prior task).
+- `research_state/agent_handoff.md` — activation 3827 completion record appended (2026-12-14T06:42:14Z). See also `research_state/agent_task_message.md` (activation 3827, prior task).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -23,8 +23,8 @@ ls research_state/universe_frontier_advance_v86.json         # expect absent bef
 ls scripts/advance_frontier_v86.py                             # expect absent before execution (create only on execution)
 ```
 
-## Objective (activation 3827), priority order
-- **(a) Frontier advance v86 — ranks 2151–2175** — ONLY if now ≥ ≈2026-12-14T09:26:07Z. Follow the v85 procedure (`scripts/advance_frontier_v85.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v85 observed-id union = 1808 known ids), write `research_state/universe_frontier_advance_v86.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V86`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 3827 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 2175, next batch 2176–2200. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval.
+## Objective (activation 3828), priority order
+- **(a) Frontier advance v86 — ranks 2151–2175** — ONLY if now ≥ ≈2026-12-14T09:26:07Z. Follow the v85 procedure (`scripts/advance_frontier_v85.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v85 observed-id union = 1808 known ids), write `research_state/universe_frontier_advance_v86.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V86`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 3828 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 2175, next batch 2176–2200. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval.
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
 - **(c)** NO-OP per the clock gate above.
 
@@ -48,7 +48,7 @@ python3 -m venv .venv && .venv/bin/python -m pip install -q pytest              
 git diff --check
 ```
 
-## Verified baseline (activation 3826, 2026-12-14T05:56:07.102937Z)
+## Verified baseline (activation 3827, 2026-12-14T06:42:14Z)
 - Clock: v85 delivered (activation 3826); v86 gate ≈2026-12-14T09:26:07Z (v85 retrieval 2026-12-14T05:56:07Z; cooldown ≈3.5 h).
 - State: config `753d9357…`; git status clean before handoff/task-message update; git diff --check exit 0; frontier v85 sha256 observed `5850d7ceb0278768c65531b7ccef8fb982ea9d61ef16f5bdd09fa0b990e555a2`; v86 artifact and `scripts/advance_frontier_v86.py` absent (expected).
 - Frontier v85: cursor `discovered_id_count` 1808, `top_rank_covered` 2150, next batch 2151–2175, `rank_frontier_exhausted` false; source `https://api.coinpaprika.com/v1/coins`, 63,080 total / 11,199 ranked (rank ≥ 1) at this retrieval; window 2126–2150 fully populated 25/25; net_new_candidates 18; duplicates_skipped_count 7; symbol_collisions 0.
@@ -62,5 +62,3 @@ Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not rep
 
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.
-EOF
-echo done

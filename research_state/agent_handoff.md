@@ -1335,3 +1335,12 @@ Report only verified findings. Do not commit unless explicitly asked.
 - State unchanged otherwise (no frozen edit). No commit unless explicitly asked.
 - Activation 3827 pending: clock gate; re-check at/after ≈2026-12-14T09:26:07Z (v85 retrieval 2026-12-14T05:56:07Z; cooldown ≈3.5 h) for frontier advance v86 (ranks 2151–2175), next batch 2176–2200 after v86.
 - Initial task message for 3827 written to `research_state/agent_task_message.md` at operator request.
+
+## Activation 3827 completion record (2026-12-14T06:42:14Z)
+- Prior task: NO-OP — frontier advance **v86 (ranks 2151–2175) not actionable**; clock gate checked first (NOT met). Current UTC 2026-12-14T06:42:14Z < v86 cooldown deadline ≈2026-12-14T09:26:07Z (v85 retrieval 2026-12-14T05:56:07Z; cooldown ≈3.5 h). ~2 h 44 m remaining. No CoinPaprika probe performed for v86. Operator explicitly requested handoff + next-task-message update; no other state change.
+- Cheap checks verified: `date -u` = 2026-12-14T06:42:14Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output) before handoff/task-message update; `git diff --check` exit 0; frontier v85 sha256 `5850d7ceb0278768c65531b7ccef8fb982ea9d61ef16f5bdd09fa0b990e555a2` matches; v86 artifact and `scripts/advance_frontier_v86.py` absent (expected).
+- No state change detected vs activation 3826 verified baseline (config, frontier v85 cursor `discovered_id_count` 1808 / `top_rank_covered` 2150 / next batch 2151–2175, and git state unchanged); no new admissible source/input identified.
+- Full grid-manifest/pytest gates not re-run: no code/test/config/frontier change in this activation, per `continuous_research_operating_contract_v1_1_addendum.md` (last verified at activation 3826: 324 cells / config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; 18 passed).
+- State unchanged otherwise. No frozen edit, no frontier artifact, no CoinPaprika probe. No commit unless explicitly asked.
+- Activation 3828 pending: same clock gate; re-check at/after ≈2026-12-14T09:26:07Z for frontier advance v86 (ranks 2151–2175), next batch 2176–2200 after v86.
+- Initial task message for 3828 written to `research_state/agent_task_message.md` at operator request.
