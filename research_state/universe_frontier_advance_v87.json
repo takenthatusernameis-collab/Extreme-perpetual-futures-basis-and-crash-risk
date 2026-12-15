@@ -1,0 +1,205 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V87",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-15T12:55:16.597377Z",
+  "task_activation": 3854,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V86",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-15T12:55:16.597377Z",
+    "response_sha256": "ae1116b83d1be9af160c8ca28416268d305005f30dfa9057ff0ec54e96087d73",
+    "total_items_in_response": 63092,
+    "ranked_items_in_response": 12204
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2176,
+      2200
+    ],
+    "known_ids_before_dedup": 1827,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 20,
+    "duplicates_skipped_count": 5,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "omnia-omnia-protocol",
+      "rank": 2176,
+      "name": "Omnia Protocol",
+      "symbol": "OMNIA ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "clan-clantech",
+      "rank": 2179,
+      "name": "clan.tech",
+      "symbol": "CLAN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xvm-volt",
+      "rank": 2180,
+      "name": "VOLT",
+      "symbol": "XVM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kc-krasnalcoin",
+      "rank": 2181,
+      "name": "Krasnalcoin",
+      "symbol": "KC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "blwk-blackwork",
+      "rank": 2182,
+      "name": "BlackWork",
+      "symbol": "BLWK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dose-dose",
+      "rank": 2183,
+      "name": "DOSE",
+      "symbol": "DOSE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "blast1-blast",
+      "rank": 2184,
+      "name": "BLAST",
+      "symbol": "BLAST",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mrocks-moon-rocks",
+      "rank": 2185,
+      "name": "Moon Rocks",
+      "symbol": "MROCKS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tux-magicaltux",
+      "rank": 2186,
+      "name": "Magicaltux",
+      "symbol": "TUX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "beenz-beenz",
+      "rank": 2188,
+      "name": "Beenz",
+      "symbol": "BEENZ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "breaking-breaking",
+      "rank": 2189,
+      "name": "Breaking",
+      "symbol": "BREAKING",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hami-hami",
+      "rank": 2191,
+      "name": "HAMI",
+      "symbol": "$HAMI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "elmnt-element-280",
+      "rank": 2192,
+      "name": "Element 280",
+      "symbol": "ELMNT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "croc-croc-cat",
+      "rank": 2193,
+      "name": "Croc CAT",
+      "symbol": "CROC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hund-hund",
+      "rank": 2194,
+      "name": "HUND",
+      "symbol": "HUND",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ldoge-litedoge",
+      "rank": 2195,
+      "name": "LiteDoge",
+      "symbol": "LDOGE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "san-santiment-network-token",
+      "rank": 2196,
+      "name": "Santiment Network Token",
+      "symbol": "SAN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nuts-squirrel-finance",
+      "rank": 2197,
+      "name": "Squirrel Finance",
+      "symbol": "NUTS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ncash-nutcash",
+      "rank": 2198,
+      "name": "Nutcash",
+      "symbol": "NCASH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "agent-agents-ai",
+      "rank": 2200,
+      "name": "Agents AI",
+      "symbol": "AGENT",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "ko-kyuzo39s-friends",
+      "rank": 2177,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "coc-catsofcrypto",
+      "rank": 2178,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "jgn-juggernaut7492",
+      "rank": 2187,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "fanc-fanc",
+      "rank": 2190,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "botify-botify",
+      "rank": 2199,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1847,
+    "top_rank_covered": 2200,
+    "next_batch_start_rank": 2201,
+    "next_batch_end_rank": 2225,
+    "rank_frontier_exhausted": false
+  }
+}

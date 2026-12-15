@@ -150,3 +150,14 @@ Report only verified findings. Do not commit unless explicitly asked.
 - State unchanged. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
 - Activation 3852 pending: same clock gate; re-check at/after ≈2026-12-14T20:04:07Z for frontier advance v87 (ranks 2176–2200), next batch 2201–2225 after v87.
 - Initial task message for 3852 written to `research_state/agent_task_message.md` at operator request.
+
+## Activation 3854 completion record (2026-12-15T12:55:29Z)
+- Prior task: frontier advance **v87 (ranks 2176–2200)** — **EXECUTED**; clock gate met (current UTC 2026-12-15T12:55:06Z ≥ v87 deadline ≈2026-12-14T20:04:07Z; v86 retrieval 2026-12-14T16:34:07.607799Z, cooldown ≈3.5 h).
+- Fresh CoinPaprika `/v1/coins` retrieval at 2026-12-15T12:55:16.597377Z, `response_sha256` `ae1116b83d1be9af160c8ca28416268d305005f30dfa9057ff0ec54e96087d73`; `total_items_in_response` 63092, `ranked_items_in_response` 12204 (was 11,300 at v86 — count varies per retrieval, recorded here).
+- Dedup against reconstructed v1–v86 known-id union = 1827 known ids. Window items 25; net new candidates 20; duplicates skipped 5; symbol collisions 0.
+- Wrote `research_state/universe_frontier_advance_v87.json` (artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V87`, status `rank_unverified_discovery_only`, `task_activation` 3854) and `scripts/advance_frontier_v87.py`. File sha256 `a51033cb04990b4d101395e5a8fb0f42a708ffc925646fc1b6d716e3bf7dbcc0`; script sha256 `6a932288bb425a6549ee42d4b3687cb116ebc8230fac89b03fa3506a637ac350`; script-printed indent-2 hash `7cd9eacf10ab03ba2eafb92d17227c1e0e0009b45424f215e0b82b29c3eb9159`, compact `c52e01d016a013b77c5edfcad21a2fde2bf6be388c5080a899aba33aff04674a`. No self-referential hash fields stored.
+- Cursor: `discovered_id_count` 1847, `top_rank_covered` 2200, next batch 2201–2225, `rank_frontier_exhausted` false.
+- Required checks (deliverable produced): `python3 scripts/generate_grid_manifest.py --output /tmp/basis-grid-manifest.json` → 324 cells, config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; `.venv/bin/python -m pytest -q tests` → 18 passed; `git diff --check` exit 0. Config sha256 unchanged `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16`; v86 file sha256 unchanged `0242232df96536ceba1564ff4c67f7f455cb46a0ef22ec942923d778feafd6cc`.
+- State: new v87 artifact/script untracked pending operator commit instruction; no frozen edit, no commit made. Do not commit unless explicitly asked.
+- Activation 3855 pending: clock gate for v88 (ranks 2201–2225) not actionable before ≈2026-12-15T16:25:16Z (v87 retrieval + ≈3.5 h). If before then and no state change, cheap check then NO-OP per v1.1 addendum.
+- Initial task message for 3855 written to `research_state/agent_task_message.md` at operator request.
