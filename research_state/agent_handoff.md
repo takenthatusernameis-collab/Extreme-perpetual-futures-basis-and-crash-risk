@@ -161,3 +161,10 @@ Report only verified findings. Do not commit unless explicitly asked.
 - State: new v87 artifact/script untracked pending operator commit instruction; no frozen edit, no commit made. Do not commit unless explicitly asked.
 - Activation 3855 pending: clock gate for v88 (ranks 2201–2225) not actionable before ≈2026-12-15T16:25:16Z (v87 retrieval + ≈3.5 h). If before then and no state change, cheap check then NO-OP per v1.1 addendum.
 - Initial task message for 3855 written to `research_state/agent_task_message.md` at operator request.
+
+## Activation 3855 completion record (2026-12-15T13:01:07Z)
+- Prior task: frontier advance **v88 (ranks 2201–2225)** — **NOT executed**; clock gate checked first (NOT met). Current UTC 2026-12-15T13:01:01Z < v88 cooldown deadline ≈2026-12-15T16:25:16Z (v87 retrieval 2026-12-15T12:55:16.597377Z; cooldown ≈3.5 h). ~3 h 24 m remaining. No CoinPaprika probe performed for v88. No new admissible source or state change detected.
+- Cheap checks verified: `date -u` = 2026-12-15T13:01:01Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output apart from this handoff/task-message update); `git diff --check` exit 0; frontier v87 sha256 `a51033cb04990b4d101395e5a8fb0f42a708ffc925646fc1b6d716e3bf7dbcc0` matches; v87 cursor `discovered_id_count` 1847 / `top_rank_covered` 2200 / next batch 2201–2225; v88 artifact and `scripts/advance_frontier_v88.py` absent (expected).
+- State unchanged. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
+- Activation 3856 pending: same clock gate; re-check at/after ≈2026-12-15T16:25:16Z for frontier advance v88 (ranks 2201–2225), next batch 2226–2250 after v88.
+- Initial task message for 3856 written to `research_state/agent_task_message.md` at operator request.
