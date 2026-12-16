@@ -371,4 +371,13 @@ Report only verified findings. Do not commit unless explicitly asked.
 - Activation 3885 pending: same clock gate; re-check at/after ≈2026-12-16T20:49:49Z for frontier advance v90 (ranks 2251–2275), next batch 2276–2300 after v90.
 - Initial task message for 3885 written to `research_state/agent_task_message.md` at operator request.
 
-(End of file - total 194 lines)
+## Activation 3885 completion record (2026-12-16T23:29:16Z)
+- Prior task: frontier advance **v90 (ranks 2251–2275)** — **EXECUTED**; clock gate met (current UTC 2026-12-16T23:28:38Z ≥ v90 deadline ≈2026-12-16T20:49:49Z; v89 retrieval 2026-12-16T17:19:49.110337Z, cooldown ≈3.5 h).
+- Fresh CoinPaprika `/v1/coins` retrieval at 2026-12-16T23:29:16.272759Z, `response_sha256` `a58344b168c2a44237b3a2d698268f849aef1786a30bf30a1f213be9494b4920`; `total_items_in_response` 63111, `ranked_items_in_response` 12711 (was 12,059 at v89 — count varies per retrieval, recorded here).
+- Dedup against reconstructed v1–v89 known-id union = 1881 known ids. Window items 25; net new candidates 20; duplicates skipped 5; symbol collisions 0.
+- Wrote `research_state/universe_frontier_advance_v90.json` (artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V90`, status `rank_unverified_discovery_only`, `task_activation` 3885) and `scripts/advance_frontier_v90.py`. File sha256 `594dfc8ffb638db186a8d30ed5bcc3ae17e457722e6530d742d2df32cb40d629`; script sha256 `504d9454dbb7c0d5650b97bf0733dba31861316142832d2dcd304aebc8660a12`; script-printed indent-2 hash `299d92563dc207a1d527e0535cc0dfa1a183f84160d1dcd373bfb43eee7bdb01`, compact `e99c77020dae62302e83bf593fc60145b2403685aae26b3cde2723f0b2700831`. No self-referential hash fields stored.
+- Cursor: `discovered_id_count` 1901, `top_rank_covered` 2275, next batch 2276–2300, `rank_frontier_exhausted` false.
+- Required checks (deliverable produced): `python3 scripts/generate_grid_manifest.py --output /tmp/basis-grid-manifest.json` → 324 cells, config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; `.venv/bin/python -m pytest -q tests` → 18 passed; `git diff --check` exit 0. Config sha256 unchanged `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16`; v89 file sha256 unchanged `8441c913b9f5dbbd456012c28adaba48263596c17bd74b209b7403976faf2ddf`.
+- State: new v90 artifact/script untracked pending operator commit instruction; no frozen edit, no commit made. Do not commit unless explicitly asked.
+- Activation 3886 pending: clock gate for v91 (ranks 2276–2300) not actionable before ≈2026-12-17T02:59:16Z (v90 retrieval + ≈3.5 h). If before then and no state change, cheap check then NO-OP per v1.1 addendum.
+- Initial task message for 3886 written to `research_state/agent_task_message.md` at operator request.

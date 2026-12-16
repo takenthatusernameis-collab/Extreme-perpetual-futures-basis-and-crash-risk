@@ -1,0 +1,205 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V90",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-16T23:29:16.272759Z",
+  "task_activation": 3885,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V89",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-16T23:29:16.272759Z",
+    "response_sha256": "a58344b168c2a44237b3a2d698268f849aef1786a30bf30a1f213be9494b4920",
+    "total_items_in_response": 63111,
+    "ranked_items_in_response": 12711
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2251,
+      2275
+    ],
+    "known_ids_before_dedup": 1881,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 20,
+    "duplicates_skipped_count": 5,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "vrsc-verus-coin",
+      "rank": 2251,
+      "name": "Verus",
+      "symbol": "VRSC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fartcoin-based-fartcoin",
+      "rank": 2252,
+      "name": "Based Fartcoin",
+      "symbol": "FARTCOIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wawa-wawa-cat",
+      "rank": 2253,
+      "name": "WAWA CAT",
+      "symbol": "WAWA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "twrae-trump-was-right-about-everything",
+      "rank": 2255,
+      "name": "Trump Was Right About Everything",
+      "symbol": "TWRAE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cly-colony",
+      "rank": 2256,
+      "name": "Colony",
+      "symbol": "CLY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gone-and-it39s-gone",
+      "rank": 2257,
+      "name": "AND IT'S GONE",
+      "symbol": "GONE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tao-the-anthropic-order",
+      "rank": 2258,
+      "name": "The Anthropic Order",
+      "symbol": "TAO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pla-playdapp",
+      "rank": 2259,
+      "name": "PlayDapp",
+      "symbol": "PDA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rich12-meme-coin-millionaire",
+      "rank": 2260,
+      "name": "Meme Coin Millionaire",
+      "symbol": "RICH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shill-shill",
+      "rank": 2261,
+      "name": "SHILL",
+      "symbol": "SHILL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "digimon-digimon",
+      "rank": 2262,
+      "name": "Digimon",
+      "symbol": "DIGIMON",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rickroll-rickroll",
+      "rank": 2263,
+      "name": "RICKROLL",
+      "symbol": "RICKROLL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pov2-you-held",
+      "rank": 2266,
+      "name": "You Held",
+      "symbol": "POV",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "geek-gigageek",
+      "rank": 2267,
+      "name": "GIGAGEEK",
+      "symbol": "GEEK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "all-allion",
+      "rank": 2268,
+      "name": "Allion",
+      "symbol": "ALL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rys1-refundyoursol",
+      "rank": 2269,
+      "name": "RefundYourSOL",
+      "symbol": "RYS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "loud-loud",
+      "rank": 2271,
+      "name": "Loud",
+      "symbol": "LOUD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dolly1-dolly",
+      "rank": 2273,
+      "name": "DOLLY",
+      "symbol": "DOLLY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rare-superrarebears-rare",
+      "rank": 2274,
+      "name": "SuperRareBears RARE",
+      "symbol": "RARE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hur-hurify",
+      "rank": 2275,
+      "name": "Hurify",
+      "symbol": "HUR",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "gnft-gnft",
+      "rank": 2254,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "rin-aldrin",
+      "rank": 2264,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "don-don-key",
+      "rank": 2265,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "xio-blockzero-labs",
+      "rank": 2270,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "show-vitanova",
+      "rank": 2272,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1901,
+    "top_rank_covered": 2275,
+    "next_batch_start_rank": 2276,
+    "next_batch_end_rank": 2300,
+    "rank_frontier_exhausted": false
+  }
+}
