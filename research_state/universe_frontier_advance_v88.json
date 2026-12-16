@@ -1,0 +1,199 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V88",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-16T06:16:23.044711Z",
+  "task_activation": 3864,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V87",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-16T06:16:23.044711Z",
+    "response_sha256": "470c5e0f324f62a926c6fd03cc5cd9090f58653c8fd0ccb6600944233f32fa9c",
+    "total_items_in_response": 63092,
+    "ranked_items_in_response": 11773
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2201,
+      2225
+    ],
+    "known_ids_before_dedup": 1847,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 17,
+    "duplicates_skipped_count": 8,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "nsai-node-sphere-ai",
+      "rank": 2201,
+      "name": "Node Sphere AI",
+      "symbol": "NSAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nftb-nftb",
+      "rank": 2202,
+      "name": "NFTb",
+      "symbol": "NFTB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "aura8-aurra-by-virtuals",
+      "rank": 2205,
+      "name": "Aurra by Virtuals",
+      "symbol": "AURA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "jos-juliaos",
+      "rank": 2207,
+      "name": "JuliaOS",
+      "symbol": "JOS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "michi-michi",
+      "rank": 2208,
+      "name": "Michi",
+      "symbol": "MICHI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cents-centience",
+      "rank": 2209,
+      "name": "Centience",
+      "symbol": "CENTS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "stash-stash-inu",
+      "rank": 2210,
+      "name": "Stash Inu",
+      "symbol": "STASH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tup-tenup",
+      "rank": 2211,
+      "name": "Tenup",
+      "symbol": "TUP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "typh-typhoon-network",
+      "rank": 2213,
+      "name": "Typhoon Network",
+      "symbol": "TYPH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "farm-this-is-a-farm",
+      "rank": 2214,
+      "name": "This is a Farm",
+      "symbol": "FARM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "neur-neursh",
+      "rank": 2217,
+      "name": "neur.sh",
+      "symbol": "NEUR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wolf13-landwolf",
+      "rank": 2218,
+      "name": "Landwolf",
+      "symbol": "WOLF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "blunt-blunt-1",
+      "rank": 2219,
+      "name": "Blunt",
+      "symbol": "BLUNT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pmg-pomerium-ecosystem-token",
+      "rank": 2220,
+      "name": "Pomerium Ecosystem Token",
+      "symbol": "PMG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gummy-gummy",
+      "rank": 2221,
+      "name": "GUMMY",
+      "symbol": "GUMMY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dinu-dogey-inu",
+      "rank": 2222,
+      "name": "Dogey-Inu",
+      "symbol": "DINU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "whisp-whisp",
+      "rank": 2223,
+      "name": "WHISP",
+      "symbol": "WHISP",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "degenai-degen-spartan-ai",
+      "rank": 2203,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "blast-safeblast",
+      "rank": 2204,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "blwk-blackwork",
+      "rank": 2206,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "momo-momo-the-cat",
+      "rank": 2212,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "grift1-orbit",
+      "rank": 2215,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "nomai-nomai",
+      "rank": 2216,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "nav-navcoin",
+      "rank": 2224,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "rin-aldrin",
+      "rank": 2225,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1864,
+    "top_rank_covered": 2225,
+    "next_batch_start_rank": 2226,
+    "next_batch_end_rank": 2250,
+    "rank_frontier_exhausted": false
+  }
+}
