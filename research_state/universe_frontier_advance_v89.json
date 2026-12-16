@@ -1,0 +1,199 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V89",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-16T17:19:49.110337Z",
+  "task_activation": 3874,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V88",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-16T17:19:49.110337Z",
+    "response_sha256": "4bba7a52a38c54f36098758858ea58aed35b2cb0fdd7ab7c8b0fe15dd5b074b9",
+    "total_items_in_response": 63105,
+    "ranked_items_in_response": 12059
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2226,
+      2250
+    ],
+    "known_ids_before_dedup": 1864,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 17,
+    "duplicates_skipped_count": 8,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "gre-greencoin",
+      "rank": 2227,
+      "name": "Greencoin",
+      "symbol": "GRE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pat-patron",
+      "rank": 2228,
+      "name": "Patron",
+      "symbol": "PAT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tsla-tsla6900",
+      "rank": 2230,
+      "name": "TSLA6900",
+      "symbol": "TSLA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gnocchi-new-doge",
+      "rank": 2232,
+      "name": "New Doge",
+      "symbol": "GNOCCHI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mue-monetaryunit",
+      "rank": 2233,
+      "name": "MonetaryUnit",
+      "symbol": "MUE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "andybsc-andy-bsc",
+      "rank": 2235,
+      "name": "Andy BSC",
+      "symbol": "ANDYBSC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "slim-solanium",
+      "rank": 2237,
+      "name": "Solanium",
+      "symbol": "SLIM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tomo-tomochain",
+      "rank": 2238,
+      "name": "Viction",
+      "symbol": "VIC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "2give-2give",
+      "rank": 2240,
+      "name": "2GIVE",
+      "symbol": "2GIVE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bonk-bonk-on-base",
+      "rank": 2241,
+      "name": "Bonk on Base",
+      "symbol": "BONK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tank-agenttank",
+      "rank": 2242,
+      "name": "AgentTank",
+      "symbol": "TANK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "auto-auto",
+      "rank": 2244,
+      "name": "Auto",
+      "symbol": "AUTO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ysec-yearn-secure",
+      "rank": 2245,
+      "name": "Yearn Secure",
+      "symbol": "YSEC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bin-binemon",
+      "rank": 2247,
+      "name": "Binemon",
+      "symbol": "BIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hot-hydro-protocol",
+      "rank": 2248,
+      "name": "Hydro Protocol",
+      "symbol": "HOT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bio-biocoin",
+      "rank": 2249,
+      "name": "BioCoin",
+      "symbol": "BIO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dust-dust-protocol",
+      "rank": 2250,
+      "name": "DUST Protocol",
+      "symbol": "DUST",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "lmao-lmao-1",
+      "rank": 2226,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "btcz-bitcoinz",
+      "rank": 2229,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "babyansem-the-black-calf",
+      "rank": 2231,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "aiav-ai-avatar",
+      "rank": 2234,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mcdon-mcdonalds-tokenized-stock-ondo",
+      "rank": 2236,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "yuru-yuru-coin",
+      "rank": 2239,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "jpyt-dephaser-jpy",
+      "rank": 2243,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "abyss-the-abyss",
+      "rank": 2246,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1881,
+    "top_rank_covered": 2250,
+    "next_batch_start_rank": 2251,
+    "next_batch_end_rank": 2275,
+    "rank_frontier_exhausted": false
+  }
+}
