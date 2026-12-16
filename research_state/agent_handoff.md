@@ -310,4 +310,11 @@ Report only verified findings. Do not commit unless explicitly asked.
 - Activation 3876 pending: same clock gate; re-check at/after ≈2026-12-16T20:49:49Z for frontier advance v90 (ranks 2251–2275), next batch 2276–2300 after v90.
 - Initial task message for 3876 written to `research_state/agent_task_message.md` at operator request.
 
+## Activation 3876 completion record (2026-12-16T17:25:13Z)
+- Prior task: frontier advance **v90 (ranks 2251–2275)** — **NOT executed**; clock gate checked first (NOT met). Current UTC 2026-12-16T17:25:13Z < v90 cooldown deadline ≈2026-12-16T20:49:49Z (v89 retrieval 2026-12-16T17:19:49.110337Z; cooldown ≈3.5 h). ~3 h 24 m remaining. No CoinPaprika probe performed for v90. No new admissible source or state change detected.
+- Cheap checks verified: `date -u` = 2026-12-16T17:25:13Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output before this handoff/task-message update); `git diff --check` exit 0; frontier v89 sha256 `8441c913b9f5dbbd456012c28adaba48263596c17bd74b209b7403976faf2ddf` matches; v89 cursor `discovered_id_count` 1881 / `top_rank_covered` 2250 / next batch 2251–2275; v90 artifact and `scripts/advance_frontier_v90.py` absent (expected).
+- State unchanged. Full gates not re-run per v1.1 addendum (no code/test/config/frontier change); last verified at activation 3854: 324 cells / 18 passed (v88 delivery at 3864 and v89 delivery at 3874 each recorded 324 cells / 18 passed). No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
+- Activation 3877 pending: same clock gate; re-check at/after ≈2026-12-16T20:49:49Z for frontier advance v90 (ranks 2251–2275), next batch 2276–2300 after v90.
+- Initial task message for 3877 written to `research_state/agent_task_message.md` at operator request.
+
 (End of file - total 194 lines)
