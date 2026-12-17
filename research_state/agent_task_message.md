@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 3952
+# Agent task message (EBCR-001) — activation 3953
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 3951 completion record appended (2026-12-17T23:57:28Z), plus a current-state/next-task block. See also `research_state/agent_task_message.md` (activation 3951, prior task).
+- `research_state/agent_handoff.md` — activation 3952 completion record appended (2026-12-17T23:58:31Z), plus a current-state/next-task block. See also `research_state/agent_task_message.md` (activation 3952, prior task).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -24,8 +24,8 @@ ls research_state/universe_frontier_advance_v96.json         # expect absent bef
 ls scripts/advance_frontier_v96.py                           # expect absent before execution (create only on execution)
 ```
 
-## Objective (activation 3952), priority order
-- **(a) Frontier advance v96 — ranks 2401–2425** — ONLY if now ≥ ≈2026-12-18T03:27:00Z. Follow the v95 procedure (`scripts/advance_frontier_v95.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v95 observed-id union = 2006 known ids), write `research_state/universe_frontier_advance_v96.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V96`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 3952 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 2425, next batch 2426–2450. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (12452 at v95; counts vary per retrieval).
+## Objective (activation 3953), priority order
+- **(a) Frontier advance v96 — ranks 2401–2425** — ONLY if now ≥ ≈2026-12-18T03:27:00Z. Follow the v95 procedure (`scripts/advance_frontier_v95.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v95 observed-id union = 2006 known ids), write `research_state/universe_frontier_advance_v96.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V96`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 3953 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 2425, next batch 2426–2450. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (12452 at v95; counts vary per retrieval).
 - Create `scripts/advance_frontier_v96.py` (new script with v96 constants: window 2401–2425, prior artifact V95, known-id reconstruction over v1–v95). Do not reuse the v95 script's hardcoded v95 output path or activation number.
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
 - **(c)** NO-OP per the clock gate above.
@@ -50,11 +50,11 @@ python3 -m venv .venv && .venv/bin/python -m pip install -q pytest              
 git diff --check
 ```
 
-## Verified baseline (activation 3951, 2026-12-17T23:57:00Z)
+## Verified baseline (activation 3952, 2026-12-17T23:58:31Z)
 - Clock: v95 delivered (activation 3951); v96 actionable at ≈2026-12-18T03:27:00Z.
-- State: config `753d9357…`; `git status` showed only the two new untracked files before this message (`research_state/universe_frontier_advance_v95.json`, `scripts/advance_frontier_v95.py`); `git diff --check` exit 0; frontier v95 sha256 `70a39e70dc9b08f5ce698714402809300ce5d971433e6041fed64653a0d14f5a`, response_sha256 `2fed0f9b182616db5ab11a408e3671de0531eab8801ecdecdecd3487377fe90f`, ranked_items 12452; v95 cursor `discovered_id_count` 2006 / `top_rank_covered` 2400 / next batch 2401–2425 / `rank_frontier_exhausted` false (re-read from the artifact); v96 artifact and `scripts/advance_frontier_v96.py` absent (expected).
+- State: config `753d9357…`; `git status` clean (no output apart from handoff/task-message update); `git diff --check` exit 0; frontier v95 sha256 `70a39e70dc9b08f5ce698714402809300ce5d971433e6041fed64653a0d14f5a`, response_sha256 `2fed0f9b182616db5ab11a408e3671de0531eab8801ecdecdecd3487377fe90f`, ranked_items 12452; v95 cursor `discovered_id_count` 2006 / `top_rank_covered` 2400 / next batch 2401–2425 / `rank_frontier_exhausted` false (re-read from the artifact); v96 artifact and `scripts/advance_frontier_v96.py` absent (expected).
 - Full gates run at activation 3951 (deliverable produced): manifest 324 cells / config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; pytest 18 passed; `git diff --check` exit 0. No frozen edit, no frontier artifact from prior work, no commit. Do not commit unless explicitly asked.
-- The operator explicitly requested this handoff/task-message update; the handoff records activation 3951 and this message is the initial task for 3952.
+- The operator explicitly requested this handoff/task-message update; the handoff records activation 3952 and this message is the initial task for 3953.
 
 ## Known open blockers
 Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; EBCR-H002/H003/H004 gated as above; frontier discovery open-ended at rank 2400 (no tight polling; v96 actionable at ≈2026-12-18T03:27:00Z); source `ranked_items_in_response` count varies between retrievals and must be recorded per retrieval (12,780 at v93, 12,803 at v94, 12,452 at v95); v83 file-hash discrepancy (committed `d8a0bb7c…` vs baseline `97ecea33…` recorded at activation 3796) remains flagged for reconciliation without editing the frozen artifact.
