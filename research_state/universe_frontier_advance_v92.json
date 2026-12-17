@@ -1,0 +1,209 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V92",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-17T10:17:33.616382Z",
+  "task_activation": 3907,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V91",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-17T10:17:33.616382Z",
+    "response_sha256": "cda8ec6eeccab48e5c9aa03d1be8ee5792bfbe3c2b103ed933763b4c1a9caae3",
+    "total_items_in_response": 63112,
+    "ranked_items_in_response": 12698
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2301,
+      2325
+    ],
+    "known_ids_before_dedup": 1921,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 22,
+    "duplicates_skipped_count": 3,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "zf-zkswap-finance",
+      "rank": 2301,
+      "name": "zkSwap Finance",
+      "symbol": "ZF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vhs-blockbuster-video",
+      "rank": 2302,
+      "name": "Blockbuster Video",
+      "symbol": "VHS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "aius-arbius",
+      "rank": 2303,
+      "name": "Arbius",
+      "symbol": "AIUS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fatal-fatalismftw",
+      "rank": 2304,
+      "name": "Fatalismftw",
+      "symbol": "FATAL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "polis-polis",
+      "rank": 2305,
+      "name": "Polis",
+      "symbol": "POLIS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "solama-solama",
+      "rank": 2306,
+      "name": "Solama",
+      "symbol": "SOLAMA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "toly1-toly39s-minutes",
+      "rank": 2308,
+      "name": "Toly's minutes",
+      "symbol": "TOLY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "d2t-dash-2-trade",
+      "rank": 2309,
+      "name": "Dash 2 Trade",
+      "symbol": "D2T",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rddton-reddit-tokenized-stock-ondo",
+      "rank": 2311,
+      "name": "Reddit Tokenized Stock (Ondo)",
+      "symbol": "RDDTON",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shermie-shermie",
+      "rank": 2312,
+      "name": "SHERMIE",
+      "symbol": "SHERMIE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "baby-deer-seized-by-us-government",
+      "rank": 2313,
+      "name": "Deer Seized by US Government",
+      "symbol": "BABY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "spdr-spiderdao",
+      "rank": 2314,
+      "name": "SpiderDAO",
+      "symbol": "SPDR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xels-xels",
+      "rank": 2315,
+      "name": "XELS",
+      "symbol": "XELS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lqc-low-quality-cat",
+      "rank": 2316,
+      "name": "Low Quality Cat",
+      "symbol": "LQC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "savusd-avant-staked-usd",
+      "rank": 2317,
+      "name": "Avant Staked USD",
+      "symbol": "SAVUSD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pai7-parallelai",
+      "rank": 2318,
+      "name": "ParallelAI",
+      "symbol": "PAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "maps-maps",
+      "rank": 2319,
+      "name": "MAPS",
+      "symbol": "MAPS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bbf-bubblefong",
+      "rank": 2320,
+      "name": "Bubblefong",
+      "symbol": "BBF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "magadoge-maga-doge",
+      "rank": 2321,
+      "name": "MAGA DOGE",
+      "symbol": "MAGADOGE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "santa13-santa-by-virtuals",
+      "rank": 2322,
+      "name": "SANTA by Virtuals",
+      "symbol": "SANTA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lou-lou",
+      "rank": 2323,
+      "name": "lou",
+      "symbol": "LOU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "scout-scoutly-ai",
+      "rank": 2325,
+      "name": "Scoutly AI",
+      "symbol": "SCOUT",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "node-nodelyai",
+      "rank": 2307,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dopameme-dopameme",
+      "rank": 2310,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "esp-spain-coin",
+      "rank": 2324,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1943,
+    "top_rank_covered": 2325,
+    "next_batch_start_rank": 2326,
+    "next_batch_end_rank": 2350,
+    "rank_frontier_exhausted": false
+  }
+}
