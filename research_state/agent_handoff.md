@@ -56,6 +56,13 @@ git diff --check
 ## Known open blockers
 Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; EBCR-H002/H003/H004 gated as above; frontier discovery open-ended at rank 2175 (no tight polling; cooldown until ≈2026-12-14T20:04:07Z); source `ranked_items_in_response` count varies between retrievals and must be recorded per retrieval (11,199 at v85, 11,300 at v86); v83 file-hash discrepancy (committed `d8a0bb7c…` vs baseline `97ecea33…` recorded at activation 3796) remains flagged for reconciliation without editing the frozen artifact.
 
+## Activation 3913 completion record (2026-12-17T10:34:02Z)
+- Prior task: frontier advance **v93 (ranks 2326–2350)** — **NOT executed**; clock gate checked first (NOT met). Current UTC 2026-12-17T10:34:02Z < v93 cooldown deadline ≈2026-12-17T13:47:33Z (v92 retrieval 2026-12-17T10:17:33.616382Z; cooldown ≈3.5 h). ~3 h 13 m remaining. No CoinPaprika probe performed for v93. No new admissible source or state change detected.
+- Cheap checks verified: `date -u` = 2026-12-17T10:34:02Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output); `git diff --check` exit 0; frontier v92 sha256 `62816c55bedd9365f7c88ed64896a857f7ba895723370205c666283b361eb509` matches; v92 cursor `discovered_id_count` 1943 / `top_rank_covered` 2325 / next batch 2326–2350 / `rank_frontier_exhausted` false; v93 artifact and `scripts/advance_frontier_v93.py` absent (expected).
+- State unchanged. Full gates not re-run per v1.1 addendum (no code/test/config/frontier change); last verified at activation 3907: 324 cells / 18 passed. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
+- Activation 3914 pending: same clock gate; re-check at/after ≈2026-12-17T13:47:33Z for frontier advance v93 (ranks 2326–2350), next batch 2351–2375 after v93.
+- Initial task message for 3914 written to `research_state/agent_task_message.md` at operator request.
+
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.
 
