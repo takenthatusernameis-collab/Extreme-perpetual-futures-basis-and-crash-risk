@@ -1,0 +1,203 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V93",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-17T16:41:40.472282Z",
+  "task_activation": 3916,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V92",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-17T16:41:40.472282Z",
+    "response_sha256": "b4be30343d47d4aa85feb63234b79d32608821deeba1be464f438898cf8ea51b",
+    "total_items_in_response": 63116,
+    "ranked_items_in_response": 12780
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2326,
+      2350
+    ],
+    "known_ids_before_dedup": 1943,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 19,
+    "duplicates_skipped_count": 6,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "betr-betrmint",
+      "rank": 2326,
+      "name": "BETRMINT",
+      "symbol": "BETR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "balajis-balajis",
+      "rank": 2327,
+      "name": "balajis",
+      "symbol": "BALAJIS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nexgent-nexgent-ai",
+      "rank": 2330,
+      "name": "Nexgent AI",
+      "symbol": "NEXGENT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bbob-babybuilder",
+      "rank": 2332,
+      "name": "BabyBuilder",
+      "symbol": "BBOB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "drc-digital-reserve-currency",
+      "rank": 2333,
+      "name": "Digital Reserve Currency",
+      "symbol": "DRC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "libra-libra",
+      "rank": 2334,
+      "name": "Libra",
+      "symbol": "LIBRA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kuma-kuma-inu",
+      "rank": 2335,
+      "name": "Kuma Inu",
+      "symbol": "KUMA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "beer-beercoin",
+      "rank": 2336,
+      "name": "Beercoin",
+      "symbol": "BEER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hodl17-hodl-coin",
+      "rank": 2337,
+      "name": "HODL Coin",
+      "symbol": "HODL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "burzen-burzen",
+      "rank": 2338,
+      "name": "BURZEN",
+      "symbol": "BURZEN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ult-shardus",
+      "rank": 2339,
+      "name": "Shardus",
+      "symbol": "ULT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "jason-jason-derulo",
+      "rank": 2340,
+      "name": "Jason Derulo",
+      "symbol": "JASON",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dfc-definder-capital",
+      "rank": 2341,
+      "name": "DeFinder Capital",
+      "symbol": "DFC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ez-ez1-token",
+      "rank": 2343,
+      "name": "EZ1 TOKEN",
+      "symbol": "EZ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shill-shill-token",
+      "rank": 2344,
+      "name": "SHILL Token",
+      "symbol": "SHILL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bet-beta",
+      "rank": 2345,
+      "name": "Beta",
+      "symbol": "BET",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gti-gti-token",
+      "rank": 2347,
+      "name": "GTI Token",
+      "symbol": "GTI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hy-hybrix",
+      "rank": 2349,
+      "name": "Hybrix",
+      "symbol": "HY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dfl-defi-land",
+      "rank": 2350,
+      "name": "DeFi Land",
+      "symbol": "DFL",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "vhs-blockbuster-video",
+      "rank": 2328,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ami-avax-meme-index",
+      "rank": 2329,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "loud-loud",
+      "rank": 2331,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "fiw-777fuckilluminatiworldwide",
+      "rank": 2342,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "slap-catslap",
+      "rank": 2346,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "rin-aldrin",
+      "rank": 2348,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1962,
+    "top_rank_covered": 2350,
+    "next_batch_start_rank": 2351,
+    "next_batch_end_rank": 2375,
+    "rank_frontier_exhausted": false
+  }
+}

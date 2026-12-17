@@ -590,3 +590,14 @@ Report only verified findings. Do not commit unless explicitly asked.
 - State unchanged. Full gates not re-run per v1.1 addendum (no code/test/config/frontier change); last verified at activation 3907: 324 cells / 18 passed. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
 - Activation 3916 pending: same clock gate; re-check at/after ≈2026-12-17T13:47:33Z for frontier advance v93 (ranks 2326–2350), next batch 2351–2375 after v93.
 - Initial task message for 3916 written to `research_state/agent_task_message.md` at operator request.
+
+## Activation 3916 completion record (2026-12-17T16:40:42Z)
+- Prior task: frontier advance **v93 (ranks 2326–2350)** — **EXECUTED**; clock gate met (current UTC 2026-12-17T16:40:42Z ≥ v93 deadline ≈2026-12-17T13:47:33Z; v92 retrieval 2026-12-17T10:17:33.616382Z; cooldown ≈3.5 h).
+- Fresh CoinPaprika `/v1/coins` retrieval at 2026-12-17T16:41:40.472282Z, `response_sha256` `b4be30343d47d4aa85feb63234b79d32608821deeba1be464f438898cf8ea51b`; `total_items_in_response` 63116, `ranked_items_in_response` 12780 (was 12,698 at v92 — count varies per retrieval, recorded here).
+- Dedup against reconstructed v1–v92 known-id union = 1943 known ids. Window items 25; net new candidates 19; duplicates skipped 6; symbol collisions 0.
+- Wrote `research_state/universe_frontier_advance_v93.json` (artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V93`, status `rank_unverified_discovery_only`, `task_activation` 3916) and `scripts/advance_frontier_v93.py`. File sha256 `9deaae146da3a08d256145460c76a232e4e8375420dfde2c6b1a2646d795521f`; script sha256 `2f047ab4cd6c823843620317f76c3fc64e6b1159feda7e6534c5f5b0df3c6cf3`; script-printed indent-2 hash `05d1ab9731d14e788b1132f64a3ba57d9317b2b31bb184daeba1607508ee5831`, compact `ca7815dc8de2da0c37f369f24ff106a22c9a08421dc09d9794ac3b4daa3f1182`. No self-referential hash fields stored.
+- Cursor: `discovered_id_count` 1962, `top_rank_covered` 2350, next batch 2351–2375, `rank_frontier_exhausted` false.
+- Required checks (deliverable produced): `python3 scripts/generate_grid_manifest.py --output /tmp/basis-grid-manifest.json` → 324 cells, config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; `.venv/bin/python -m pytest -q tests` → 18 passed; `git diff --check` exit 0. Config sha256 unchanged `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16`; v92 file sha256 unchanged `62816c55bedd9365f7c88ed64896a857f7ba895723370205c666283b361eb509`.
+- State: new v93 artifact/script untracked pending operator commit instruction; no frozen edit, no commit made. Do not commit unless explicitly asked.
+- Activation 3917 pending: clock gate for v94 (ranks 2351–2375) not actionable before ≈2026-12-17T20:11:40Z (v93 retrieval + ≈3.5 h). If before then and no state change, cheap check then NO-OP per v1.1 addendum.
+- Initial task message for 3917 written to `research_state/agent_task_message.md` at operator request.
