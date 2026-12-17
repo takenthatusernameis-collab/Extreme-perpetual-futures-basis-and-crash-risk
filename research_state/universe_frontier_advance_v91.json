@@ -1,0 +1,205 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V91",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-17T03:26:55.135807Z",
+  "task_activation": 3894,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V90",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-17T03:26:55.135807Z",
+    "response_sha256": "198865d23f54ff9f9293f3c616ad13169ff5ece940b65de03482f53b69034797",
+    "total_items_in_response": 63111,
+    "ranked_items_in_response": 12718
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2276,
+      2300
+    ],
+    "known_ids_before_dedup": 1901,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 20,
+    "duplicates_skipped_count": 5,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "arg-argentinacoin",
+      "rank": 2276,
+      "name": "ArgentinaCoin",
+      "symbol": "ARG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "odos-odos-token",
+      "rank": 2277,
+      "name": "Odos Token",
+      "symbol": "ODOS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cudos-cudos",
+      "rank": 2278,
+      "name": "CUDOS",
+      "symbol": "CUDOS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "srk-sparkpoint",
+      "rank": 2279,
+      "name": "Sparkpoint",
+      "symbol": "SRK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "badger-badger-badger-badger",
+      "rank": 2280,
+      "name": "badger badger badger",
+      "symbol": "BADGER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "insp-nft-inspect",
+      "rank": 2281,
+      "name": "Inspect",
+      "symbol": "INSP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nxt-nxt",
+      "rank": 2282,
+      "name": "Nxt",
+      "symbol": "NXT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "jproof-jproof",
+      "rank": 2283,
+      "name": "JProof",
+      "symbol": "JPROOF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mak-metacene",
+      "rank": 2284,
+      "name": "MetaCene",
+      "symbol": "MAK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nuit-nuit",
+      "rank": 2285,
+      "name": "nuit",
+      "symbol": "NUIT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "x-x",
+      "rank": 2286,
+      "name": "X",
+      "symbol": "X",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "in-incoin-1",
+      "rank": 2287,
+      "name": "Incoin",
+      "symbol": "IN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "samowif-samo-wif-hat",
+      "rank": 2289,
+      "name": "samo wif hat",
+      "symbol": "SAMOWIF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pre-presearch",
+      "rank": 2290,
+      "name": "Presearch",
+      "symbol": "PRE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lcc-litecoin-cash",
+      "rank": 2292,
+      "name": "Litecoin Cash",
+      "symbol": "LCC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "acolyt-acolyte-by-virtuals",
+      "rank": 2294,
+      "name": "Acolyte by Virtuals",
+      "symbol": "ACOLYT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "taiki-taiki-inu",
+      "rank": 2296,
+      "name": "TAIKI INU",
+      "symbol": "TAIKI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mizuki-mizuki",
+      "rank": 2298,
+      "name": "Mizuki",
+      "symbol": "MIZUKI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "updog-whats-updog",
+      "rank": 2299,
+      "name": "What\u2019s Updog?",
+      "symbol": "$UPDOG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ocn-official-crypto-nostra",
+      "rank": 2300,
+      "name": "Official Crypto Nostra",
+      "symbol": "OCN",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "gone-and-it39s-gone",
+      "rank": 2288,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "syp-sypool",
+      "rank": 2291,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "rickroll-rickroll",
+      "rank": 2293,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "pla-playdapp",
+      "rank": 2295,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "geek-gigageek",
+      "rank": 2297,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1921,
+    "top_rank_covered": 2300,
+    "next_batch_start_rank": 2301,
+    "next_batch_end_rank": 2325,
+    "rank_frontier_exhausted": false
+  }
+}
