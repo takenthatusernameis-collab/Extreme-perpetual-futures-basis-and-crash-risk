@@ -1,0 +1,213 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V94",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-17T20:19:03.559237Z",
+  "task_activation": 3934,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V93",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-17T20:19:03.559237Z",
+    "response_sha256": "91e6ffc8731c937b794a6ac0e8a907f00494115f4a0126700f915cb8d5c080e8",
+    "total_items_in_response": 63117,
+    "ranked_items_in_response": 12803
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2351,
+      2375
+    ],
+    "known_ids_before_dedup": 1962,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 24,
+    "duplicates_skipped_count": 1,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "egg-goose-finance",
+      "rank": 2351,
+      "name": "Goose Finance",
+      "symbol": "EGG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "btm-bitmark",
+      "rank": 2352,
+      "name": "Bitmark",
+      "symbol": "BTM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "zoa-zoa-ai",
+      "rank": 2353,
+      "name": "ZOA AI",
+      "symbol": "ZOA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hoppy-hoppy-hoppysolcom",
+      "rank": 2354,
+      "name": "HOPPY (hoppysol.com)",
+      "symbol": "HOPPY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mnst-moonstarter",
+      "rank": 2355,
+      "name": "MoonStarter",
+      "symbol": "MNST",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "solid-solana-id",
+      "rank": 2356,
+      "name": "Solana ID",
+      "symbol": "SOLID",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pgx-pegaxy-stone",
+      "rank": 2357,
+      "name": "Pegaxy Stone",
+      "symbol": "PGX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "watch-yieldwatch",
+      "rank": 2358,
+      "name": "Yieldwatch",
+      "symbol": "WATCH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tigrino-leopardus-tilcayo",
+      "rank": 2359,
+      "name": "Leopardus Tilcayo",
+      "symbol": "TIGRINO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "qai5-qai",
+      "rank": 2360,
+      "name": "qAI",
+      "symbol": "QAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "smi-safemoon-inu",
+      "rank": 2361,
+      "name": "SafeMoon Inu",
+      "symbol": "SMI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "trust-trust-protocol-ai",
+      "rank": 2362,
+      "name": "TRUST Protocol AI",
+      "symbol": "TRUST",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "icn-icoin",
+      "rank": 2363,
+      "name": "iCoin",
+      "symbol": "ICN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "weapon-megaweapon",
+      "rank": 2364,
+      "name": "Megaweapon",
+      "symbol": "$WEAPON",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "soccer-soccerinu",
+      "rank": 2365,
+      "name": "SoccerInu",
+      "symbol": "SOCCER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pool-pooltogether",
+      "rank": 2367,
+      "name": "PoolTogether",
+      "symbol": "POOL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "yield-yield-protocol",
+      "rank": 2368,
+      "name": "Yield Protocol",
+      "symbol": "YIELD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "store-solana-spaces",
+      "rank": 2369,
+      "name": "Solana Spaces",
+      "symbol": "STORE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "blk-blink",
+      "rank": 2370,
+      "name": "BLink",
+      "symbol": "BLK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "atd-catapult",
+      "rank": 2371,
+      "name": "Catapult",
+      "symbol": "ATD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "doge-doge-on-sol",
+      "rank": 2372,
+      "name": "$Doge on Sol",
+      "symbol": "$DOGE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tian1-asktianai",
+      "rank": 2373,
+      "name": "AskTianAI",
+      "symbol": "TIAN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mm-momofun",
+      "rank": 2374,
+      "name": "MOMOFUN",
+      "symbol": "MM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "upi-pawtocol",
+      "rank": 2375,
+      "name": "Pawtocol",
+      "symbol": "UPI",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "pla-playdapp",
+      "rank": 2366,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 1986,
+    "top_rank_covered": 2375,
+    "next_batch_start_rank": 2376,
+    "next_batch_end_rank": 2400,
+    "rank_frontier_exhausted": false
+  }
+}
