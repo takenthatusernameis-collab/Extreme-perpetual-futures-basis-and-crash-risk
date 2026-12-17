@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 3909
+# Agent task message (EBCR-001) — activation 3910
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 3908 completion record appended (2026-12-17T10:19:48Z). See also `research_state/agent_task_message.md` (activation 3908, prior task).
+- `research_state/agent_handoff.md` — activation 3909 completion record appended (2026-12-17T10:23:40Z). See also `research_state/agent_task_message.md` (activation 3909, prior task).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -23,8 +23,8 @@ ls research_state/universe_frontier_advance_v93.json         # expect absent bef
 ls scripts/advance_frontier_v93.py                           # expect absent before execution (create only on execution)
 ```
 
-## Objective (activation 3909), priority order
-- **(a) Frontier advance v93 — ranks 2326–2350** — ONLY if now ≥ ≈2026-12-17T13:47:33Z. Follow the v92 procedure (`scripts/advance_frontier_v92.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v92 observed-id union = 1943 known ids), write `research_state/universe_frontier_advance_v93.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V93`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 3909 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 2350, next batch 2351–2375. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (12,698 at v92).
+## Objective (activation 3910), priority order
+- **(a) Frontier advance v93 — ranks 2326–2350** — ONLY if now ≥ ≈2026-12-17T13:47:33Z. Follow the v92 procedure (`scripts/advance_frontier_v92.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v92 observed-id union = 1943 known ids), write `research_state/universe_frontier_advance_v93.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V93`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 3910 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 2350, next batch 2351–2375. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (12,698 at v92).
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
 - **(c)** NO-OP per the clock gate above.
 
@@ -48,11 +48,11 @@ python3 -m venv .venv && .venv/bin/python -m pip install -q pytest              
 git diff --check
 ```
 
-## Verified baseline (activation 3908, 2026-12-17T10:19:48Z)
+## Verified baseline (activation 3909, 2026-12-17T10:23:40Z)
 - Clock: v92 delivered (activation 3907); v93 gate ≈2026-12-17T13:47:33Z.
 - State: config `753d9357…`; `git status` clean before handoff/task-message update; `git diff --check` exit 0; frontier v92 sha256 `62816c55bedd9365f7c88ed64896a857f7ba895723370205c666283b361eb509`, response_sha256 `cda8ec6eeccab48e5c9aa03d1be8ee5792bfbe3c2b103ed933763b4c1a9caae3`, ranked_items 12698; v92 cursor `discovered_id_count` 1943 / `top_rank_covered` 2325 / next batch 2326–2350 / `rank_frontier_exhausted` false (re-read from the artifact); v93 artifact and `scripts/advance_frontier_v93.py` absent (expected).
-- Full gates not re-run at activation 3908 per v1.1 addendum (no code/test/config/frontier change); last verified at activation 3907: 324 cells / 18 passed.
-- Activation 3908 completed (clock gate NOT met; NO-OP; cheap checks verified); completion record appended to `research_state/agent_handoff.md`.
+- Full gates not re-run at activation 3909 per v1.1 addendum (no code/test/config/frontier change); last verified at activation 3907: 324 cells / 18 passed.
+- Activation 3909 completed (clock gate NOT met; NO-OP; cheap checks verified); completion record appended to `research_state/agent_handoff.md`.
 
 ## Known open blockers
 Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; EBCR-H002/H003/H004 gated as above; frontier discovery open-ended at rank 2325 (no tight polling; cooldown until ≈2026-12-17T13:47:33Z); source `ranked_items_in_response` count varies between retrievals and must be recorded per retrieval (12,718 at v91, 12,698 at v92); v83 file-hash discrepancy (committed `d8a0bb7c…` vs baseline `97ecea33…` recorded at activation 3796) remains flagged for reconciliation without editing the frozen artifact.
