@@ -70,6 +70,13 @@ Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not rep
 - Activation 3915 pending: same clock gate; re-check at/after ≈2026-12-17T13:47:33Z for frontier advance v93 (ranks 2326–2350), next batch 2351–2375 after v93.
 - Initial task message for 3915 written to `research_state/agent_task_message.md` at operator request.
 
+## Activation 3950 completion record (2026-12-17T21:19:40Z)
+- Prior task: frontier advance **v95 (ranks 2376–2400)** — **NOT executed**; clock gate checked first (NOT met). Current UTC 2026-12-17T21:19:40Z < v95 cooldown deadline ≈2026-12-17T23:49:03Z (v94 retrieval 2026-12-17T20:19:03.559237Z; cooldown ≈3.5 h). ~2 h 29 m remaining. No CoinPaprika probe performed for v95. No new admissible source or state change detected.
+- Cheap checks verified: `date -u` = 2026-12-17T21:19:40Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output apart from this handoff/task-message update); `git diff --check` exit 0; frontier v94 sha256 `0462bd728b45f13ef822652ec5495d47506d68e5a7980dac6aa813b43be0624c` matches; v94 cursor `discovered_id_count` 1986 / `top_rank_covered` 2375 / next batch 2376–2400 / `rank_frontier_exhausted` false; v95 artifact and `scripts/advance_frontier_v95.py` absent (expected).
+- State unchanged. Full gates not re-run per v1.1 addendum (no code/test/config/frontier change); last verified at activation 3916: 324 cells / 18 passed; pytest re-check at activation 3919: 18 passed. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
+- Activation 3951 pending: same clock gate; re-check at/after ≈2026-12-17T23:49:03Z for frontier advance v95 (ranks 2376–2400), next batch 2401–2425 after v95.
+- Initial task message for 3951 written to `research_state/agent_task_message.md` at operator request.
+
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.
 
