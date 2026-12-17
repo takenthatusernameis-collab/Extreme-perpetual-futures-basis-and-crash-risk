@@ -1,0 +1,205 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V95",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-17T23:57:00.344396Z",
+  "task_activation": 3951,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V94",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-17T23:57:00.344396Z",
+    "response_sha256": "2fed0f9b182616db5ab11a408e3671de0531eab8801ecdecdecd3487377fe90f",
+    "total_items_in_response": 63117,
+    "ranked_items_in_response": 12452
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2376,
+      2400
+    ],
+    "known_ids_before_dedup": 1986,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 20,
+    "duplicates_skipped_count": 5,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "geko-geko-base",
+      "rank": 2376,
+      "name": "Geko Base",
+      "symbol": "GEKO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hoods-hoodsale",
+      "rank": 2377,
+      "name": "HoodSale",
+      "symbol": "HOODS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "epik-epik-prime",
+      "rank": 2378,
+      "name": "Epik Prime",
+      "symbol": "EPIK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lgcy-lgcy-network",
+      "rank": 2380,
+      "name": "LGCY Network",
+      "symbol": "LGCY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "didid-didi-duck",
+      "rank": 2381,
+      "name": "Didi Duck",
+      "symbol": "DIDID",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mogging-mogging",
+      "rank": 2382,
+      "name": "mogging",
+      "symbol": "MOGGING",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "caviar-caviar",
+      "rank": 2384,
+      "name": "CAVIAR",
+      "symbol": "CAVIAR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "zlw-zelwin",
+      "rank": 2385,
+      "name": "Zelwin",
+      "symbol": "ZLW",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "csix-carbon-browser",
+      "rank": 2386,
+      "name": "Carbon Browser",
+      "symbol": "CSIX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cummies-cumrocket",
+      "rank": 2388,
+      "name": "CumRocket",
+      "symbol": "CUMMIES",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bitxbit-bitxbit",
+      "rank": 2389,
+      "name": "BITXBIT",
+      "symbol": "BITXBIT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "zkl-zklink",
+      "rank": 2391,
+      "name": "zkLink",
+      "symbol": "ZKL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "boatkid-pacu-jalur",
+      "rank": 2392,
+      "name": "Pacu Jalur",
+      "symbol": "BOATKID",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "derp-derp-token",
+      "rank": 2394,
+      "name": "Derp Token",
+      "symbol": "DERP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "seedcoin-watch-it-grow",
+      "rank": 2395,
+      "name": "watch it grow",
+      "symbol": "SEEDCOIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hapi-hapi",
+      "rank": 2396,
+      "name": "HAPI",
+      "symbol": "HAPI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dogius-dogius-maximus",
+      "rank": 2397,
+      "name": "Dogius Maximus",
+      "symbol": "DOGIUS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gob-goons-of-balatroon",
+      "rank": 2398,
+      "name": "Goons of Balatroon",
+      "symbol": "GOB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ethos-ethos",
+      "rank": 2399,
+      "name": "Voyager Token",
+      "symbol": "VGX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lila-liquidlayer-token",
+      "rank": 2400,
+      "name": "LiquidLayer Token",
+      "symbol": "LILA",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "jewel-defi-kingdoms",
+      "rank": 2379,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "shill-shill",
+      "rank": 2383,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "spdr-spiderdao",
+      "rank": 2387,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ez-ez1-token",
+      "rank": 2390,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "pla-playdapp",
+      "rank": 2393,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2006,
+    "top_rank_covered": 2400,
+    "next_batch_start_rank": 2401,
+    "next_batch_end_rank": 2425,
+    "rank_frontier_exhausted": false
+  }
+}
