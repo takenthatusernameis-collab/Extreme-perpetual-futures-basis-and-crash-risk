@@ -439,3 +439,10 @@ Report only verified findings. Do not commit unless explicitly asked.
 - State: new v91 artifact/script untracked pending operator commit instruction; no frozen edit, no commit made. Do not commit unless explicitly asked.
 - Activation 3895 pending: clock gate for v92 (ranks 2301–2325) not actionable before ≈2026-12-17T06:56:55Z (v91 retrieval + ≈3.5 h). If before then and no state change, cheap check then NO-OP per v1.1 addendum.
 - Initial task message for 3895 written to `research_state/agent_task_message.md` at operator request.
+
+## Activation 3895 completion record (2026-12-17T03:29:09Z)
+- Prior task: frontier advance **v92 (ranks 2301–2325)** — **NOT executed**; clock gate checked first (NOT met). Current UTC 2026-12-17T03:29:09Z < v92 cooldown deadline ≈2026-12-17T06:56:55Z (v91 retrieval 2026-12-17T03:26:55.135807Z; cooldown ≈3.5 h). ~3 h 28 m remaining. No CoinPaprika probe performed for v92. No new admissible source or state change detected.
+- Cheap checks verified: `date -u` = 2026-12-17T03:29:09Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output apart from this handoff/task-message update); `git diff --check` exit 0; frontier v91 sha256 `600e4320ddda25746bb92091aeef2dfa2e35e8a1e53688c0bd0982b9615a4ff9` matches; v91 cursor `discovered_id_count` 1921 / `top_rank_covered` 2300 / next batch 2301–2325 / `rank_frontier_exhausted` false; v92 artifact and `scripts/advance_frontier_v92.py` absent (expected).
+- State unchanged. Full gates not re-run per v1.1 addendum (no code/test/config/frontier change); last verified at activation 3894: 324 cells / 18 passed (v91 delivery at 3894 recorded 324 cells / 18 passed). No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
+- Activation 3896 pending: same clock gate; re-check at/after ≈2026-12-17T06:56:55Z for frontier advance v92 (ranks 2301–2325), next batch 2326–2350 after v92.
+- Initial task message for 3896 written to `research_state/agent_task_message.md` at operator request.
