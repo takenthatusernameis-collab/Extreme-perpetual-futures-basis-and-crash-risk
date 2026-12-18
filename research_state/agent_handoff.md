@@ -1028,3 +1028,10 @@ Report only verified findings. Do not commit unless explicitly asked.
 - State unchanged. Full gates not re-run per v1.1 addendum (no code/test/config/frontier change); last verified at activation 3970: 324 cells / 18 passed. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
 - Activation 3977 pending: same clock gate; re-check at/after ≈2026-12-18T13:38:07Z for frontier advance v98 (ranks 2451–2475), next batch 2476–2500 after v98.
 - Initial task message for 3977 written to `research_state/agent_task_message.md` at operator request.
+
+## Activation 3977 completion record (2026-12-18T10:44:53Z)
+- Prior task: frontier advance **v98 (ranks 2451–2475)** — **NOT executed**; clock gate checked first (NOT met). Current UTC 2026-12-18T10:44:53Z < v98 cooldown deadline ≈2026-12-18T13:38:07Z (v97 retrieval 2026-12-18T10:08:07.558364Z; cooldown ≈3.5 h). ~2 h 53 m remaining. No CoinPaprika probe performed for v98. No new admissible source or state change detected.
+- Cheap checks verified: `date -u` = 2026-12-18T10:44:53Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output apart from this handoff/task-message update); `git diff --check` exit 0; frontier v97 sha256 `8a045b51a84dfbf0a2d018e884d942c023482e15f8b7246ee4b6c4577d210666` matches; v97 cursor `discovered_id_count` 2046 / `top_rank_covered` 2450 / next batch 2451–2475 / `rank_frontier_exhausted` false; v98 artifact and `scripts/advance_frontier_v98.py` absent (expected).
+- State unchanged. Full gates not re-run per v1.1 addendum (no code/test/config/frontier change); last verified at activation 3970: 324 cells / 18 passed. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
+- Activation 3978 pending: same clock gate; re-check at/after ≈2026-12-18T13:38:07Z for frontier advance v98 (ranks 2451–2475), next batch 2476–2500 after v98.
+- Initial task message for 3978 written to `research_state/agent_task_message.md` at operator request.
