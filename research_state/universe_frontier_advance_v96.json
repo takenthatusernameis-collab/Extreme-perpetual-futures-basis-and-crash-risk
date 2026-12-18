@@ -1,0 +1,207 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V96",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-18T03:51:48.664342Z",
+  "task_activation": 3961,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V95",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-18T03:51:48.664342Z",
+    "response_sha256": "0d1414ed8050ed2f8783de989e9fefb821859b37eb8ac9f30cf8d968d211a2c5",
+    "total_items_in_response": 63117,
+    "ranked_items_in_response": 12254
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2401,
+      2425
+    ],
+    "known_ids_before_dedup": 2006,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 21,
+    "duplicates_skipped_count": 4,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "digi-mined",
+      "rank": 2401,
+      "name": "MineD",
+      "symbol": "DIGI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "storagent-storagent",
+      "rank": 2402,
+      "name": "STORAGENT",
+      "symbol": "STORAGENT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dgenai-degenai-by-virtuals",
+      "rank": 2403,
+      "name": "DegenAI by Virtuals",
+      "symbol": "DGENAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lock-houdini-swap",
+      "rank": 2405,
+      "name": "Houdini Swap",
+      "symbol": "LOCK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "domi-domi",
+      "rank": 2406,
+      "name": "Domi",
+      "symbol": "DOMI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "suiman-suiman",
+      "rank": 2407,
+      "name": "Suiman",
+      "symbol": "SUIMAN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pro-proscrim",
+      "rank": 2408,
+      "name": "ProScrim",
+      "symbol": "PRO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "depay-depay",
+      "rank": 2410,
+      "name": "DePay",
+      "symbol": "DEPAY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pace-paceterminal",
+      "rank": 2411,
+      "name": "PaceTerminal",
+      "symbol": "PACE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xopad-xopad",
+      "rank": 2412,
+      "name": "XOPAD",
+      "symbol": "XOPAD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "govi-govi",
+      "rank": 2413,
+      "name": "GOVI",
+      "symbol": "GOVI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "caga-trump-cat",
+      "rank": 2414,
+      "name": "Trump Cat",
+      "symbol": "CAGA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "murad-murad",
+      "rank": 2415,
+      "name": "Murad",
+      "symbol": "Murad",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pika9-pikamoon",
+      "rank": 2416,
+      "name": "Pikamoon",
+      "symbol": "PIKA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "co-corite",
+      "rank": 2418,
+      "name": "Corite",
+      "symbol": "CO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "babel-babel",
+      "rank": 2419,
+      "name": "Babel",
+      "symbol": "BABEL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "meow-kittehcoin",
+      "rank": 2420,
+      "name": "KittehCoin",
+      "symbol": "MEOW",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "oas-oasys",
+      "rank": 2421,
+      "name": "Oasys",
+      "symbol": "OAS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lolcoin-worlds-first-memecoin",
+      "rank": 2422,
+      "name": "Worlds First Memecoin",
+      "symbol": "LOLCOIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "luigi2-luigi-mangione",
+      "rank": 2423,
+      "name": "Luigi Mangione",
+      "symbol": "LUIGI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "whim-whimbet-by-virtuals",
+      "rank": 2424,
+      "name": "whim.bet by Virtuals",
+      "symbol": "WHIM",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "jdon-jdcom-tokenized-stock-ondo",
+      "rank": 2404,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "michi-michi",
+      "rank": 2409,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "cvt-concertvr",
+      "rank": 2417,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "lqc-low-quality-cat",
+      "rank": 2425,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2027,
+    "top_rank_covered": 2425,
+    "next_batch_start_rank": 2426,
+    "next_batch_end_rank": 2450,
+    "rank_frontier_exhausted": false
+  }
+}
