@@ -1,0 +1,47 @@
+{
+  "artifact_id": "EBCR-001-V83-HASH-RECONCILIATION-V1",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-18T20:49:00Z",
+  "task_activation": 3994,
+  "purpose": "reconcile_documented_file_hash_discrepancy_without_editing_frozen_artifact",
+  "frozen_artifact": {
+    "path": "research_state/universe_frontier_advance_v83.json",
+    "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V83",
+    "task_activation": 3796,
+    "created_at_utc": "2026-12-13T13:52:00.962462Z",
+    "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V82"
+  },
+  "discrepancy": {
+    "committed_file_sha256": "d8a0bb7c4df05f61095152d7d07489769e9f5b4ab473f4e0efab03153da6aea4",
+    "baseline_serialization_sha256": "97ecea33673298ef43825005bdf95c7cae3c9752e71d8d5e8bcaafbbb3bdd6b6",
+    "reported_at_activation": 3796,
+    "status": "resolved"
+  },
+  "evidence": {
+    "file_bytes_sha256_including_trailing_newline": "d8a0bb7c4df05f61095152d7d07489769e9f5b4ab473f4e0efab03153da6aea4",
+    "json_indent2_serialization_sha256_no_trailing_newline": "97ecea33673298ef43825005bdf95c7cae3c9752e71d8d5e8bcaafbbb3bdd6b6",
+    "compact_sorted_serialization_sha256": "3042df44535f789722877408b580a5118d356070c41268f70b8c1a37b072548f",
+    "file_equals_indent2_plus_single_trailing_newline": true,
+    "git_worktree_blob_sha": "4eb8f14ffbd66330bb13ff45be2fc386ceaa5164",
+    "git_head_blob_sha": "4eb8f14ffbd66330bb13ff45be2fc386ceaa5164",
+    "git_status_clean": true,
+    "candidates_discovered_delta_count": 23,
+    "duplicates_skipped_count": 2,
+    "symbol_collisions_count": 0,
+    "cursor": {
+      "discovered_id_count": 1771,
+      "top_rank_covered": 2100,
+      "next_batch_start_rank": 2101,
+      "next_batch_end_rank": 2125,
+      "rank_frontier_exhausted": false
+    },
+    "first_rank": 2077,
+    "last_rank": 2100
+  },
+  "conclusion": "The two hashes are of equivalent content. d8a0bb7c is the sha256 of the on-disk file bytes including the single trailing newline written by scripts/advance_frontier_v83.py. 97ecea33 is the sha256 of the same JSON serialized with json.dumps(indent=2) and no trailing newline, i.e. the artifact_sha256 the script prints. There is no content corruption and no unapproved edit. The frozen artifact is unchanged; no edits were made.",
+  "method": "Parsed the committed v83 artifact, recomputed compact and indent-2 serializations, rebuilt the on-disk byte stream as json.dumps(indent=2) plus one trailing newline, and compared it byte-for-byte with the working-tree file. Also compared git worktree and HEAD blob IDs and checked git status.",
+  "edits_made": [],
+  "impact_on_frozen_results": "none",
+  "next_step": "Remove the v83 file-hash discrepancy from the open-blocker list. Continue the frontier cadence at the v100 gate."
+}
