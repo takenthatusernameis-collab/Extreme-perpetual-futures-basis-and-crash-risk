@@ -1,0 +1,199 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V98",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-18T16:18:11.467027Z",
+  "task_activation": 3978,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V97",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-18T16:18:11.467027Z",
+    "response_sha256": "1b7037bd2be09c6f4070f463bd2238f53d8218ef61c96081285dd70fb2b12490",
+    "total_items_in_response": 63121,
+    "ranked_items_in_response": 12229
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2451,
+      2475
+    ],
+    "known_ids_before_dedup": 2046,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 17,
+    "duplicates_skipped_count": 8,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "raven-raven-protocol",
+      "rank": 2451,
+      "name": "Raven Protocol",
+      "symbol": "RAVEN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pex-posex",
+      "rank": 2454,
+      "name": "PosEx",
+      "symbol": "PEX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "coa-alliance-games",
+      "rank": 2457,
+      "name": "Alliance Games",
+      "symbol": "COA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "solvbtcbbn-solv-protocol-solvbtcbbn",
+      "rank": 2458,
+      "name": "Solv Protocol SolvBTC.BBN",
+      "symbol": "SOLVBTCBBN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "captain-captain-ethereum",
+      "rank": 2459,
+      "name": "Captain Ethereum",
+      "symbol": "CAPTAIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shoggoth-shoggoth",
+      "rank": 2460,
+      "name": "Shoggoth",
+      "symbol": "SHOGGOTH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "zee-zeroswap",
+      "rank": 2462,
+      "name": "ZeroSwap",
+      "symbol": "ZEE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "chibi-chibification",
+      "rank": 2463,
+      "name": "Chibification",
+      "symbol": "CHIBI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lemon-dog-stolen-from-tesla",
+      "rank": 2465,
+      "name": "Dog Stolen From Tesla",
+      "symbol": "LEMON",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "smss-staymobilestaysocial",
+      "rank": 2466,
+      "name": "staymobilestaysocial",
+      "symbol": "SMSS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pkm-pockemy",
+      "rank": 2467,
+      "name": "Pockemy",
+      "symbol": "PKM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pinu-piccolo-inu",
+      "rank": 2469,
+      "name": "Piccolo Inu",
+      "symbol": "PINU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "strk-strike",
+      "rank": 2470,
+      "name": "Strike",
+      "symbol": "STRK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "whales-whales-market",
+      "rank": 2471,
+      "name": "Whales Market",
+      "symbol": "WHALES",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "niky-niky",
+      "rank": 2472,
+      "name": "NIKY",
+      "symbol": "NIKY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "amiko-amiko",
+      "rank": 2473,
+      "name": "Amiko",
+      "symbol": "AMIKO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "corgib-the-corgi-of-polkabridge",
+      "rank": 2475,
+      "name": "The Corgi of PolkaBridge",
+      "symbol": "CORGIB",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "bbf-bubblefong",
+      "rank": 2452,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "loom-loom-network",
+      "rank": 2453,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "aura8-aurra-by-virtuals",
+      "rank": 2455,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "la-latoken",
+      "rank": 2456,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mft-metafight-token",
+      "rank": 2461,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "usdo-usd-open-dollar",
+      "rank": 2464,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mtrm-materium",
+      "rank": 2468,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "inbred-inbred-cat",
+      "rank": 2474,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2063,
+    "top_rank_covered": 2475,
+    "next_batch_start_rank": 2476,
+    "next_batch_end_rank": 2500,
+    "rank_frontier_exhausted": false
+  }
+}
