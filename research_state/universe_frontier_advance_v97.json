@@ -1,0 +1,203 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V97",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-18T10:08:07.558364Z",
+  "task_activation": 3969,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V96",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-18T10:08:07.558364Z",
+    "response_sha256": "4c4524eea6683d6cd70660bd55a3e45231d771d6b2f2ebe28a6102ef8fbc9f97",
+    "total_items_in_response": 63117,
+    "ranked_items_in_response": 12203
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2426,
+      2450
+    ],
+    "known_ids_before_dedup": 2027,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 19,
+    "duplicates_skipped_count": 6,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "danny-degen-danny",
+      "rank": 2426,
+      "name": "Degen Danny",
+      "symbol": "DANNY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pythia-pythia",
+      "rank": 2429,
+      "name": "PYTHIA",
+      "symbol": "PYTHIA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "inbred-inbred-cat",
+      "rank": 2431,
+      "name": "Inbred Cat",
+      "symbol": "INBRED",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xavi-xavi-by-virtuals",
+      "rank": 2432,
+      "name": "XAVI by Virtuals",
+      "symbol": "$XAVI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hawktuah-hawk-tuah",
+      "rank": 2433,
+      "name": "Hawk Tuah",
+      "symbol": "HAWKTUAH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fm-finger-monkey",
+      "rank": 2435,
+      "name": "Finger Monkey",
+      "symbol": "FM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fxs-freixshares",
+      "rank": 2437,
+      "name": "FreiXShares",
+      "symbol": "FXS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "keke-kek",
+      "rank": 2438,
+      "name": "KEK",
+      "symbol": "KEKE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mvx-metavault-trade",
+      "rank": 2439,
+      "name": "Metavault Trade",
+      "symbol": "MVX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "grail-camelot-token",
+      "rank": 2440,
+      "name": "Camelot Token",
+      "symbol": "GRAIL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "timi-this-is-my-iguana",
+      "rank": 2441,
+      "name": "This Is My Iguana",
+      "symbol": "TIMI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "acsi-acryptosi",
+      "rank": 2442,
+      "name": "ACryptoSI",
+      "symbol": "ACSI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tnt-titan-token",
+      "rank": 2443,
+      "name": "Titan Token",
+      "symbol": "TNT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "avaxai-aivalanche-defai-agents-1",
+      "rank": 2444,
+      "name": "AIvalanche DeFAI Agents",
+      "symbol": "AVAXAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shekel-rabbi-schlomo-by-virtuals",
+      "rank": 2445,
+      "name": "Rabbi Schlomo by Virtuals",
+      "symbol": "SHEKEL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "six2-six",
+      "rank": 2446,
+      "name": "Six",
+      "symbol": "SIX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "buni-bunicorn",
+      "rank": 2447,
+      "name": "Bunicorn",
+      "symbol": "BUNI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "opus-opus",
+      "rank": 2448,
+      "name": "Opus",
+      "symbol": "OPUS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rabbit-rabbit-finance",
+      "rank": 2450,
+      "name": "Rabbit Finance",
+      "symbol": "RABBIT",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "la-latoken",
+      "rank": 2427,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "gluteu-gluteus-maximus-by-virtuals",
+      "rank": 2428,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "neiro-neiro-on-sol",
+      "rank": 2430,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "goal-topgoal-token",
+      "rank": 2434,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "jgn-juggernaut7492",
+      "rank": 2436,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "jproof-jproof",
+      "rank": 2449,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2046,
+    "top_rank_covered": 2450,
+    "next_batch_start_rank": 2451,
+    "next_batch_end_rank": 2475,
+    "rank_frontier_exhausted": false
+  }
+}
