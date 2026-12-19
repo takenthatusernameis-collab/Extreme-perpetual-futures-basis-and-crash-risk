@@ -1,14 +1,14 @@
-# Agent task message (EBCR-001) — activation 4025
+# Agent task message (EBCR-001) — activation 4026
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 4024 completion record appended (2026-12-19T14:41:22Z). See also `research_state/agent_task_message.md` (activation 4024, prior task).
+- `research_state/agent_handoff.md` — activation 4025 completion record appended (2026-12-19T14:42:19Z). See also `research_state/agent_task_message.md` (activation 4025, prior task).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
 ## Clock gate — CHECK FIRST, THEN STOP IF NOT MET
 - Last frontier retrieval/creation: **v102 at 2026-12-19T14:38:52.846342Z**. Cooldown convention ≈**3.5 h**.
 - **Frontier advance v103 (ranks 2576–2600) is actionable at/after ≈2026-12-19T18:08:52Z.**
-- At activation 4024 the gate was NOT met (current UTC 14:41:22Z; ~3 h 27 m remaining), so v103 was NOT executed and no CoinPaprika probe was performed. No new retrieval has occurred since; if `date -u` is **at/after** ≈2026-12-19T18:08:52Z the gate is met — proceed to objective (a).
+- At activation 4025 the gate was NOT met (current UTC 14:42:19Z; ~3 h 26 m remaining), so v103 was NOT executed and no CoinPaprika probe was performed. No new retrieval has occurred since; if `date -u` is **at/after** ≈2026-12-19T18:08:52Z the gate is met — proceed to objective (a).
 - If `date -u` is **before** ≈2026-12-19T18:08:52Z and no state change is detected: run the cheap check below, then **exit as NO-OP** — no frontier artifact, no CoinPaprika probe, no handoff/task-message rewrite beyond what the operator explicitly asks, no commit.
 - Do not tight-poll. Do not wait for the gate inside an activation.
 - Before executing, re-read the latest frontier artifact; if v103 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
@@ -24,8 +24,8 @@ ls research_state/universe_frontier_advance_v103.json        # expect absent bef
 ls scripts/advance_frontier_v103.py                          # expect absent before execution (create only on execution)
 ```
 
-## Objective (activation 4025), priority order
-- **(a) Frontier advance v103 — ranks 2576–2600** — ONLY if now ≥ ≈2026-12-19T18:08:52Z. Follow the v102 procedure (`scripts/advance_frontier_v102.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v102 observed-id union = 2137 known ids), write `research_state/universe_frontier_advance_v103.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V103`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 4025 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 2600, next batch 2601–2625. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (12,596 at v102; counts vary per retrieval).
+## Objective (activation 4026), priority order
+- **(a) Frontier advance v103 — ranks 2576–2600** — ONLY if now ≥ ≈2026-12-19T18:08:52Z. Follow the v102 procedure (`scripts/advance_frontier_v102.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v102 observed-id union = 2137 known ids), write `research_state/universe_frontier_advance_v103.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V103`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 4026 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 2600, next batch 2601–2625. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (12,596 at v102; counts vary per retrieval).
 - Create `scripts/advance_frontier_v103.py` (new script with v103 constants: window 2576–2600, prior artifact V102, known-id reconstruction over v1–v102). Do not reuse the v102 script's hardcoded v102 output path or activation number.
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available. The v83 file-hash discrepancy is already resolved (activation 3994, `research_state/v83_hash_reconciliation_v1.json`); do not re-litigate it unless new evidence appears.
 - **(c)** NO-OP per the clock gate above.
