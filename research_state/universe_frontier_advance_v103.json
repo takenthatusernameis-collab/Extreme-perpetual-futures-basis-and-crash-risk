@@ -1,0 +1,205 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V103",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-19T18:48:59.672041Z",
+  "task_activation": 4031,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V102",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-19T18:48:59.672041Z",
+    "response_sha256": "0c4cfb6d3aad24546e1d37f68563ec0db9b4291d2bf752d21529b182ba0162cc",
+    "total_items_in_response": 63121,
+    "ranked_items_in_response": 12443
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2576,
+      2600
+    ],
+    "known_ids_before_dedup": 2137,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 20,
+    "duplicates_skipped_count": 5,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "llm-large-language-model",
+      "rank": 2576,
+      "name": "Large Language Model",
+      "symbol": "LLM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "qland-qfs-projects",
+      "rank": 2577,
+      "name": "QFS Projects",
+      "symbol": "QLAND",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "clawnch-clawnch",
+      "rank": 2578,
+      "name": "CLAWNCH",
+      "symbol": "CLAWNCH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pcule-polycule",
+      "rank": 2579,
+      "name": "Polycule",
+      "symbol": "PCULE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kimbo-kimbo",
+      "rank": 2580,
+      "name": "Kimbo",
+      "symbol": "KIMBO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "btfx-bitflex",
+      "rank": 2581,
+      "name": "BITFLEX",
+      "symbol": "BTFX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xnf-xnf",
+      "rank": 2582,
+      "name": "XNF",
+      "symbol": "XNF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ball-powerball",
+      "rank": 2583,
+      "name": "PowerBall",
+      "symbol": "BALL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "oxlabs-ox-labs",
+      "rank": 2584,
+      "name": "OX Labs",
+      "symbol": "OXLABS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shegen-aiwithdaddyissues",
+      "rank": 2585,
+      "name": "Aiwithdaddyissues",
+      "symbol": "SHEGEN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nemo-nemo-sum",
+      "rank": 2586,
+      "name": "Nemo Sum",
+      "symbol": "NEMO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bstt-brain-sensor-technology-token",
+      "rank": 2587,
+      "name": "Brain Sensor Technology Token",
+      "symbol": "BSTT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "arc-reactor",
+      "rank": 2588,
+      "name": "Reactor",
+      "symbol": "ARC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "love-loveio",
+      "rank": 2589,
+      "name": "Love.io",
+      "symbol": "LOVE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "volt-voltwin",
+      "rank": 2591,
+      "name": "VOLT.WIN",
+      "symbol": "VOLT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "u2u-u2u-network",
+      "rank": 2592,
+      "name": "U2U Network",
+      "symbol": "U2U",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "house-housecoin",
+      "rank": 2593,
+      "name": "Housecoin",
+      "symbol": "HOUSE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mindshare-mindshare",
+      "rank": 2594,
+      "name": "mindshare",
+      "symbol": "MINDSHARE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lea-lea-ai",
+      "rank": 2595,
+      "name": "LEA AI",
+      "symbol": "LEA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nat9481-galibank",
+      "rank": 2600,
+      "name": "GaliBank",
+      "symbol": "NAT9481",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "gummy-gummy",
+      "rank": 2590,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "nunu-nunu",
+      "rank": 2596,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "kdr-kaidro",
+      "rank": 2597,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "belt-belt",
+      "rank": 2598,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "rato-rato-the-rat",
+      "rank": 2599,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2157,
+    "top_rank_covered": 2600,
+    "next_batch_start_rank": 2601,
+    "next_batch_end_rank": 2625,
+    "rank_frontier_exhausted": false
+  }
+}
