@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 4039
+# Agent task message (EBCR-001) — activation 4040
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 4038 completion record appended (2026-12-19T19:00:26Z, NO-OP; this message written 2026-12-19T19:00:26Z at operator request). Activation 4038 and prior task texts are superseded by this message.
+- `research_state/agent_handoff.md` — activation 4039 completion record appended (2026-12-19T19:02:41Z, NO-OP; this message written 2026-12-19T19:02:41Z at operator request). Activation 4039 and prior task texts are superseded by this message.
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
