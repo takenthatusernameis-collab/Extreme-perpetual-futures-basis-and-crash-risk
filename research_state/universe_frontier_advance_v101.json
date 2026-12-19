@@ -1,0 +1,201 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V101",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-19T08:41:04.366114Z",
+  "task_activation": 4014,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V100",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-19T08:41:04.366114Z",
+    "response_sha256": "8ba7ac4286d37d2f245e6bd1accb7e83a7e4821734f71cac6562e20dcdb4556b",
+    "total_items_in_response": 63121,
+    "ranked_items_in_response": 12587
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2526,
+      2550
+    ],
+    "known_ids_before_dedup": 2101,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 18,
+    "duplicates_skipped_count": 7,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "subawu-subawu-token",
+      "rank": 2526,
+      "name": "Subawu Token",
+      "symbol": "SUBAWU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wifmas-wifmas",
+      "rank": 2527,
+      "name": "Wifmas",
+      "symbol": "WIFMAS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "worm2-deep-worm",
+      "rank": 2528,
+      "name": "Deep Worm",
+      "symbol": "WORM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lmf-lamas-finance",
+      "rank": 2531,
+      "name": "Lamas Finance",
+      "symbol": "LMF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vine-do-it-for-the-vine",
+      "rank": 2532,
+      "name": "Do it for the Vine",
+      "symbol": "VINE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bobaoppa-boba-oppa",
+      "rank": 2533,
+      "name": "Boba Oppa",
+      "symbol": "BOBAOPPA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dicaprio-dicaprio",
+      "rank": 2535,
+      "name": "\u30c7\u30a3\u30ab\u30d7\u30ea\u30aa",
+      "symbol": "DICAPRIO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "aurora2-aurora",
+      "rank": 2536,
+      "name": "Aurora",
+      "symbol": "AURORA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bltz-blitz",
+      "rank": 2537,
+      "name": "Blitz",
+      "symbol": "BLTZ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "zcn-0chain",
+      "rank": 2538,
+      "name": "Zus",
+      "symbol": "ZCN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rizo-rizo",
+      "rank": 2539,
+      "name": "Rizo",
+      "symbol": "RIZO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fx-ali-for-fx-protocol-by-virtuals",
+      "rank": 2540,
+      "name": "Ali for fx protocol by Virtuals",
+      "symbol": "FX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bonkey-bonkey",
+      "rank": 2541,
+      "name": "Bonkey",
+      "symbol": "BONKEY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "skitten-skitten",
+      "rank": 2542,
+      "name": "$SKITTEN",
+      "symbol": "SKITTEN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tad1-tadpole",
+      "rank": 2543,
+      "name": "Tadpole",
+      "symbol": "TAD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dogai1-dogai",
+      "rank": 2548,
+      "name": "DOGAI",
+      "symbol": "DOGAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cap7-capminal",
+      "rank": 2549,
+      "name": "Capminal",
+      "symbol": "CAP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "clustr-clustr",
+      "rank": 2550,
+      "name": "Clustr",
+      "symbol": "CLUSTR",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "gram3-gram",
+      "rank": 2529,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "hawktuah-hawk-tuah",
+      "rank": 2530,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "la-latoken",
+      "rank": 2534,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "caviar-caviar",
+      "rank": 2544,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "front-frontier-token",
+      "rank": 2545,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "cl8y-ceramiclibertycom",
+      "rank": 2546,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "pkm-pockemy",
+      "rank": 2547,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2119,
+    "top_rank_covered": 2550,
+    "next_batch_start_rank": 2551,
+    "next_batch_end_rank": 2575,
+    "rank_frontier_exhausted": false
+  }
+}
