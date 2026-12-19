@@ -1,0 +1,201 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V102",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-19T14:38:52.846342Z",
+  "task_activation": 4022,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V101",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-19T14:38:52.846342Z",
+    "response_sha256": "bcedcf2676c58846a8e2b158eb369d86d73c2e96f245f34650e110448173a440",
+    "total_items_in_response": 63121,
+    "ranked_items_in_response": 12596
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2551,
+      2575
+    ],
+    "known_ids_before_dedup": 2119,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 18,
+    "duplicates_skipped_count": 7,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "loky-loky-by-virtuals",
+      "rank": 2551,
+      "name": "Loky by Virtuals",
+      "symbol": "LOKY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "grokrooms-grokrooms",
+      "rank": 2552,
+      "name": "Grokrooms",
+      "symbol": "GROKROOMS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bsarhk-bullshark",
+      "rank": 2555,
+      "name": "BULLSHARK",
+      "symbol": "BSARHK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "evy-everycoin",
+      "rank": 2557,
+      "name": "EveryCoin",
+      "symbol": "EVY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "broke-brokecoin",
+      "rank": 2558,
+      "name": "Brokecoin",
+      "symbol": "BROKE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "create2-create",
+      "rank": 2561,
+      "name": "Create",
+      "symbol": "CREATE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ret-renewable-energy-token",
+      "rank": 2562,
+      "name": "Renewable Energy Token",
+      "symbol": "RET",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "knc-kingn-coin",
+      "rank": 2564,
+      "name": "KingN Coin",
+      "symbol": "KNC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "haggis-new-born-haggis-pygmy-hippo",
+      "rank": 2565,
+      "name": "New Born Haggis Pygmy Hippo",
+      "symbol": "HAGGIS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "blackcoin-blackcoin",
+      "rank": 2566,
+      "name": "BlackCoin",
+      "symbol": "BLACKCOIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "soluna-soluna",
+      "rank": 2568,
+      "name": "soluna",
+      "symbol": "SOLUNA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "godcat-godcatexplodingkittens",
+      "rank": 2569,
+      "name": "GodcatExplodingKittens",
+      "symbol": "GODCAT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "virus-virus-1",
+      "rank": 2570,
+      "name": "VIRUS",
+      "symbol": "VIRUS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "random9-elons-gamertag",
+      "rank": 2571,
+      "name": "Elons Gamertag",
+      "symbol": "RANDOM9",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "htd-heroes-td",
+      "rank": 2572,
+      "name": "Heroes TD",
+      "symbol": "HTD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pdf1-pissing-dog-farts",
+      "rank": 2573,
+      "name": "Pissing Dog Farts",
+      "symbol": "PDF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "phai-pharmachain-ai",
+      "rank": 2574,
+      "name": "Pharmachain AI",
+      "symbol": "PHAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "titans-titans",
+      "rank": 2575,
+      "name": "Titans",
+      "symbol": "TITANS",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "grs-groestlcoin",
+      "rank": 2553,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "rpc-ripio-coin",
+      "rank": 2554,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "buz-buz-economy",
+      "rank": 2556,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "rizo-rizo",
+      "rank": 2559,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "bonkey-bonkey",
+      "rank": 2560,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "la-latoken",
+      "rank": 2563,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "podge-pepe-on-doge",
+      "rank": 2567,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2137,
+    "top_rank_covered": 2575,
+    "next_batch_start_rank": 2576,
+    "next_batch_end_rank": 2600,
+    "rank_frontier_exhausted": false
+  }
+}
