@@ -1,0 +1,203 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V100",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-19T00:03:28.969152Z",
+  "task_activation": 4000,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V99",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-19T00:03:28.969152Z",
+    "response_sha256": "1d8bf0ce54d5e8c90992c5290dbdc0e9d97dd62f968bdf565c0928f52f9b0e20",
+    "total_items_in_response": 63121,
+    "ranked_items_in_response": 12093
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2501,
+      2525
+    ],
+    "known_ids_before_dedup": 2082,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 19,
+    "duplicates_skipped_count": 6,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "nunu-nunu",
+      "rank": 2501,
+      "name": "nunu",
+      "symbol": "NUNU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "belt-belt",
+      "rank": 2503,
+      "name": "Belt",
+      "symbol": "BELT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vitai-vitai",
+      "rank": 2504,
+      "name": "VitAI",
+      "symbol": "VITAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "galeon-galeon",
+      "rank": 2506,
+      "name": "Galeon",
+      "symbol": "GALEON",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pepe16-pepe-solana",
+      "rank": 2508,
+      "name": "Pepe Solana",
+      "symbol": "PEPE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sqdgn-degenerate-squid-by-virtuals",
+      "rank": 2509,
+      "name": "Degenerate SQuiD by Virtuals",
+      "symbol": "SQDGN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bworm-brain-worms",
+      "rank": 2510,
+      "name": "Brain Worms",
+      "symbol": "BWORM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "opul-opulous",
+      "rank": 2513,
+      "name": "Opulous",
+      "symbol": "OPUL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "thguy-the-honest-guy",
+      "rank": 2514,
+      "name": "the honest guy",
+      "symbol": "THGUY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kohaku-kohaku",
+      "rank": 2515,
+      "name": "KOHAKU",
+      "symbol": "KOHAKU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bwed-bwed",
+      "rank": 2516,
+      "name": "BWED",
+      "symbol": "BWED",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "djt-trump-media-amp-technology-group-corp-common-stock-backpack-securities",
+      "rank": 2517,
+      "name": "Trump Media & Technology Group Corp. Common Stock (Backpack Securities)",
+      "symbol": "DJT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "woof-muttski",
+      "rank": 2518,
+      "name": "Muttski",
+      "symbol": "WOOF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "brkbc-berkshire-hathaway-inc-class-b-tokenized-stock-coinbase",
+      "rank": 2520,
+      "name": "Berkshire Hathaway Inc. Class B Tokenized Stock (Coinbase)",
+      "symbol": "BRK.BC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "barronsol-official-barron-meme",
+      "rank": 2521,
+      "name": "Official Barron Meme",
+      "symbol": "BARRONSOL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "babyfwog-baby-fwog",
+      "rank": 2522,
+      "name": "Baby Fwog",
+      "symbol": "BABYFWOG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xwc-whitecoin",
+      "rank": 2523,
+      "name": "WhiteCoin",
+      "symbol": "XWC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "msai-miss-ai",
+      "rank": 2524,
+      "name": "Miss AI",
+      "symbol": "MSAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cl8y-ceramiclibertycom",
+      "rank": 2525,
+      "name": "CeramicLiberty.com",
+      "symbol": "CL8Y",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "aitech-solidus-ai-tech",
+      "rank": 2502,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "pkm-pockemy",
+      "rank": 2505,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "gua-superfortune",
+      "rank": 2507,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ftm-fantom",
+      "rank": 2511,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mm-momofun",
+      "rank": 2512,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "aiav-ai-avatar",
+      "rank": 2519,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2101,
+    "top_rank_covered": 2525,
+    "next_batch_start_rank": 2526,
+    "next_batch_end_rank": 2550,
+    "rank_frontier_exhausted": false
+  }
+}
