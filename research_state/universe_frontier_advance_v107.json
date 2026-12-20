@@ -1,0 +1,205 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V107",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-20T15:47:32.418332Z",
+  "task_activation": 4074,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V106",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-20T15:47:32.418332Z",
+    "response_sha256": "13d9e8b8f53710fec8de9a219fd39a72cc4b5d5375591a0a35636a766f1401d1",
+    "total_items_in_response": 63121,
+    "ranked_items_in_response": 11144
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2676,
+      2700
+    ],
+    "known_ids_before_dedup": 2217,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 20,
+    "duplicates_skipped_count": 5,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "scash-satoshi-cash-network",
+      "rank": 2676,
+      "name": "Satoshi Cash Network",
+      "symbol": "SCASH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "weirdo1-weirdo",
+      "rank": 2677,
+      "name": "Weirdo",
+      "symbol": "WEIRDO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "husky-husky-avax",
+      "rank": 2678,
+      "name": "Husky AVAX",
+      "symbol": "HUSKY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cypr-cypher",
+      "rank": 2679,
+      "name": "Cypher",
+      "symbol": "CYPR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dmns-diamonds-group",
+      "rank": 2680,
+      "name": "Diamonds Group",
+      "symbol": "DMNS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cheems2-cheems",
+      "rank": 2681,
+      "name": "Cheems",
+      "symbol": "CHEEMS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rocky-rocky-the-dog",
+      "rank": 2682,
+      "name": "Rocky the dog",
+      "symbol": "ROCKY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wpokt-wrapped-pocket",
+      "rank": 2683,
+      "name": "Wrapped Pocket",
+      "symbol": "WPOKT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "april-april",
+      "rank": 2684,
+      "name": "April",
+      "symbol": "APRIL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "crwny-crowny-token",
+      "rank": 2685,
+      "name": "Crowny Token",
+      "symbol": "CRWNY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bcut-bitscrunch-token",
+      "rank": 2686,
+      "name": "bitsCrunch Token",
+      "symbol": "BCUT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "print-print-1",
+      "rank": 2687,
+      "name": "Print",
+      "symbol": "PRINT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "buidl3-buidl",
+      "rank": 2689,
+      "name": "buidl",
+      "symbol": "BUIDL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nst-ninja-squad",
+      "rank": 2691,
+      "name": "Ninja Squad",
+      "symbol": "NST",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lum-luminous",
+      "rank": 2692,
+      "name": "Luminous",
+      "symbol": "LUM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ulti-ulti",
+      "rank": 2693,
+      "name": "ULTI",
+      "symbol": "ULTI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bscpad-bscpad",
+      "rank": 2694,
+      "name": "BSCPAD",
+      "symbol": "BSCPAD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gpt-cryptogpt-token",
+      "rank": 2697,
+      "name": "LayerAI",
+      "symbol": "LAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ylay-yelay",
+      "rank": 2698,
+      "name": "Yelay",
+      "symbol": "YLAY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mrdn-meridian",
+      "rank": 2700,
+      "name": "Meridian",
+      "symbol": "MRDN",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "smss-staymobilestaysocial",
+      "rank": 2688,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "monkey2-monkey",
+      "rank": 2690,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "cvt-concertvr",
+      "rank": 2695,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "pogai2-pogai-bsc",
+      "rank": 2696,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "assdaq-assdaq",
+      "rank": 2699,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2237,
+    "top_rank_covered": 2700,
+    "next_batch_start_rank": 2701,
+    "next_batch_end_rank": 2725,
+    "rank_frontier_exhausted": false
+  }
+}
