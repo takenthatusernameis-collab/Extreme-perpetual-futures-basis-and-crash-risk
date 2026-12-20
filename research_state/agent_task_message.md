@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 4056
+# Agent task message (EBCR-001) — activation 4057
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 4055 completion record appended (2026-12-20T00:22:27Z, v105 NOT executed — clock gate NOT met; v104 remains the newest frontier artifact/script). Activation 4055 and prior task texts are superseded by this message.
+- `research_state/agent_handoff.md` — activation 4056 completion record appended (2026-12-20T00:25:23Z, v105 NOT executed — clock gate NOT met; v104 remains the newest frontier artifact/script). Activation 4056 and prior task texts are superseded by this message.
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -25,8 +25,8 @@ ls research_state/universe_frontier_advance_v105.json        # expect absent bef
 ls scripts/advance_frontier_v105.py                          # expect absent before execution (create only on execution)
 ```
 
-## Objective (activation 4056), priority order
-- **(a) Frontier advance v105 — ranks 2626–2650** — ONLY if now ≥ ≈2026-12-20T03:35:35Z. Follow the v104 procedure (`scripts/advance_frontier_v104.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v104 observed-id union = 2177 known ids), write `research_state/universe_frontier_advance_v105.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V105`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 4056 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 2650, next batch 2651–2675. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (12,129 at v104; counts vary per retrieval).
+## Objective (activation 4057), priority order
+- **(a) Frontier advance v105 — ranks 2626–2650** — ONLY if now ≥ ≈2026-12-20T03:35:35Z. Follow the v104 procedure (`scripts/advance_frontier_v104.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v104 observed-id union = 2177 known ids), write `research_state/universe_frontier_advance_v105.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V105`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 4057 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 2650, next batch 2651–2675. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (12,129 at v104; counts vary per retrieval).
 - Create `scripts/advance_frontier_v105.py` (new script with v105 constants: window 2626–2650, prior artifact V104, known-id reconstruction over v1–v104). Do not reuse the v104 script's hardcoded v104 output path or activation number.
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available. The v83 file-hash discrepancy is already resolved (activation 3994, `research_state/v83_hash_reconciliation_v1.json`); do not re-litigate it unless new evidence appears.
 - **(c)** NO-OP per the clock gate above.
@@ -51,11 +51,10 @@ python3 -m venv .venv && .venv/bin/python -m pip install -q pytest              
 git diff --check
 ```
 
-## Verified baseline (activation 4055, 2026-12-20T00:22:27Z)
-- Clock: v104 delivered (activation 4049); v105 actionable at ≈2026-12-20T03:35:35Z. Gate NOT met at 2026-12-20T00:22:27Z (~3 h 13 m remaining). No CoinPaprika probe for v105; no v105 artifact/script.
+## Verified baseline (activation 4056, 2026-12-20T00:25:23Z)
+- Clock: v104 delivered (activation 4049); v105 actionable at ≈2026-12-20T03:35:35Z. Gate NOT met at 2026-12-20T00:25:23Z (~3 h 10 m remaining). No CoinPaprika probe for v105; no v105 artifact/script.
 - State: config `753d9357…`; `git status --short --untracked-files=all` clean (v104 artifact/script tracked in HEAD d405dff3); `git diff --check` exit 0; v104 file sha256 `3eaf06849d31ccee0cff60d5769792cd906e0d1828a00ad2372821e211cee77d`, v104 script sha256 `dce301cae56009c2ec1d42d55f8627a2a4e501dc0ba29994c2c89334f4b614d9`; v104 cursor `discovered_id_count` 2177 / `top_rank_covered` 2625 / next batch 2626–2650 / `rank_frontier_exhausted` false (re-read from artifact); v105 artifact and `scripts/advance_frontier_v105.py` absent (expected). v103 file sha256 `52a21dbabe8498c8d4a3db6e0758eb5330be4fcccbe6f8be44eee7bd78c7401e` and v103 script sha256 `2211d6c0c773bbf66a4277e6b08487b521a4a5a48ab982ea85f32e65404840a3` unchanged.
-- Full gates at activation 4055 (no deliverable other than handoff/task-message update): manifest 324 cells / config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; pytest 18 passed; `git diff --check` exit 0; `py_compile` of v104 script ok. No frozen edit, no frontier artifact prior to v104, no commit.
-- Note: a superseded 4049 placeholder record (2026-12-19T22:05:18Z) in the handoff states v104 was absent; the authoritative 4049 record is 2026-12-20T00:06:01Z, and v104 is committed in HEAD d405dff3.
+- Full gates at activation 4056 (no deliverable other than handoff/task-message update): manifest 324 cells / config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; pytest 18 passed; `git diff --check` exit 0; `py_compile` of v104 script ok. No frozen edit, no frontier artifact prior to v104, no commit.
 
 ## Known open blockers
 Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; EBCR-H002/H003/H004 gated as above; frontier discovery open-ended at rank 2625 (no tight polling; v105 gate ≈2026-12-20T03:35:35Z); source `ranked_items_in_response` count varies between retrievals and must be recorded per retrieval (12,587 at v101, 12,596 at v102, 12,443 at v103, 12,129 at v104); v83 file-hash discrepancy RESOLVED at activation 3994 (see `research_state/v83_hash_reconciliation_v1.json`, sha256 `8c0dcfb8…`; on-disk `d8a0bb7c…` vs serialization `97ecea33…`; no frozen edits).
