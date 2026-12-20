@@ -1,0 +1,205 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V109",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-20T23:09:13.112104Z",
+  "task_activation": 4101,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V108",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-20T23:09:13.112104Z",
+    "response_sha256": "9f0e88a8d3df457132ba78c7c6c629386f56f223bec2e9a5c0b26ef908e1d157",
+    "total_items_in_response": 63121,
+    "ranked_items_in_response": 11142
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2726,
+      2750
+    ],
+    "known_ids_before_dedup": 2254,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 20,
+    "duplicates_skipped_count": 5,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "mike-totakeke39s-sister",
+      "rank": 2727,
+      "name": "Totakeke's Sister",
+      "symbol": "MIKE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hermy-hermy-the-stallion",
+      "rank": 2728,
+      "name": "Hermy The Stallion",
+      "symbol": "HERMY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mint-mintra",
+      "rank": 2729,
+      "name": "Mintra",
+      "symbol": "MINT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "net-netcoin-sol",
+      "rank": 2730,
+      "name": "Netcoin (SOL)",
+      "symbol": "NET",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "terc-troneuroperewardcoin",
+      "rank": 2731,
+      "name": "TronEuropeRewardCoin",
+      "symbol": "TERC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "popdog-popdog",
+      "rank": 2732,
+      "name": "PopDog",
+      "symbol": "POPDOG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mitx-morpheus-labs",
+      "rank": 2733,
+      "name": "Morpheus Labs",
+      "symbol": "MITX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "arxiv-arxiv",
+      "rank": 2734,
+      "name": "arXiv",
+      "symbol": "ARXIV",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "e-eaglebuilder",
+      "rank": 2735,
+      "name": "EAGLEBUILDER",
+      "symbol": "E",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gemxbt-gemxbt",
+      "rank": 2737,
+      "name": "gemxbt",
+      "symbol": "GEMXBT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "czr-czodiacred",
+      "rank": 2738,
+      "name": "CZRED",
+      "symbol": "CZR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "case-case",
+      "rank": 2739,
+      "name": "CASE",
+      "symbol": "CASE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tag-tag-protocol",
+      "rank": 2740,
+      "name": "Tag Protocol",
+      "symbol": "TAG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "unqt-unique-utility-token",
+      "rank": 2741,
+      "name": "Unique Utility Token",
+      "symbol": "UNQT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "zulu-zulu-network",
+      "rank": 2742,
+      "name": "Zulu Network",
+      "symbol": "ZULU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tremp-doland-tremp",
+      "rank": 2745,
+      "name": "doland tremp",
+      "symbol": "TREMP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "analos-analos",
+      "rank": 2746,
+      "name": "analoS",
+      "symbol": "ANALOS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "jpeg-jpeg39d",
+      "rank": 2748,
+      "name": "JPEG'd",
+      "symbol": "JPEG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "yon-yesorno",
+      "rank": 2749,
+      "name": "YESorNO",
+      "symbol": "YON",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "karma5-karma",
+      "rank": 2750,
+      "name": "Karma",
+      "symbol": "KARMA",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "pre-presearch",
+      "rank": 2726,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ret-renewable-energy-token",
+      "rank": 2736,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "tits-we-love-tits",
+      "rank": 2743,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "trd-triad",
+      "rank": 2744,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "fido-fidonet-dog",
+      "rank": 2747,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2274,
+    "top_rank_covered": 2750,
+    "next_batch_start_rank": 2751,
+    "next_batch_end_rank": 2775,
+    "rank_frontier_exhausted": false
+  }
+}
