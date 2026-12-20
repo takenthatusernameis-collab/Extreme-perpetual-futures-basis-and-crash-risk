@@ -80,6 +80,13 @@ Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not rep
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.
 
+## Activation 4051 completion record (2026-12-20T00:08:21Z)
+- Prior task: frontier advance **v105 (ranks 2626–2650)** — **NOT executed**; clock gate checked first (NOT met). Current UTC 2026-12-20T00:08:21Z < v105 cooldown deadline ≈2026-12-20T03:35:35Z (v104 retrieval 2026-12-20T00:05:35.378368Z; cooldown ≈3.5 h). ~3 h 27 m remaining. No CoinPaprika probe performed for v105. No new admissible source or state change detected.
+- Cheap checks verified: `date -u` = 2026-12-20T00:08:21Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output apart from this handoff/task-message update); `git diff --check` exit 0; frontier v104 sha256 `3eaf06849d31ccee0cff60d5769792cd906e0d1828a00ad2372821e211cee77d` matches; v104 script sha256 `dce301cae56009c2ec1d42d55f8627a2a4e501dc0ba29994c2c89334f4b614d9` matches; v104 cursor `discovered_id_count` 2177 / `top_rank_covered` 2625 / next batch 2626–2650 / `rank_frontier_exhausted` false; v105 artifact and `scripts/advance_frontier_v105.py` absent (expected).
+- State unchanged. Full gates not re-run per v1.1 addendum (no code/test/config/frontier change); last verified at activation 4049/4050: 324 cells / 18 passed. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
+- Activation 4052 pending: same clock gate; re-check at/after ≈2026-12-20T03:35:35Z for frontier advance v105 (ranks 2626–2650), next batch 2651–2675 after v105.
+- Initial task message for 4052 written to `research_state/agent_task_message.md` at operator request.
+
 ## Activation 3838 completion record (2026-12-14T17:28:37Z)
 - Prior task: frontier advance **v86 (ranks 2151–2175)** — already complete (delivered at activation 3828, 2026-12-14T16:34:07Z); artifact hash verified `0242232df96536ceba1564ff4c67f7f455cb46a0ef22ec942923d778feafd6cc`. No re-run (prohibited: completed work).
 - Current gate: frontier advance **v87 (ranks 2176–2200) not actionable**; clock gate checked first (NOT met). Current UTC 2026-12-14T17:28:37Z < v87 cooldown deadline ≈2026-12-14T20:04:07Z (v86 retrieval 2026-12-14T16:34:07Z; cooldown ≈3.5 h). ~2 h 36 m remaining. No CoinPaprika probe performed for v87.
