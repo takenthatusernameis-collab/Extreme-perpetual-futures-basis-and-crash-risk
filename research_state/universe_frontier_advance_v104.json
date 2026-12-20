@@ -1,0 +1,205 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V104",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-20T00:05:35.378368Z",
+  "task_activation": 4049,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V103",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-20T00:05:35.378368Z",
+    "response_sha256": "790b6941e29bdf848e1f0e3e7dc005de8e56059b4605c52ec805e4fa090edd82",
+    "total_items_in_response": 63121,
+    "ranked_items_in_response": 12129
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2601,
+      2625
+    ],
+    "known_ids_before_dedup": 2157,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 20,
+    "duplicates_skipped_count": 5,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "kolz-kolz",
+      "rank": 2602,
+      "name": "KOLZ",
+      "symbol": "KOLZ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ely-elysian",
+      "rank": 2603,
+      "name": "Elysian",
+      "symbol": "ELY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "virtu-virtu",
+      "rank": 2604,
+      "name": "Virtu",
+      "symbol": "VIRTU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ace11-ace-data-cloud",
+      "rank": 2606,
+      "name": "Ace Data Cloud",
+      "symbol": "ACE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "inter-inter-milan-fan-token",
+      "rank": 2607,
+      "name": "Inter Milan Fan Token",
+      "symbol": "INTER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wg0-wrapped-gen-0-cryptokitties",
+      "rank": 2608,
+      "name": "Wrapped Gen-0 CryptoKitties",
+      "symbol": "WG0",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pepe-pepe-on-sui",
+      "rank": 2609,
+      "name": "Pepe On Sui",
+      "symbol": "PEPE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ethy1-ethy-ai",
+      "rank": 2610,
+      "name": "Ethy AI",
+      "symbol": "ETHY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cdb-zenkoku",
+      "rank": 2611,
+      "name": "ZENKOKU",
+      "symbol": "CDB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bink1-bink-ai",
+      "rank": 2612,
+      "name": "Bink AI",
+      "symbol": "BINK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ala-alanyaspor-fan-token",
+      "rank": 2613,
+      "name": "Alanyaspor Fan Token",
+      "symbol": "ALA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dru-druid-ai",
+      "rank": 2614,
+      "name": "Druid AI",
+      "symbol": "DRU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ai-sleepless-ai",
+      "rank": 2615,
+      "name": "Sleepless AI",
+      "symbol": "AI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xian-xianzai",
+      "rank": 2616,
+      "name": "XIANZAI",
+      "symbol": "XIAN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mstr-mstr2100",
+      "rank": 2617,
+      "name": "MSTR2100",
+      "symbol": "MSTR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "node-noderzz-by-virtuals",
+      "rank": 2618,
+      "name": "noderzz by Virtuals",
+      "symbol": "NODE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mir-mirror-protocol",
+      "rank": 2621,
+      "name": "Mirror Protocol",
+      "symbol": "MIR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fido-fidonet-dog",
+      "rank": 2622,
+      "name": "Fidonet Dog",
+      "symbol": "FIDO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "trade-polytrade",
+      "rank": 2623,
+      "name": "Polytrade",
+      "symbol": "TRADE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ger-germany-coin",
+      "rank": 2624,
+      "name": "Germany Coin",
+      "symbol": "GER",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "rc-rebel-cars",
+      "rank": 2601,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "tux-magicaltux",
+      "rank": 2605,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ppc-peercoin",
+      "rank": 2619,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "kata-katana-inu",
+      "rank": 2620,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "bworm-brain-worms",
+      "rank": 2625,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2177,
+    "top_rank_covered": 2625,
+    "next_batch_start_rank": 2626,
+    "next_batch_end_rank": 2650,
+    "rank_frontier_exhausted": false
+  }
+}
