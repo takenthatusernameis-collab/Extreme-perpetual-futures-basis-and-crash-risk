@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 4077
+# Agent task message (EBCR-001) — activation 4078
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 4076 completion record appended (2026-12-20T15:54:37Z, v108 NOT executed, clock gate NOT met). Activation 4076 and prior task texts are superseded by this message. See also `research_state/agent_task_message.md` (activation 4076, prior task).
+- `research_state/agent_handoff.md` — activation 4077 completion record appended (2026-12-20T15:56:50Z, v108 NOT executed, clock gate NOT met). Activation 4077 and prior task texts are superseded by this message. See also `research_state/agent_task_message.md` (activation 4077, prior task).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -27,8 +27,8 @@ ls research_state/universe_frontier_advance_v*.json | sort -V | tail -3   # conf
 ls scripts/advance_frontier_v*.py | sort -V | tail -3                     # confirm v107 script is newest
 ```
 
-## Objective (activation 4077), priority order
-- **(a) Frontier advance v108 — ranks 2701–2725** — ONLY if now ≥ ≈2026-12-20T19:17:32Z. Follow the v107 procedure (`scripts/advance_frontier_v107.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v107 observed-id union = 2237 known ids), write `research_state/universe_frontier_advance_v108.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V108`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 4077 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 2725, next batch 2726–2750. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (11,144 at v107; counts vary per retrieval).
+## Objective (activation 4078), priority order
+- **(a) Frontier advance v108 — ranks 2701–2725** — ONLY if now ≥ ≈2026-12-20T19:17:32Z. Follow the v107 procedure (`scripts/advance_frontier_v107.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v107 observed-id union = 2237 known ids), write `research_state/universe_frontier_advance_v108.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V108`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 4078 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 2725, next batch 2726–2750. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (11,144 at v107; counts vary per retrieval).
 - Create `scripts/advance_frontier_v108.py` (new script with v108 constants: window 2701–2725, prior artifact V107, known-id reconstruction over v1–v107). Do not reuse the v107 script's hardcoded v107 output path or activation number.
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available. The v83 file-hash discrepancy is resolved (activation 3994, `research_state/v83_hash_reconciliation_v1.json`); do not re-litigate it unless new evidence appears.
 - **(c)** NO-OP per the clock gate above.
@@ -55,7 +55,7 @@ git diff --check
 
 ## Verified baseline (activation 4074, 2026-12-20T15:49:41Z)
 - Clock: v107 delivered (activation 4074); v108 actionable at ≈2026-12-20T19:17:32Z. Gate NOT met before then; activate NO-OP before that.
-- State: config `753d9357…`; `git status --short --untracked-files=all` clean apart from v107 artifact/script and this task-message update; `git diff --check` exit 0; v107 file sha256 `0d89a94bfefb3761043474446e1035d56667bfd297a432c349fb2e57b759e4c14`, v107 script sha256 `c3b8fd20a8c5a6651ee4ecf8c55d85c2352062010ee10fe141aa2c4ab7eedb61`; v107 cursor `discovered_id_count` 2237 / `top_rank_covered` 2700 / next batch 2701–2725 / `rank_frontier_exhausted` false; v108 artifact and `scripts/advance_frontier_v108.py` absent (expected); v107 confirmed newest (`ls … | sort -V | tail -3`). HEAD `e4dd0c11` (checkpoint, 2026-12-20T10:46:20Z) is the latest commit.
+- State: config `753d9357…`; `git status --short --untracked-files=all` clean apart from v107 artifact/script tracked and this task-message update; `git diff --check` exit 0; v107 file sha256 `0d89a94bfefb3761043474446e1035d56667bfd297a432c349fb2e57b759e4c14`, v107 script sha256 `c3b8fd20a8c5a6651ee4ecf8c55d85c2352062010ee10fe141aa2c4ab7eedb61`; v107 cursor `discovered_id_count` 2237 / `top_rank_covered` 2700 / next batch 2701–2725 / `rank_frontier_exhausted` false; v108 artifact and `scripts/advance_frontier_v108.py` absent (expected); v107 confirmed newest (`ls … | sort -V | tail -3`). HEAD `c2c5030d` (checkpoint agent session) is the latest commit.
 - Full gates not re-run per v1.1 addendum (no code/test/config/frontier change since activation 4074 deliverable); last verified at activation 4074: 324 cells / 18 passed (config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`). No frozen edit, no commit.
 
 ## Known open blockers
