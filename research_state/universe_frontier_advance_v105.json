@@ -1,0 +1,205 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V105",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-20T04:49:23.635735Z",
+  "task_activation": 4057,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V104",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-20T04:49:23.635735Z",
+    "response_sha256": "548cc0f99395f18c4ad45f68e9c3d0f1d9b2d6d6237d6c218075b70830286b01",
+    "total_items_in_response": 63121,
+    "ranked_items_in_response": 11530
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2626,
+      2650
+    ],
+    "known_ids_before_dedup": 2177,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 20,
+    "duplicates_skipped_count": 5,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "may-theresa-may-coin",
+      "rank": 2627,
+      "name": "Theresa May Coin",
+      "symbol": "MAY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "zoon-cryptozoon",
+      "rank": 2628,
+      "name": "CryptoZoon",
+      "symbol": "ZOON",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hoodog-hoodog",
+      "rank": 2630,
+      "name": "Hoodog",
+      "symbol": "HOODOG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lnt-limitless-network",
+      "rank": 2631,
+      "name": "Limitless Network",
+      "symbol": "LNT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bobo-bobo1",
+      "rank": 2632,
+      "name": "Bobo",
+      "symbol": "BOBO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rbn-ribbon-finance",
+      "rank": 2633,
+      "name": "Ribbon Finance",
+      "symbol": "RBN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "luffy-luffy-new",
+      "rank": 2634,
+      "name": "Luffy [NEW]",
+      "symbol": "LUFFY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "zyb-zyberswap",
+      "rank": 2635,
+      "name": "Zyberswap",
+      "symbol": "ZYB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "giv-giv",
+      "rank": 2636,
+      "name": "GIV",
+      "symbol": "GIV",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "asterinu-aster-inu",
+      "rank": 2637,
+      "name": "Aster Inu",
+      "symbol": "ASTERINU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gib3-gib",
+      "rank": 2639,
+      "name": "gib",
+      "symbol": "GIB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "synx-syndicate",
+      "rank": 2641,
+      "name": "Syndicate",
+      "symbol": "SYNX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hegic-hegic",
+      "rank": 2642,
+      "name": "HEGIC",
+      "symbol": "HEGIC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "qf-quantum-fusion",
+      "rank": 2643,
+      "name": "Quantum Fusion",
+      "symbol": "QF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "chikun1-chikun-litecoin-mascot",
+      "rank": 2644,
+      "name": "Chikun Litecoin Mascot",
+      "symbol": "CHIKUN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gcr-global-coin-research",
+      "rank": 2645,
+      "name": "Global Coin Research",
+      "symbol": "GCR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "heroegg-herofi",
+      "rank": 2646,
+      "name": "HeroFi",
+      "symbol": "HEROEGG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "luce1-vatican-mascot",
+      "rank": 2647,
+      "name": "Vatican Mascot",
+      "symbol": "LUCE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dogesol-department-of-gov-efficiency",
+      "rank": 2648,
+      "name": "Department of Gov Efficiency",
+      "symbol": "DOGESOL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wepe-wall-street-pepe",
+      "rank": 2650,
+      "name": "Wall Street Pepe",
+      "symbol": "WEPE",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "goal-topgoal-token",
+      "rank": 2626,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "bro-neurobro",
+      "rank": 2629,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "yuru-yuru-coin",
+      "rank": 2638,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dnx-dynex",
+      "rank": 2640,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ent4-entropy",
+      "rank": 2649,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2197,
+    "top_rank_covered": 2650,
+    "next_batch_start_rank": 2651,
+    "next_batch_end_rank": 2675,
+    "rank_frontier_exhausted": false
+  }
+}
