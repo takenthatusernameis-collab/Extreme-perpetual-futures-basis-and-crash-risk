@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 4075
+# Agent task message (EBCR-001) — activation 4076
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 4074 completion record appended (2026-12-20T15:49:41Z, v107 EXECUTED). Activation 4074 and prior task texts are superseded by this message.
+- `research_state/agent_handoff.md` — activation 4075 completion record appended (2026-12-20T15:51:51Z, v108 NOT executed, clock gate NOT met). Activation 4075 and prior task texts are superseded by this message. See also `research_state/agent_task_message.md` (activation 4075, prior task).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -27,14 +27,14 @@ ls research_state/universe_frontier_advance_v*.json | sort -V | tail -3   # conf
 ls scripts/advance_frontier_v*.py | sort -V | tail -3                     # confirm v107 script is newest
 ```
 
-## Objective (activation 4075), priority order
-- **(a) Frontier advance v108 — ranks 2701–2725** — ONLY if now ≥ ≈2026-12-20T19:17:32Z. Follow the v107 procedure (`scripts/advance_frontier_v107.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v107 observed-id union = 2237 known ids), write `research_state/universe_frontier_advance_v108.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V108`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 4074 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 2725, next batch 2726–2750. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (11,144 at v107; counts vary per retrieval).
+## Objective (activation 4076), priority order
+- **(a) Frontier advance v108 — ranks 2701–2725** — ONLY if now ≥ ≈2026-12-20T19:17:32Z. Follow the v107 procedure (`scripts/advance_frontier_v107.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v107 observed-id union = 2237 known ids), write `research_state/universe_frontier_advance_v108.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V108`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 4076 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 2725, next batch 2726–2750. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (11,144 at v107; counts vary per retrieval).
 - Create `scripts/advance_frontier_v108.py` (new script with v108 constants: window 2701–2725, prior artifact V107, known-id reconstruction over v1–v107). Do not reuse the v107 script's hardcoded v107 output path or activation number.
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available. The v83 file-hash discrepancy is resolved (activation 3994, `research_state/v83_hash_reconciliation_v1.json`); do not re-litigate it unless new evidence appears.
 - **(c)** NO-OP per the clock gate above.
 
 ## Do NOT re-run completed work
-Frontier advances v1–v107 (including v107); candidate→perp mapping v2; contract-lifecycle audit; V4 controlled re-estimation; V3→V4 inference audit; exclusion accounting audit — unless an input changes. Test gate verified 18 passed at activation 4057/4065; re-run the full suite only when a deliverable is produced or code/test/config changes.
+Frontier advances v1–v107 (including v107); candidate→perp mapping v2; contract-lifecycle audit; V4 controlled re-estimation; V3→V4 inference audit; exclusion accounting audit — unless an input changes. Test gate verified 18 passed at activation 4057/4065/4074; re-run the full suite only when a deliverable is produced or code/test/config changes.
 
 ## Blocked without stated precondition
 - EBCR-H002/H003: needs new experiment ID, independent preregistered rationale, NEW anchor/config.
