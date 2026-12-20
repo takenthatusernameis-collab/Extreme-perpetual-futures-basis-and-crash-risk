@@ -1,0 +1,205 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V106",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-20T10:28:46.555951Z",
+  "task_activation": 4065,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V105",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-20T10:28:46.555951Z",
+    "response_sha256": "ba24b53f0f3d67ec40bbad11c7efd02c5591f4d325c8adcf7d9866449665b1d7",
+    "total_items_in_response": 63121,
+    "ranked_items_in_response": 11137
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2651,
+      2675
+    ],
+    "known_ids_before_dedup": 2197,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 20,
+    "duplicates_skipped_count": 5,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "brettwu-brettwu",
+      "rank": 2651,
+      "name": "Brettwu",
+      "symbol": "BRETTWU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "yooshi-yooshi",
+      "rank": 2652,
+      "name": "YooShi",
+      "symbol": "YOOSHI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "crc-craftcoin",
+      "rank": 2653,
+      "name": "CraftCoin",
+      "symbol": "CRC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "usdk-usdk",
+      "rank": 2655,
+      "name": "USDK",
+      "symbol": "USDK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cho-choise",
+      "rank": 2656,
+      "name": "Choise",
+      "symbol": "CHO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bsop-bsop",
+      "rank": 2657,
+      "name": "Bsop",
+      "symbol": "BSOP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bozo-bozo-hybrid",
+      "rank": 2659,
+      "name": "bozo Hybrid",
+      "symbol": "BOZO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tate-tate-terminal",
+      "rank": 2660,
+      "name": "Tate Terminal",
+      "symbol": "TATE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "helmet-helmet-insure",
+      "rank": 2661,
+      "name": "Helmet Insure",
+      "symbol": "HELMET",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nxs-nexus",
+      "rank": 2662,
+      "name": "Nexus",
+      "symbol": "NXS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "jj-jeje",
+      "rank": 2664,
+      "name": "JEJE",
+      "symbol": "JJ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fartnoy-dave-fartnoy",
+      "rank": 2665,
+      "name": "Dave Fartnoy",
+      "symbol": "FARTNOY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "usd-unstable-states-dollar",
+      "rank": 2666,
+      "name": "Unstable States Dollar",
+      "symbol": "USD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "crashout-crashout",
+      "rank": 2667,
+      "name": "Crashout",
+      "symbol": "CRASHOUT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wsm-wall-street-memes",
+      "rank": 2668,
+      "name": "Wall Street Memes",
+      "symbol": "WSM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "frgb-pepe39s-frogbar",
+      "rank": 2669,
+      "name": "Pepe's Frogbar",
+      "symbol": "FRGB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tora-tora-neko",
+      "rank": 2670,
+      "name": "TORA NEKO",
+      "symbol": "TORA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rock-bedrock",
+      "rank": 2671,
+      "name": "Bedrock",
+      "symbol": "ROCK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "act-aiflow",
+      "rank": 2672,
+      "name": "AIFlow",
+      "symbol": "ACT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "snow-ski-mask-brian",
+      "rank": 2675,
+      "name": "Ski Mask Brian",
+      "symbol": "SNOW",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "aiav-ai-avatar",
+      "rank": 2654,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ldoge-litedoge",
+      "rank": 2658,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "jrt-jarvis-reward-token",
+      "rank": 2663,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "hodl17-hodl-coin",
+      "rank": 2673,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dnx-dynex",
+      "rank": 2674,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2217,
+    "top_rank_covered": 2675,
+    "next_batch_start_rank": 2676,
+    "next_batch_end_rank": 2700,
+    "rank_frontier_exhausted": false
+  }
+}
