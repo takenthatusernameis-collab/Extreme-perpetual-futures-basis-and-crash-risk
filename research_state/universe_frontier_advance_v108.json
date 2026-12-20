@@ -1,0 +1,199 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V108",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-20T19:38:22.706161Z",
+  "task_activation": 4082,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V107",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-20T19:38:22.706161Z",
+    "response_sha256": "1a45b82ecd5e722f423d52bb36289f517076f0b304e6ae6b80b461c9b61ae567",
+    "total_items_in_response": 63121,
+    "ranked_items_in_response": 11103
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2701,
+      2725
+    ],
+    "known_ids_before_dedup": 2237,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 17,
+    "duplicates_skipped_count": 8,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "act-b-act-b-the-bonk-prophecy",
+      "rank": 2701,
+      "name": "ACT B : The Bonk Prophecy",
+      "symbol": "ACT B",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mowa-moniwar",
+      "rank": 2702,
+      "name": "Moniwar",
+      "symbol": "MOWA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vies-vies-token",
+      "rank": 2703,
+      "name": "Vies Token",
+      "symbol": "VIES",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "strpnk-strategy-punks-1",
+      "rank": 2704,
+      "name": "Strategy Punks",
+      "symbol": "$STRPNK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "beast-based-beast-coin",
+      "rank": 2705,
+      "name": "Based Beast Coin",
+      "symbol": "BEAST",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "aura-based-aura",
+      "rank": 2707,
+      "name": "based aura",
+      "symbol": "AURA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "1earth-earthfund",
+      "rank": 2708,
+      "name": "EarthFund",
+      "symbol": "1EARTH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cato-cato",
+      "rank": 2710,
+      "name": "CATO",
+      "symbol": "CATO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "unfk-unfk",
+      "rank": 2712,
+      "name": "UNFK",
+      "symbol": "UNFK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "spr-supermeme",
+      "rank": 2713,
+      "name": "SuperMeme",
+      "symbol": "SPR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fa-fate-adventure",
+      "rank": 2715,
+      "name": "Fate Adventure",
+      "symbol": "FA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gbtc-gbtc6900",
+      "rank": 2717,
+      "name": "GBTC6900",
+      "symbol": "GBTC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bamboo-bamboo-on-base",
+      "rank": 2718,
+      "name": "Bamboo on Base",
+      "symbol": "BAMBOO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vain-vainguard",
+      "rank": 2720,
+      "name": "Vainguard",
+      "symbol": "VAIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "seraph-seraph-by-virtuals",
+      "rank": 2721,
+      "name": "Seraph by Virtuals",
+      "symbol": "SERAPH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bake-bakeryswap",
+      "rank": 2724,
+      "name": "BakerySwap",
+      "symbol": "BAKE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "keydog-keydog",
+      "rank": 2725,
+      "name": "KEYDOG",
+      "symbol": "$KEYDOG",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "ansem-soylanamanletcaptainz",
+      "rank": 2706,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "tardi-tardi",
+      "rank": 2709,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "froc-based-froc",
+      "rank": 2711,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "bsop-bsop",
+      "rank": 2714,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "degenai-degen-spartan-ai",
+      "rank": 2716,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "husky-husky-avax",
+      "rank": 2719,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "captcha-captcha-captchasocial",
+      "rank": 2722,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "crashout-crashout",
+      "rank": 2723,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2254,
+    "top_rank_covered": 2725,
+    "next_batch_start_rank": 2726,
+    "next_batch_end_rank": 2750,
+    "rank_frontier_exhausted": false
+  }
+}
