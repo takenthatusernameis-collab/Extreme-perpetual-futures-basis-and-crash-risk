@@ -1,17 +1,17 @@
-# Agent task message (EBCR-001) — activation 4119
+# Agent task message (EBCR-001) — activation 4120
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 4118 completion record appended (2026-12-21T08:19:40Z). See also `research_state/agent_task_message.md` (activation 4118, prior task).
+- `research_state/agent_handoff.md` — activation 4119 completion record appended (2026-12-21T17:21:19Z). See also `research_state/agent_task_message.md` (activation 4119, prior task).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
 ## Clock gate — CHECK FIRST, THEN STOP IF NOT MET
-- Last frontier retrieval/creation: **v110 at 2026-12-21T07:53:15.087264Z**. Cooldown convention ≈**3.5 h**.
-- **Frontier advance v111 (ranks 2776–2800) is actionable at/after ≈2026-12-21T11:23:15Z.**
-- If `date -u` is **at/after** ≈2026-12-21T11:23:15Z: gate is met — proceed to objective (a) below.
-- If `date -u` is **before** ≈2026-12-21T11:23:15Z and no state change is detected: run the cheap check below, then **exit as NO-OP** — no frontier artifact, no CoinPaprika probe, no handoff/task-message rewrite beyond what the operator explicitly asks, no commit.
+- Last frontier retrieval/creation: **v111 at 2026-12-21T17:19:20.704362Z**. Cooldown convention ≈**3.5 h**.
+- **Frontier advance v112 (ranks 2801–2825) is actionable at/after ≈2026-12-21T20:49:20Z.**
+- If `date -u` is **at/after** ≈2026-12-21T20:49:20Z: gate is met — proceed to objective (a) below.
+- If `date -u` is **before** ≈2026-12-21T20:49:20Z and no state change is detected: run the cheap check below, then **exit as NO-OP** — no frontier artifact, no CoinPaprika probe, no handoff/task-message rewrite beyond what the operator explicitly asks, no commit.
 - Do not tight-poll. Do not wait for the gate inside an activation.
-- Before executing, re-read the latest frontier artifact; if v111 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
+- Before executing, re-read the latest frontier artifact; if v112 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
 
 ## Cheap check (run when the gate is not yet met)
 ```bash
@@ -19,22 +19,22 @@ date -u +%Y-%m-%dT%H:%M:%SZ
 sha256sum configs/basis_crash_grid_v1.json   # expect 753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16
 git status --short --untracked-files=all     # expect clean apart from this task-message update
 git diff --check                             # expect exit 0
-sha256sum research_state/universe_frontier_advance_v110.json  # expect bb8a7642e5aeed7b9234f4d0118e4f3f8e920bf9c845e21a9851a08adbd549ed
-sha256sum scripts/advance_frontier_v110.py                  # expect e3e5b6c6791cb5840bec159d93209c4e5d02820a23cd0496d28f904e5bdeae7e
-ls research_state/universe_frontier_advance_v111.json        # expect absent before execution
-ls scripts/advance_frontier_v111.py                          # expect absent before execution (create only on execution)
-ls research_state/universe_frontier_advance_v*.json | sort -V | tail -3   # confirm v110 newest
-ls scripts/advance_frontier_v*.py | sort -V | tail -3                     # confirm v110 script is newest
+sha256sum research_state/universe_frontier_advance_v111.json  # expect 32fc07c9b0d3545f306f684087822db5be03d6f684ef4768038d5be4bb13d315
+sha256sum scripts/advance_frontier_v111.py                  # expect 09f96fee24a924a7bdab53160f276c56c7aa5efea72d77d8c773d14284b2c487
+ls research_state/universe_frontier_advance_v112.json        # expect absent before execution
+ls scripts/advance_frontier_v112.py                          # expect absent before execution (create only on execution)
+ls research_state/universe_frontier_advance_v*.json | sort -V | tail -3   # confirm v111 newest
+ls scripts/advance_frontier_v*.py | sort -V | tail -3                     # confirm v111 script is newest
 ```
 
-## Objective (activation 4119), priority order
-- **(a) Frontier advance v111 — ranks 2776–2800** — ONLY if now ≥ ≈2026-12-21T11:23:15Z. Follow the v110 procedure (`scripts/advance_frontier_v110.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v110 observed-id union = 2290 known ids), write `research_state/universe_frontier_advance_v111.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V111`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 4119 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 2800, next batch 2801–2825. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (11,694 at v110; counts vary per retrieval).
-- Create `scripts/advance_frontier_v111.py` (new script with v111 constants: window 2776–2800, prior artifact V110, known-id reconstruction over v1–v110). Do not reuse the v110 script's hardcoded v110 output path or activation number.
-- **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available. The v83 file-hash discrepancy is resolved (activation 3994, `research_state/v83_hash_reconciliation_v1.json`); do not re-litigate it unless new evidence appears.
+## Objective (activation 4120), priority order
+- **(a) Frontier advance v112 — ranks 2801–2825** — ONLY if now ≥ ≈2026-12-21T20:49:20Z. Follow the v111 procedure (`scripts/advance_frontier_v111.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v111 observed-id union = 2304 known ids), write `research_state/universe_frontier_advance_v112.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V112`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 4120 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 2825, next batch 2826–2850. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (12,344 at v111; counts vary per retrieval).
+- Create `scripts/advance_frontier_v112.py` (new script with v112 constants: window 2801–2825, prior artifact V111, known-id reconstruction over v1–v111). Do not reuse the v111 script's hardcoded v111 output path or activation number.
+- **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
 - **(c)** NO-OP per the clock gate above.
 
 ## Do NOT re-run completed work
-Frontier advances v1–v110 (including v110); candidate→perp mapping v2; contract-lifecycle audit; V4 controlled re-estimation; V3→V4 inference audit; exclusion accounting audit — unless an input changes. Test gate verified 18 passed at activation 4082 (deliverable produced); re-run the full suite only when a deliverable is produced or code/test/config changes.
+Frontier advances v1–v111 (including v111); candidate→perp mapping v2; contract-lifecycle audit; V4 controlled re-estimation; V3→V4 inference audit; exclusion accounting audit — unless an input changes. Test gate verified 18 passed at activation 4119 (deliverable produced); re-run the full suite only when a deliverable is produced or code/test/config changes.
 
 ## Blocked without stated precondition
 - EBCR-H002/H003: needs new experiment ID, independent preregistered rationale, NEW anchor/config.
@@ -53,14 +53,14 @@ python3 -m venv .venv && .venv/bin/python -m pip install -q pytest              
 git diff --check
 ```
 
-## Verified baseline (activation 4118, 2026-12-21T08:19:40Z)
-- Clock: v110 delivered (activation 4111, 2026-12-21T07:53:15Z); v111 actionable at ≈2026-12-21T11:23:15Z.
-- State: config `753d9357…`; `git status --short --untracked-files=all` clean before this task-message update; `git diff --check` exit 0; v110 artifact sha256 `bb8a7642e5aeed7b9234f4d0118e4f3f8e920bf9c845e21a9851a08adbd549ed`, v110 script sha256 `e3e5b6c6791cb5840bec159d93209c4e5d02820a23cd0496d28f904e5bdeae7e`; v110 cursor `discovered_id_count` 2290 / `top_rank_covered` 2775 / next batch 2776–2800 / `rank_frontier_exhausted` false; `frontier_state.known_ids_before_dedup` 2274 / net new 16 / duplicates 9 / symbol collisions 0; v111 artifact and `scripts/advance_frontier_v111.py` absent (expected); v110 confirmed newest (`ls … | sort -V | tail -3`). HEAD `35acf896` (checkpoint at 2026-12-21T08:11:40Z) is latest; working tree clean before this update.
-- Full gates last verified at activation 4082: manifest 324 cells, config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; pytest 18 passed; `git diff --check` exit 0. Spot checks this activation (4118): cheap checks plus manifest regeneration → 324 cells / config_sha256 match, pytest 18 passed, `git diff --check` exit 0.
-- If this message is executed by a later activation (not 4119), set `task_activation` to that executing activation and update the baseline/next-task fields accordingly; do not re-run v111 work already delivered.
+## Verified baseline (activation 4119, 2026-12-21T17:21:19Z)
+- Clock: v111 delivered (activation 4119, 2026-12-21T17:19:20Z); v112 actionable at ≈2026-12-21T20:49:20Z.
+- State: config `753d9357…`; `git status --short --untracked-files=all` clean before this task-message update; `git diff --check` exit 0; v111 artifact sha256 `32fc07c9b0d3545f306f684087822db5be03d6f684ef4768038d5be4bb13d315`, v111 script sha256 `09f96fee24a924a7bdab53160f276c56c7aa5efea72d77d8c773d14284b2c487`; v111 cursor `discovered_id_count` 2304 / `top_rank_covered` 2800 / next batch 2801–2825 / `rank_frontier_exhausted` false; `frontier_state.known_ids_before_dedup` 2290 / net new 14 / duplicates 11 / symbol collisions 0; v111 status `rank_unverified_discovery_only`, prior artifact V110, `created_at_utc` 2026-12-21T17:19:20.704362Z; v112 artifact and `scripts/advance_frontier_v112.py` absent (expected); v111 confirmed newest (`ls … | sort -V | tail -3`). HEAD `35acf896` (checkpoint at 2026-12-21T08:11:40Z) is latest; working tree clean before this update.
+- Full gates last verified at activation 4082: manifest 324 cells, config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; pytest 18 passed; `git diff --check` exit 0. Spot checks this activation (4119): manifest regeneration → 324 cells / config_sha256 match, pytest 18 passed, `git diff --check` exit 0.
+- If this message is executed by a later activation (not 4120), set `task_activation` to that executing activation and update the baseline/next-task fields accordingly; do not re-run v112 work already delivered.
 
 ## Known open blockers
-Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; EBCR-H002/H003/H004 gated as above; frontier discovery open-ended at rank 2775 (no tight polling; v111 gate ≈2026-12-21T11:23:15Z); source `ranked_items_in_response` count varies between retrievals and must be recorded per retrieval (12,587 at v101, 12,596 at v102, 12,443 at v103, 12,129 at v104, 11,530 at v105, 11,137 at v106, 11,144 at v107, 11,103 at v108, 11,142 at v109, 11,694 at v110); v83 file-hash discrepancy RESOLVED at activation 3994 (see `research_state/v83_hash_reconciliation_v1.json`, sha256 `8c0dcfb8…`; on-disk `d8a0bb7c…` vs serialization `97ecea33…`; no frozen edits).
+Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; EBCR-H002/H003/H004 gated as above; frontier discovery open-ended at rank 2800 (no tight polling; v112 gate ≈2026-12-21T20:49:20Z); source `ranked_items_in_response` count varies between retrievals and must be recorded per retrieval (12,587 at v101, 12,596 at v102, 12,443 at v103, 12,129 at v104, 11,530 at v105, 11,137 at v106, 11,144 at v107, 11,103 at v108, 11,142 at v109, 11,694 at v110, 12,344 at v111); v83 file-hash discrepancy RESOLVED at activation 3994 (see `research_state/v83_hash_reconciliation_v1.json`, sha256 `8c0dcfb8…`; on-disk `d8a0bb7c…` vs serialization `97ecea33…`; no frozen edits).
 
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.

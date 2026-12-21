@@ -1,0 +1,193 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V111",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-21T17:19:20.704362Z",
+  "task_activation": 4119,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V110",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-21T17:19:20.704362Z",
+    "response_sha256": "6f9f297f687f4773cc7cbffb232ffc0fe463fe61e4313c1a345cc842ecfc7aa8",
+    "total_items_in_response": 63141,
+    "ranked_items_in_response": 12344
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2776,
+      2800
+    ],
+    "known_ids_before_dedup": 2290,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 14,
+    "duplicates_skipped_count": 11,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "-flower-flower",
+      "rank": 2776,
+      "name": "\u82b1\u82b1 (flower flower)",
+      "symbol": "\u82b1\u82b1",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dtf-believe-in-something",
+      "rank": 2778,
+      "name": "believe in something",
+      "symbol": "DTF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vvv-credits",
+      "rank": 2779,
+      "name": "Credits",
+      "symbol": "VVV",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "toad-acid-toad",
+      "rank": 2780,
+      "name": "Acid Toad",
+      "symbol": "TOAD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "qi-qi-dao",
+      "rank": 2782,
+      "name": "Qi Dao",
+      "symbol": "QI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dogec-dogecash",
+      "rank": 2783,
+      "name": "DogeCash",
+      "symbol": "DOGEC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tft-threefold-token",
+      "rank": 2785,
+      "name": "ThreeFold Token",
+      "symbol": "TFT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "eurr-stablr-euro",
+      "rank": 2786,
+      "name": "StablR Euro",
+      "symbol": "EURR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "deepseekai-deepseek-ai-agent",
+      "rank": 2787,
+      "name": "DeepSeek AI Agent",
+      "symbol": "DEEPSEEKAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "eggs-eggs-finance",
+      "rank": 2789,
+      "name": "Eggs Finance",
+      "symbol": "EGGS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sylo-sylo",
+      "rank": 2795,
+      "name": "Sylo",
+      "symbol": "SYLO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bitcat1-bitcat",
+      "rank": 2796,
+      "name": "Bitcat",
+      "symbol": "BITCAT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rmpl-rmpl",
+      "rank": 2797,
+      "name": "RMPL",
+      "symbol": "RMPL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "glch-glitch-protocol",
+      "rank": 2798,
+      "name": "Glitch Protocol",
+      "symbol": "GLCH",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "timi-metaarena",
+      "rank": 2777,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "srk-sparkpoint",
+      "rank": 2781,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ppc-peercoin",
+      "rank": 2784,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "babyshark1-baby-shark-meme",
+      "rank": 2788,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "bwed-bwed",
+      "rank": 2790,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "digi-mined",
+      "rank": 2791,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "cudos-cudos",
+      "rank": 2792,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "shekel-rabbi-schlomo-by-virtuals",
+      "rank": 2793,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "taro-taro",
+      "rank": 2794,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "xwin-xwin-finance",
+      "rank": 2799,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "podge-pepe-on-doge",
+      "rank": 2800,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2304,
+    "top_rank_covered": 2800,
+    "next_batch_start_rank": 2801,
+    "next_batch_end_rank": 2825,
+    "rank_frontier_exhausted": false
+  }
+}
