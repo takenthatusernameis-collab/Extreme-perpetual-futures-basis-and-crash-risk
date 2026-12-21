@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 4131
+# Agent task message (EBCR-001) — activation 4132
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 4130 completion record appended (2026-12-21T23:52:29Z). See also `research_state/agent_task_message.md` (activation 4130, prior task).
+- `research_state/agent_handoff.md` — activation 4131 completion record appended (2026-12-21T23:55:31Z). See also `research_state/agent_task_message.md` (activation 4131, prior task).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -27,8 +27,8 @@ ls research_state/universe_frontier_advance_v*.json | sort -V | tail -3   # conf
 ls scripts/advance_frontier_v*.py | sort -V | tail -3                     # confirm v112 script is newest
 ```
 
-## Objective (activation 4131), priority order
-- **(a) Frontier advance v113 — ranks 2826–2850** — ONLY if now ≥ ≈2026-12-22T03:10:11Z. Follow the v112 procedure (`scripts/advance_frontier_v112.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v112 observed-id union = 2325 known ids), write `research_state/universe_frontier_advance_v113.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V113`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 4131 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 2850, next batch 2851–2875. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (12,449 at v112; counts vary per retrieval).
+## Objective (activation 4132), priority order
+- **(a) Frontier advance v113 — ranks 2826–2850** — ONLY if now ≥ ≈2026-12-22T03:10:11Z. Follow the v112 procedure (`scripts/advance_frontier_v112.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v112 observed-id union = 2325 known ids), write `research_state/universe_frontier_advance_v113.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V113`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 4132 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 2850, next batch 2851–2875. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (12,449 at v112; counts vary per retrieval).
 - Create `scripts/advance_frontier_v113.py` (new script with v113 constants: window 2826–2850, prior artifact V112, known-id reconstruction over v1–v112). Do not reuse the v112 script's hardcoded v112 output path or activation number.
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
 - **(c)** NO-OP per the clock gate above.
@@ -53,11 +53,11 @@ python3 -m venv .venv && .venv/bin/python -m pip install -q pytest              
 git diff --check
 ```
 
-## Verified baseline (activation 4130, 2026-12-21T23:52:29Z)
-- Clock: v112 delivered (activation 4126, 2026-12-21T23:40:11Z); v113 actionable at ≈2026-12-22T03:10:11Z. Activation 4130 checked the gate and did NOT execute v113 (gate not met). No CoinPaprika probe for v113 yet.
-- State: config `753d9357…`; `git status --short --untracked-files=all` clean before this task-message update; `git diff --check` exit 0; v112 artifact sha256 `b8e6a62faf1742c092f9a7194cadd2ed51ead0b822b0a7a2fdd6e8c457e70e43`, v112 script sha256 `07a7ce70f9573801d96e69f3ee696bcbac4efd24570be1b571e147c524f146be`; v112 cursor `discovered_id_count` 2325 / `top_rank_covered` 2825 / next batch 2826–2850 / `rank_frontier_exhausted` false; v113 artifact and `scripts/advance_frontier_v113.py` absent (expected); v112 confirmed newest (`ls … | sort -V | tail -3`). HEAD `940c6aef` (checkpoint at 2026-12-21T17:27:54Z) is latest; the 4126–4130 records, this message, and the 4130 handoff record are uncommitted in the working tree (no commit unless explicitly asked).
+## Verified baseline (activation 4131, 2026-12-21T23:55:31Z)
+- Clock: v112 delivered (activation 4126, 2026-12-21T23:40:11Z); v113 actionable at ≈2026-12-22T03:10:11Z. Activation 4131 checked the gate and did NOT execute v113 (gate not met). No CoinPaprika probe for v113 yet.
+- State: config `753d9357…`; `git status --short --untracked-files=all` clean before this task-message update; `git diff --check` exit 0; v112 artifact sha256 `b8e6a62faf1742c092f9a7194cadd2ed51ead0b822b0a7a2fdd6e8c457e70e43`, v112 script sha256 `07a7ce70f9573801d96e69f3ee696bcbac4efd24570be1b571e147c524f146be`; v112 cursor `discovered_id_count` 2325 / `top_rank_covered` 2825 / next batch 2826–2850 / `rank_frontier_exhausted` false; v113 artifact and `scripts/advance_frontier_v113.py` absent (expected); v112 confirmed newest (`ls … | sort -V | tail -3`). HEAD `940c6aef` (checkpoint at 2026-12-21T17:27:54Z) is latest; the 4126–4131 records, this message, and the 4131 handoff record are uncommitted in the working tree (no commit unless explicitly asked).
 - Full gates last verified at activation 4082: manifest 324 cells, config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; pytest 18 passed; `git diff --check` exit 0.
-- If this message is executed by a later activation (not 4131), set `task_activation` to that executing activation and update the baseline/next-task fields accordingly; do not re-run v113 work already delivered.
+- If this message is executed by a later activation (not 4132), set `task_activation` to that executing activation and update the baseline/next-task fields accordingly; do not re-run v113 work already delivered.
 
 ## Known open blockers
 Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; EBCR-H002/H003/H004 gated as above; frontier discovery open-ended at rank 2825 (no tight polling; v113 gate ≈2026-12-22T03:10:11Z); source `ranked_items_in_response` count varies between retrievals and must be recorded per retrieval (12,587 at v101, 12,596 at v102, 12,443 at v103, 12,129 at v104, 11,530 at v105, 11,137 at v106, 11,144 at v107, 11,103 at v108, 11,142 at v109, 11,694 at v110, 12,344 at v111, 12,449 at v112); v83 file-hash discrepancy RESOLVED at activation 3994 (see `research_state/v83_hash_reconciliation_v1.json`, sha256 `8c0dcfb8…`; on-disk `d8a0bb7c…` vs serialization `97ecea33…`; no frozen edits).
