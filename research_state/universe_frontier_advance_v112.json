@@ -1,0 +1,207 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V112",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-21T23:40:11.270746Z",
+  "task_activation": 4126,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V111",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-21T23:40:11.270746Z",
+    "response_sha256": "4e160a74df401fb122ec2371fdc43f91279e670c50cb8dc3a8cc0eda0c7ae4b4",
+    "total_items_in_response": 63142,
+    "ranked_items_in_response": 12449
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2801,
+      2825
+    ],
+    "known_ids_before_dedup": 2304,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 21,
+    "duplicates_skipped_count": 4,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "msnbc-elons-new-purchase",
+      "rank": 2801,
+      "name": "Elons new purchase",
+      "symbol": "MSNBC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "chelon-chelon",
+      "rank": 2802,
+      "name": "CHELON",
+      "symbol": "CHELON",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dov-dovu",
+      "rank": 2803,
+      "name": "Dovu",
+      "symbol": "DOV",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "notbtc-not-bitcoin",
+      "rank": 2804,
+      "name": "not bitcoin",
+      "symbol": "NOTBTC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "masq-masq",
+      "rank": 2805,
+      "name": "MASQ",
+      "symbol": "MASQ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "safe-basesafe",
+      "rank": 2806,
+      "name": "BaseSafe ",
+      "symbol": "SAFE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kirby-new-baby-elephant-houston-zoo",
+      "rank": 2808,
+      "name": "New Baby Elephant Houston Zoo",
+      "symbol": "KIRBY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "chloe-pnut39s-sister",
+      "rank": 2809,
+      "name": "Pnut's Sister",
+      "symbol": "CHLOE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "jidf-jiffpom",
+      "rank": 2810,
+      "name": "Jiffpom",
+      "symbol": "JIDF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "milk-sydney-sweeney",
+      "rank": 2811,
+      "name": "Sydney Sweeney",
+      "symbol": "MILK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "launch-launch-on-pump",
+      "rank": 2812,
+      "name": "Launch On Pump",
+      "symbol": "LAUNCH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "frog15-beer-frog",
+      "rank": 2813,
+      "name": "Beer Frog",
+      "symbol": "FROG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mu-mu-chan",
+      "rank": 2814,
+      "name": "Mu-Chan",
+      "symbol": "MU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "roy-crypto-royale",
+      "rank": 2815,
+      "name": "Crypto Royale",
+      "symbol": "ROY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rasto-rastopyry",
+      "rank": 2816,
+      "name": "Rastopyry",
+      "symbol": "RASTO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ntn-neutron",
+      "rank": 2817,
+      "name": "NEUTRON",
+      "symbol": "NTN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "boost-boost1",
+      "rank": 2818,
+      "name": "Boost",
+      "symbol": "BOOST",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gmr1-gamer",
+      "rank": 2819,
+      "name": "GAMER ",
+      "symbol": "GMR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "peng-peng",
+      "rank": 2823,
+      "name": "Peng",
+      "symbol": "PENG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pdmtr-dimitra-token",
+      "rank": 2824,
+      "name": "Dimitra Token",
+      "symbol": "PDMTR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "spyai-spy-ai-agent-by-virtuals",
+      "rank": 2825,
+      "name": "SPY AI AGENT by Virtuals",
+      "symbol": "SPYAI",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "dbi-don39t-buy-inu",
+      "rank": 2807,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "grv-grovecoin",
+      "rank": 2820,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "titans-titans",
+      "rank": 2821,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "hunny-hunny-finance",
+      "rank": 2822,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2325,
+    "top_rank_covered": 2825,
+    "next_batch_start_rank": 2826,
+    "next_batch_end_rank": 2850,
+    "rank_frontier_exhausted": false
+  }
+}
