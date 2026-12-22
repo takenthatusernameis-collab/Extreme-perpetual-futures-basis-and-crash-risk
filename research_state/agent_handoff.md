@@ -77,9 +77,15 @@ Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not rep
 - Activation 3951 pending: same clock gate; re-check at/after ≈2026-12-17T23:49:03Z for frontier advance v95 (ranks 2376–2400), next batch 2401–2425 after v95.
 - Initial task message for 3951 written to `research_state/agent_task_message.md` at operator request.
 
+## Activation 4158 completion record (2026-12-22T18:33:25Z)
+- Prior task: frontier advance **v116 (ranks 2901–2925)** — **NOT executed**; clock gate checked first (NOT met). Current UTC 2026-12-22T18:33:25Z < v116 cooldown deadline ≈2026-12-22T21:44:59Z (v115 retrieval 2026-12-22T18:14:59.386697Z; cooldown ≈3.5 h). ~3 h 11 m remaining. No CoinPaprika probe performed for v116. No new admissible source or state change detected.
+- Cheap checks verified: `date -u` = 2026-12-22T18:33:25Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output); `git diff --check` exit 0; v115 artifact on-disk sha256 `ce9cc3bf9da68a2d8809b8ae24cea1296be898c05cf8862dd7f804ea4f0aa43b` matches; v115 script sha256 `adb74cd5363eb8d0e444cc5c0a34a1bb6a972e34d87171b841c480ab1abf1604` matches; v115 cursor `discovered_id_count` 2388 / `top_rank_covered` 2900 / next batch 2901–2925 / `rank_frontier_exhausted` false; v116 artifact and `scripts/advance_frontier_v116.py` absent (expected); v115 confirmed newest.
+- State unchanged. Full gates not re-run per v1.1 addendum (no code/test/config/frontier change); last verified at activation 4151: 324 cells / 18 passed. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
+- Activation 4159 pending: same clock gate; re-check at/after ≈2026-12-22T21:44:59Z for frontier advance v116 (ranks 2901–2925), next batch 2926–2950 after v116.
+- Initial task message for 4159 written to `research_state/agent_task_message.md` at operator request.
+
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.
-
 ## Activation 4151 completion record (2026-12-22T18:14:59Z)
 - Prior task: frontier advance **v115 (ranks 2876–2900)** — **EXECUTED**; clock gate met (current UTC 2026-12-22T18:14:44Z ≥ v115 deadline ≈2026-12-22T15:08:26Z; v114 retrieval 2026-12-22T11:38:26.118621Z, cooldown ≈3.5 h).
 - Fresh CoinPaprika `/v1/coins` retrieval at 2026-12-22T18:14:59.386697Z, `response_sha256` `d98241df82dfc19c4f4addd18ac19d464290b4f78833d0b0b9d5dd3992158323`; `total_items_in_response` 63142, `ranked_items_in_response` 11816 (was 11,787 at v114 — count varies per retrieval, recorded here).
