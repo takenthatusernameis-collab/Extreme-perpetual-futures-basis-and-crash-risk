@@ -1,0 +1,207 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V113",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-22T04:13:05.600115Z",
+  "task_activation": 4134,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V112",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-22T04:13:05.600115Z",
+    "response_sha256": "3d92a051a5c843fdc00bb20f01078380cd974a14c79d94012549a5be79cb0b79",
+    "total_items_in_response": 63142,
+    "ranked_items_in_response": 12330
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2826,
+      2850
+    ],
+    "known_ids_before_dedup": 2325,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 21,
+    "duplicates_skipped_count": 4,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "fly-flycoin",
+      "rank": 2826,
+      "name": "Flycoin",
+      "symbol": "FLY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gal-galxe",
+      "rank": 2828,
+      "name": "Galxe",
+      "symbol": "GAL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gob1-gob",
+      "rank": 2829,
+      "name": "gob",
+      "symbol": "GOB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "blub2-blub",
+      "rank": 2830,
+      "name": "Blub",
+      "symbol": "BLUB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "taboo-taboo-token",
+      "rank": 2832,
+      "name": "Taboo Token",
+      "symbol": "TABOO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ice-popsicle-finance",
+      "rank": 2833,
+      "name": "Popsicle Finance",
+      "symbol": "ICE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pepe-pepe-cto",
+      "rank": 2834,
+      "name": "Pepe CTO",
+      "symbol": "PEPE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "uro-uro",
+      "rank": 2835,
+      "name": "Uro",
+      "symbol": "URO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pareto-pareto-network",
+      "rank": 2837,
+      "name": "PARETO Rewards",
+      "symbol": "PARETO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rdpx-dopex-rebate-token",
+      "rank": 2838,
+      "name": "Dopex Rebate Token",
+      "symbol": "RDPX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nuls-nuls",
+      "rank": 2839,
+      "name": "NULS",
+      "symbol": "NULS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lester-lester-by-virtuals",
+      "rank": 2840,
+      "name": "LESTER by Virtuals",
+      "symbol": "LESTER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rudi-rudi",
+      "rank": 2841,
+      "name": "rudi",
+      "symbol": "RUDI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xco-x-coin",
+      "rank": 2842,
+      "name": "X-Coin",
+      "symbol": "XCO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "marsh-unmarshal",
+      "rank": 2843,
+      "name": "Unmarshal",
+      "symbol": "MARSH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "amsp-autonomous-marketing-system-plan",
+      "rank": 2844,
+      "name": "Autonomous Marketing System Plan",
+      "symbol": "AMSP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "yapper-yapper",
+      "rank": 2845,
+      "name": "Yapper",
+      "symbol": "YAPPER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "snfts-seedify-nft-space",
+      "rank": 2846,
+      "name": "Seedify NFT Space",
+      "symbol": "SNFTS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ms2-station-this",
+      "rank": 2848,
+      "name": "Station This",
+      "symbol": "MS2",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mgo-money-god-one",
+      "rank": 2849,
+      "name": "Money God One",
+      "symbol": "MGO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lordz-meme-lordz",
+      "rank": 2850,
+      "name": "Meme Lordz",
+      "symbol": "$LORDZ",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "broke-brokecoin",
+      "rank": 2827,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "pai-parrot-usd",
+      "rank": 2831,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "pac-pactus",
+      "rank": 2836,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "etf-eat-trade-fart",
+      "rank": 2847,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2346,
+    "top_rank_covered": 2850,
+    "next_batch_start_rank": 2851,
+    "next_batch_end_rank": 2875,
+    "rank_frontier_exhausted": false
+  }
+}
