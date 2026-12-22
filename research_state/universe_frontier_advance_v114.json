@@ -1,0 +1,201 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V114",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-22T11:38:26.118621Z",
+  "task_activation": 4144,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V113",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-22T11:38:26.118621Z",
+    "response_sha256": "e8e7dffc4587ad470821ca1e9cda45021f00f4e59bcbb082bd3ec50a4b8fb058",
+    "total_items_in_response": 63142,
+    "ranked_items_in_response": 11787
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2851,
+      2875
+    ],
+    "known_ids_before_dedup": 2346,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 18,
+    "duplicates_skipped_count": 7,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "r3d-red-genesis",
+      "rank": 2851,
+      "name": "Red Genesis",
+      "symbol": "R3D",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "long10-long",
+      "rank": 2852,
+      "name": "LONG",
+      "symbol": "LONG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "end-end",
+      "rank": 2854,
+      "name": "END",
+      "symbol": "END",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kp3r-keep3rv1",
+      "rank": 2856,
+      "name": "Keep3rV1",
+      "symbol": "KP3R",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fore-fore-more-years",
+      "rank": 2857,
+      "name": "FORE MORE YEARS",
+      "symbol": "FORE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pht-phoenix-token",
+      "rank": 2858,
+      "name": "Phoenix Token",
+      "symbol": "PHT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "taolor-michael-taolor",
+      "rank": 2859,
+      "name": "Michael Taolor",
+      "symbol": "TAOLOR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "defai-defai",
+      "rank": 2860,
+      "name": "DeFAI",
+      "symbol": "DEFAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tatsu-tasu",
+      "rank": 2861,
+      "name": "Ta\u03c4su",
+      "symbol": "TATSU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kitty-kitty-coin-solana",
+      "rank": 2862,
+      "name": "Kitty Coin Solana",
+      "symbol": "KITTY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "yofarm-yofarmnet",
+      "rank": 2865,
+      "name": "YoFarm.Net",
+      "symbol": "YOFARM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "snarc-first-ai-1951",
+      "rank": 2866,
+      "name": "First AI (1951)",
+      "symbol": "SNARC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "blormmy-blormmy",
+      "rank": 2867,
+      "name": "blormmy",
+      "symbol": "BLORMMY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mikami-mikami-coin",
+      "rank": 2868,
+      "name": "Mikami Coin",
+      "symbol": "MIKAMI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "eli5a-eli5a",
+      "rank": 2870,
+      "name": "Eli5a",
+      "symbol": "ELI5A",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "smc-smartcoin",
+      "rank": 2872,
+      "name": "SmartCoin",
+      "symbol": "SMC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "peace-world-peace",
+      "rank": 2873,
+      "name": "World Peace",
+      "symbol": "PEACE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "8chan-8chan",
+      "rank": 2875,
+      "name": "8chan",
+      "symbol": "8CHAN",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "octo-octonetai",
+      "rank": 2853,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mak-metacene",
+      "rank": 2855,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "jrt-jarvis-reward-token",
+      "rank": 2863,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "kas-wrapped-kaspa",
+      "rank": 2864,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "quant3-gen-z-quant",
+      "rank": 2869,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "zulu-zulu-network",
+      "rank": 2871,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "fxs-freixshares",
+      "rank": 2874,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2364,
+    "top_rank_covered": 2875,
+    "next_batch_start_rank": 2876,
+    "next_batch_end_rank": 2900,
+    "rank_frontier_exhausted": false
+  }
+}
