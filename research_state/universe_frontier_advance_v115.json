@@ -1,0 +1,213 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V115",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-22T18:14:59.386697Z",
+  "task_activation": 4151,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V114",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-22T18:14:59.386697Z",
+    "response_sha256": "d98241df82dfc19c4f4addd18ac19d464290b4f78833d0b0b9d5dd3992158323",
+    "total_items_in_response": 63142,
+    "ranked_items_in_response": 11816
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2876,
+      2900
+    ],
+    "known_ids_before_dedup": 2364,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 24,
+    "duplicates_skipped_count": 1,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "ap-america-party",
+      "rank": 2876,
+      "name": "America Party",
+      "symbol": "AP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "abtc-abtc",
+      "rank": 2877,
+      "name": "aBTC",
+      "symbol": "ABTC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "avinoc-avinoc",
+      "rank": 2878,
+      "name": "AVINOC",
+      "symbol": "AVINOC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "babypopcat-baby-popcat",
+      "rank": 2879,
+      "name": "Baby PopCat",
+      "symbol": "BABYPOPCAT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "greeno-greeno-network",
+      "rank": 2880,
+      "name": "Greeno Network",
+      "symbol": "GREENO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "iq50-iq50",
+      "rank": 2881,
+      "name": "IQ50",
+      "symbol": "IQ50",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "yellow1-yellow",
+      "rank": 2882,
+      "name": "YELLOW",
+      "symbol": "YELLOW",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bios-basisos-by-virtuals",
+      "rank": 2883,
+      "name": "BasisOS by Virtuals",
+      "symbol": "BIOS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "juld-julswap",
+      "rank": 2884,
+      "name": "JulSwap",
+      "symbol": "JULD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "aipg-ai-power-grid",
+      "rank": 2885,
+      "name": "AI Power Grid",
+      "symbol": "AIPG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wrld-nft-worlds",
+      "rank": 2886,
+      "name": "NFT Worlds",
+      "symbol": "WRLD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pppp-pee-pee-poo-poo",
+      "rank": 2887,
+      "name": "pee pee poo poo",
+      "symbol": "PPPP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mimany-mimany",
+      "rank": 2888,
+      "name": "MIMANY",
+      "symbol": "MIMANY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bank-float-protocol",
+      "rank": 2889,
+      "name": "Float Protocol",
+      "symbol": "BANK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "charge-chargedefi",
+      "rank": 2890,
+      "name": "ChargeDeFi",
+      "symbol": "CHARGE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "koban-koban",
+      "rank": 2891,
+      "name": "KOBAN",
+      "symbol": "KOBAN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mofi-mobifi",
+      "rank": 2892,
+      "name": "MobiFi",
+      "symbol": "MOFI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "simmi-simmi-token",
+      "rank": 2894,
+      "name": "Simmi Token",
+      "symbol": "SIMMI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "flower-flowerai",
+      "rank": 2895,
+      "name": "FlowerAI",
+      "symbol": "FLOWER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mmit-mangoman-intelligent",
+      "rank": 2896,
+      "name": "MANGOMAN INTELLIGENT",
+      "symbol": "MMIT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ballz-wolf-wif",
+      "rank": 2897,
+      "name": "Wolf Wif",
+      "symbol": "BALLZ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pve-president-vs-elon",
+      "rank": 2898,
+      "name": "President Vs Elon",
+      "symbol": "PVE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "panda-panda-swap",
+      "rank": 2899,
+      "name": "Panda Swap",
+      "symbol": "PANDA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "avb1-autonomous-virtual-beings",
+      "rank": 2900,
+      "name": "Autonomous Virtual Beings",
+      "symbol": "AVB",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "ibgt-infrared-bgt",
+      "rank": 2893,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2388,
+    "top_rank_covered": 2900,
+    "next_batch_start_rank": 2901,
+    "next_batch_end_rank": 2925,
+    "rank_frontier_exhausted": false
+  }
+}
