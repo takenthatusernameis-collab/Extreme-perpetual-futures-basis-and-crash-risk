@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 4166
+# Agent task message (EBCR-001) — activation 4167
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 4165 completion record appended (2026-12-22T23:25:05Z; v117 NOT executed, NO-OP). See also `research_state/agent_task_message.md` (activation 4165, prior task).
+- `research_state/agent_handoff.md` — activation 4166 completion record appended (2026-12-22T23:26:59Z; v117 NOT executed, NO-OP). See also `research_state/agent_task_message.md` (activation 4166, prior task).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -28,8 +28,8 @@ ls scripts/advance_frontier_v*.py | sort -V | tail -2                     # conf
 python3 scripts/generate_grid_manifest.py --output /tmp/basis-grid-manifest.json   # expect 324 cells, config_sha256 55caedf8… (non-gating sanity)
 ```
 
-## Objective (activation 4166), priority order
-- **(a) Frontier advance v117 — ranks 2926–2950** — ONLY if now ≥ ≈2026-12-23T02:42:36Z. Follow the v116 procedure (`scripts/advance_frontier_v116.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v116 observed-id union = 2406 known ids), write `research_state/universe_frontier_advance_v117.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V117`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 4166 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 2950, next batch 2951–2975. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (12,346 at v116; counts vary per retrieval).
+## Objective (activation 4167), priority order
+- **(a) Frontier advance v117 — ranks 2926–2950** — ONLY if now ≥ ≈2026-12-23T02:42:36Z. Follow the v116 procedure (`scripts/advance_frontier_v116.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v116 observed-id union = 2406 known ids), write `research_state/universe_frontier_advance_v117.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V117`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 4167 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 2950, next batch 2951–2975. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (12,346 at v116; counts vary per retrieval).
 - Create `scripts/advance_frontier_v117.py` (new script with v117 constants: window 2926–2950, prior artifact V116, known-id reconstruction over v1–v116). Do not reuse the v116 script's hardcoded v116 output path or activation number.
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
 - **(c)** NO-OP per the clock gate above.
