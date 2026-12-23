@@ -1,17 +1,17 @@
-# Agent task message (EBCR-001) — activation 4202
+# Agent task message (EBCR-001) — activation 4203
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 4201 completion record appended (2026-12-23T17:59:10Z; v120 NOT executed, gate NOT met). See also the prior task record in the handoff (activation 4200).
+- `research_state/agent_handoff.md` — activation 4202 completion record appended (2026-12-23T22:06:13Z; v120 EXECUTED). See also the prior task record in the handoff (activation 4201).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
 ## Clock gate — CHECK FIRST, THEN STOP IF NOT MET
-- Last frontier retrieval/creation: **v119 at 2026-12-23T17:30:39.952833Z**. Cooldown convention ≈**3.5 h**.
-- **Frontier advance v120 (ranks 3001–3025) is actionable at/after ≈2026-12-23T21:00:39Z.**
-- If `date -u` is **at/after** ≈2026-12-23T21:00:39Z: gate is met — proceed to objective (a) below.
-- If `date -u` is **before** ≈2026-12-23T21:00:39Z and no state change is detected: run the cheap check below, then **exit as NO-OP** — no frontier artifact, no CoinPaprika probe, no handoff/task-message rewrite beyond what the operator explicitly asks, no commit.
+- Last frontier retrieval/creation: **v120 at 2026-12-23T22:06:13.369242Z**. Cooldown convention ≈**3.5 h**.
+- **Frontier advance v121 (ranks 3026–3050) is actionable at/after ≈2026-12-24T01:36:13Z.**
+- If `date -u` is **at/after** ≈2026-12-24T01:36:13Z: gate is met — proceed to objective (a) below.
+- If `date -u` is **before** ≈2026-12-24T01:36:13Z and no state change is detected: run the cheap check below, then **exit as NO-OP** — no frontier artifact, no CoinPaprika probe, no handoff/task-message rewrite beyond what the operator explicitly asks, no commit.
 - Do not tight-poll. Do not wait for the gate inside an activation.
-- Before executing, re-read the latest frontier artifact; if v120 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
+- Before executing, re-read the latest frontier artifact; if v121 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
 
 ## Cheap check (run when the gate is not yet met)
 ```bash
@@ -19,22 +19,22 @@ date -u +%Y-%m-%dT%H:%M:%SZ
 sha256sum configs/basis_crash_grid_v1.json   # expect 753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16
 git status --short --untracked-files=all     # expect clean apart from handoff/task-message updates
 git diff --check                             # expect exit 0
-sha256sum research_state/universe_frontier_advance_v119.json  # expect d569d38bae106968d9dcef9bb2bd778cc98cc1a49b56171aef2f4a0406257a56 (on-disk)
-sha256sum scripts/advance_frontier_v119.py  # expect e3028d177d600c0229e55b1ae30046c3599fdcf5144f1ada57c4ad62f105328f
-ls research_state/universe_frontier_advance_v120.json        # expect absent before execution
-ls scripts/advance_frontier_v120.py                          # expect absent before execution (create only on execution)
-ls research_state/universe_frontier_advance_v*.json | sort -V | tail -2   # confirm v119 newest
-ls scripts/advance_frontier_v*.py | sort -V | tail -2                     # confirm v119 script is newest
+sha256sum research_state/universe_frontier_advance_v120.json  # expect 90467310e7d49ff758b38b1db45a6ad1119ac375dbbbcf0929c1489a6603aca5 (on-disk)
+sha256sum scripts/advance_frontier_v120.py  # expect f007d4d951715e6830a3d7a4898b53355c9c193bd339128469f1b1a736dc5011
+ls research_state/universe_frontier_advance_v121.json        # expect absent before execution
+ls scripts/advance_frontier_v121.py                          # expect absent before execution (create only on execution)
+ls research_state/universe_frontier_advance_v*.json | sort -V | tail -2   # confirm v120 newest
+ls scripts/advance_frontier_v*.py | sort -V | tail -2                     # confirm v120 script is newest
 ```
 
-## Objective (activation 4202), priority order
-- **(a) Frontier advance v120 — ranks 3001–3025** — ONLY if now ≥ ≈2026-12-23T21:00:39Z. Follow the v119 procedure (`scripts/advance_frontier_v119.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v119 observed-id union = 2461 known ids), write `research_state/universe_frontier_advance_v120.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V120`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 4202 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 3025, next batch 3026–3050. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (12413 at v119; counts vary per retrieval).
-- Create `scripts/advance_frontier_v120.py` (new script with v120 constants: window 3001–3025, prior artifact V119, known-id reconstruction over v1–v119). Do not reuse the v119 script's hardcoded v119 output path or activation number.
+## Objective (activation 4203), priority order
+- **(a) Frontier advance v121 — ranks 3026–3050** — ONLY if now ≥ ≈2026-12-24T01:36:13Z. Follow the v120 procedure (`scripts/advance_frontier_v120.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v120 observed-id union = 2476 known ids), write `research_state/universe_frontier_advance_v121.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V121`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 4203 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 3050, next batch 3051–3075. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (12279 at v120; counts vary per retrieval).
+- Create `scripts/advance_frontier_v121.py` (new script with v121 constants: window 3026–3050, prior artifact V120, known-id reconstruction over v1–v120). Do not reuse the v120 script's hardcoded v120 output path or activation number.
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
 - **(c)** NO-OP per the clock gate above.
 
 ## Do NOT re-run completed work
-Frontier advances v1–v119 (including v119); candidate→perp mapping v2; contract-lifecycle audit; V4 controlled re-estimation; V3→V4 inference audit; exclusion accounting audit — unless an input changes. Test gate verified 18 passed at activation 4179; re-run the full suite only when a deliverable is produced or code/test/config changes.
+Frontier advances v1–v120 (including v120); candidate→perp mapping v2; contract-lifecycle audit; V4 controlled re-estimation; V3→V4 inference audit; exclusion accounting audit — unless an input changes. Test gate verified 18 passed at activation 4179; re-run the full suite only when a deliverable is produced or code/test/config changes.
 
 ## Blocked without stated precondition
 - EBCR-H002/H003: needs new experiment ID, independent preregistered rationale, NEW anchor/config.
@@ -54,7 +54,7 @@ git diff --check
 ```
 
 ## Known open blockers
-Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; EBCR-H002/H003/H004 gated as above; frontier discovery open-ended at rank 3000 (v120 gate ≈2026-12-23T21:00:39Z); source `ranked_items_in_response` count varies between retrievals and must be recorded per retrieval (12413 at v119).
+Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; EBCR-H002/H003/H004 gated as above; frontier discovery open-ended at rank 3025 (v121 gate ≈2026-12-24T01:36:13Z); source `ranked_items_in_response` count varies between retrievals and must be recorded per retrieval (12413 at v119, 12279 at v120).
 
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.

@@ -1,0 +1,195 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V120",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-23T22:06:13.369242Z",
+  "task_activation": 4202,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V119",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-23T22:06:13.369242Z",
+    "response_sha256": "6b4dabbe427e02f380f0c198960155bde80b5bcf3be9e507900951cb98dc5bc4",
+    "total_items_in_response": 63151,
+    "ranked_items_in_response": 12279
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3001,
+      3025
+    ],
+    "known_ids_before_dedup": 2461,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 15,
+    "duplicates_skipped_count": 10,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "sendor-sendor",
+      "rank": 3001,
+      "name": "Sendor",
+      "symbol": "SENDOR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "neon-neon-evm",
+      "rank": 3002,
+      "name": "Neon EVM",
+      "symbol": "NEON",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bist-bistroo",
+      "rank": 3004,
+      "name": "Bistroo",
+      "symbol": "BIST",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "homo1-homo-memetus",
+      "rank": 3006,
+      "name": "Homo Memetus",
+      "symbol": "HOMO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "chonk-chonk-the-frog",
+      "rank": 3008,
+      "name": "Chonk the Frog",
+      "symbol": "CHONK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sse-solana-social-explorer",
+      "rank": 3009,
+      "name": "Solana Social Explorer",
+      "symbol": "SSE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "adillo-adillo",
+      "rank": 3013,
+      "name": "Adillo",
+      "symbol": "ADILLO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xd-rawr",
+      "rank": 3015,
+      "name": "Rawr",
+      "symbol": "XD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shiv-shiva-inu",
+      "rank": 3016,
+      "name": "Shiva Inu",
+      "symbol": "SHIV",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ghost-ghost",
+      "rank": 3018,
+      "name": "Ghost",
+      "symbol": "GHOST",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "licker-licker",
+      "rank": 3019,
+      "name": "LICKER",
+      "symbol": "LICKER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sheb1-sheboshis",
+      "rank": 3020,
+      "name": "Sheboshis",
+      "symbol": "SHEB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bwjup-bsc-wrapped-jupiter",
+      "rank": 3021,
+      "name": "BSC Wrapped Jupiter",
+      "symbol": "BWJUP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ipad-infinity-pad",
+      "rank": 3022,
+      "name": "Infinity Pad",
+      "symbol": "IPAD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "storm-storm-token",
+      "rank": 3025,
+      "name": "Storm Token",
+      "symbol": "STORM",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "bltz-blitz",
+      "rank": 3003,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ball-powerball",
+      "rank": 3005,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "pumpbtc-pumpbtc",
+      "rank": 3007,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "house-housecoin",
+      "rank": 3010,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "updog-whats-updog",
+      "rank": 3011,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dck-dexcheck",
+      "rank": 3012,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "cato-cato",
+      "rank": 3014,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "djt-trump-media-amp-technology-group-corp-common-stock-backpack-securities",
+      "rank": 3017,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "duel-duel-token",
+      "rank": 3023,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "fina-defina-finance",
+      "rank": 3024,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2476,
+    "top_rank_covered": 3025,
+    "next_batch_start_rank": 3026,
+    "next_batch_end_rank": 3050,
+    "rank_frontier_exhausted": false
+  }
+}
