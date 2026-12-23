@@ -1,0 +1,197 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V118",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-23T10:27:43.043958Z",
+  "task_activation": 4179,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V117",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-23T10:27:43.043958Z",
+    "response_sha256": "a6280bc8a825848322c1f5243773b555c4cc0d84fd171460a67fd649eb203ee0",
+    "total_items_in_response": 63148,
+    "ranked_items_in_response": 12341
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2951,
+      2975
+    ],
+    "known_ids_before_dedup": 2427,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 16,
+    "duplicates_skipped_count": 9,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "pillzumi-pillzumi",
+      "rank": 2951,
+      "name": "Pillzumi",
+      "symbol": "PILLZUMI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pro14-productclank",
+      "rank": 2952,
+      "name": "ProductClank",
+      "symbol": "PRO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mist-mist",
+      "rank": 2953,
+      "name": "Mist",
+      "symbol": "MIST",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "abcd-crypto-inu",
+      "rank": 2954,
+      "name": "Crypto Inu",
+      "symbol": "ABCD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dexnet-dexnet",
+      "rank": 2955,
+      "name": "DexNet",
+      "symbol": "DEXNET",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nyn2-nyan-heroes",
+      "rank": 2956,
+      "name": "Nyan Heroes",
+      "symbol": "NYAN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "chow-chow-chow-chow",
+      "rank": 2958,
+      "name": "\u677e\u72ee\u72ac (Chow-chow)",
+      "symbol": "CHOW-CHOW",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bull-bull-coin",
+      "rank": 2960,
+      "name": "Bull Coin",
+      "symbol": "BULL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "snai-swarmnodeai",
+      "rank": 2963,
+      "name": "SwarmNode.ai",
+      "symbol": "SNAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ttk-the-three-kingdoms",
+      "rank": 2964,
+      "name": "The Three Kingdoms",
+      "symbol": "TTK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "andy10-andy",
+      "rank": 2965,
+      "name": "Andy",
+      "symbol": "ANDY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wrestler-wrestler",
+      "rank": 2967,
+      "name": "Wrestler",
+      "symbol": "WRESTLER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kmic-kongmic",
+      "rank": 2970,
+      "name": "KONGMIC \u6e2f\u6f2b",
+      "symbol": "KMIC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pumpbtc-pumpbtc",
+      "rank": 2973,
+      "name": "pumpBTC",
+      "symbol": "PUMPBTC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lith-lithium-finance",
+      "rank": 2974,
+      "name": "Lithium Finance",
+      "symbol": "LITH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ethfai-ethforestai",
+      "rank": 2975,
+      "name": "ETHforestAI",
+      "symbol": "ETHFAI",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "lrt2-lrt-squared",
+      "rank": 2957,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "null-null-matrix",
+      "rank": 2959,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mkr-maker-pulsechain",
+      "rank": 2961,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "agent-agents-ai",
+      "rank": 2962,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "chibi-chibification",
+      "rank": 2966,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mefa-metaverse-face",
+      "rank": 2968,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "cypr-cypher",
+      "rank": 2969,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "tremp-doland-tremp",
+      "rank": 2971,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "bg-beast-games",
+      "rank": 2972,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2443,
+    "top_rank_covered": 2975,
+    "next_batch_start_rank": 2976,
+    "next_batch_end_rank": 3000,
+    "rank_frontier_exhausted": false
+  }
+}
