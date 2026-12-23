@@ -1,0 +1,201 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V119",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-23T17:30:39.952833Z",
+  "task_activation": 4191,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V118",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-23T17:30:39.952833Z",
+    "response_sha256": "cfcda7ba9e3850221c8c7a65aa1c42d183ef8c61a195c3db1b7644b022bffd60",
+    "total_items_in_response": 63148,
+    "ranked_items_in_response": 12413
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2976,
+      3000
+    ],
+    "known_ids_before_dedup": 2443,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 18,
+    "duplicates_skipped_count": 7,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "ohmi-one-hundred-million-inu",
+      "rank": 2976,
+      "name": "One Hundred Million Inu",
+      "symbol": "OHMI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fiwa-defi-warrior",
+      "rank": 2977,
+      "name": "Defi Warrior",
+      "symbol": "FIWA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "loopysui-loopy-sui",
+      "rank": 2979,
+      "name": "LOOPY (SUI)",
+      "symbol": "LOOPYSUI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ks-kittyspin",
+      "rank": 2980,
+      "name": "kittyspin",
+      "symbol": "KS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bone-bone-token",
+      "rank": 2981,
+      "name": "Bone Token",
+      "symbol": "BONE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nile-nile",
+      "rank": 2983,
+      "name": "Nile",
+      "symbol": "NILE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sparta-spartadex",
+      "rank": 2984,
+      "name": "SpartaDex",
+      "symbol": "SPARTA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fstr1-fartstrategy",
+      "rank": 2986,
+      "name": "FartStrategy",
+      "symbol": "FSTR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bot-hyperbot",
+      "rank": 2987,
+      "name": "Hyperbot",
+      "symbol": "BOT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "andyman-andyman",
+      "rank": 2988,
+      "name": "ANDYMAN",
+      "symbol": "ANDYMAN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "post-postcoin",
+      "rank": 2989,
+      "name": "PostCoin",
+      "symbol": "POST",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fina-defina-finance",
+      "rank": 2990,
+      "name": "Defina Finance",
+      "symbol": "FINA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "42069k-the-retirement-token",
+      "rank": 2991,
+      "name": "The Retirement Token",
+      "symbol": "42069K",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wakeai-wakehacker-by-virtuals",
+      "rank": 2994,
+      "name": "Wakehacker by Virtuals",
+      "symbol": "WAKEAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dora-dora-ai-by-virtuals",
+      "rank": 2995,
+      "name": "DORA AI by Virtuals",
+      "symbol": "DORA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "maru7-marutaro",
+      "rank": 2996,
+      "name": "MARUTARO",
+      "symbol": "MARU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "raider-raidertoken",
+      "rank": 2998,
+      "name": "RaiderToken",
+      "symbol": "RAIDER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "jail-jailbreakme",
+      "rank": 3000,
+      "name": "JailbreakMe",
+      "symbol": "JAIL",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "cho-choise",
+      "rank": 2978,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "xnf-xnf",
+      "rank": 2982,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "lmf-lamas-finance",
+      "rank": 2985,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "maga-maga-hat",
+      "rank": 2992,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "nyn2-nyan-heroes",
+      "rank": 2993,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "djt-trump-media-amp-technology-group-corp-common-stock-backpack-securities",
+      "rank": 2997,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "amsp-autonomous-marketing-system-plan",
+      "rank": 2999,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2461,
+    "top_rank_covered": 3000,
+    "next_batch_start_rank": 3001,
+    "next_batch_end_rank": 3025,
+    "rank_frontier_exhausted": false
+  }
+}
