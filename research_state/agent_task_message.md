@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 4168
+# Agent task message (EBCR-001) — activation 4169
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 4167 completion record appended (2026-12-23T03:19:09Z; v117 EXECUTED). See also `research_state/agent_task_message.md` (activation 4167, prior task).
+- `research_state/agent_handoff.md` — activation 4168 completion record appended (2026-12-23T03:19:56Z; v118 NOT executed, clock gate not met). See also `research_state/agent_task_message.md` (activation 4168, prior task).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -19,17 +19,16 @@ date -u +%Y-%m-%dT%H:%M:%SZ
 sha256sum configs/basis_crash_grid_v1.json   # expect 753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16
 git status --short --untracked-files=all     # expect clean apart from handoff/task-message updates
 git diff --check                             # expect exit 0
-sha256sum research_state/universe_frontier_advance_v117.json  # expect 877398a424f700eeb75c2cd02370d879ed0d457fcf1f29041cd7422377a60a18
-sha256sum scripts/advance_frontier_v117.py                  # expect (record at execution)
+sha256sum research_state/universe_frontier_advance_v117.json  # on-disk 647ae10f... (handoff-recorded 877398a4... discrepancy flagged)
+sha256sum scripts/advance_frontier_v117.py
 ls research_state/universe_frontier_advance_v118.json        # expect absent before execution
 ls scripts/advance_frontier_v118.py                          # expect absent before execution (create only on execution)
 ls research_state/universe_frontier_advance_v*.json | sort -V | tail -2   # confirm v117 newest
 ls scripts/advance_frontier_v*.py | sort -V | tail -2                     # confirm v117 script is newest
-python3 scripts/generate_grid_manifest.py --output /tmp/basis-grid-manifest.json   # expect 324 cells, config_sha256 55caedf8… (non-gating sanity)
 ```
 
-## Objective (activation 4168), priority order
-- **(a) Frontier advance v118 — ranks 2951–2975** — ONLY if now ≥ ≈2026-12-23T06:49:09Z. Follow the v117 procedure (`scripts/advance_frontier_v117.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v117 observed-id union = 2427 known ids), write `research_state/universe_frontier_advance_v118.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V118`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 4168 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 2975, next batch 2976–3000. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (12,395 at v117; counts vary per retrieval).
+## Objective (activation 4169), priority order
+- **(a) Frontier advance v118 — ranks 2951–2975** — ONLY if now ≥ ≈2026-12-23T06:49:09Z. Follow the v117 procedure (`scripts/advance_frontier_v117.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v117 observed-id union = 2427 known ids), write `research_state/universe_frontier_advance_v118.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V118`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 4169 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 2975, next batch 2976–3000. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (12,395 at v117; counts vary per retrieval).
 - Create `scripts/advance_frontier_v118.py` (new script with v118 constants: window 2951–2975, prior artifact V117, known-id reconstruction over v1–v117). Do not reuse the v117 script's hardcoded v117 output path or activation number.
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
 - **(c)** NO-OP per the clock gate above.
@@ -55,7 +54,7 @@ git diff --check
 ```
 
 ## Known open blockers
-Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; EBCR-H002/H003/H004 gated as above; frontier discovery open-ended at rank 2950 (v118 gate ≈2026-12-23T06:49:09Z); source `ranked_items_in_response` count varies between retrievals and must be recorded per retrieval (12,395 at v117); v83 file-hash discrepancy RESOLVED at activation 3994; **v115 artifact hash discrepancy OPEN** — on-disk `ce9cc3bf9da68a2d8809b8ae24cea1296be898c05cf8862dd7f804ea4f0aa43b` vs activation-4151-recorded file hash `108148ba0ef86830d136772da2a639611a4c36bd97a8fa0be9bbb42658ebae94`; script `adb74cd5363eb8d0e444cc5c0a34a1bb6a972e34d87171b841c480ab1abf1604` matches; file tracked/committed with clean working tree; flagged for reconciliation without editing the artifact.
+Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; EBCR-H002/H003/H004 gated as above; frontier discovery open-ended at rank 2950 (v118 gate ≈2026-12-23T06:49:09Z); source `ranked_items_in_response` count varies between retrievals and must be recorded per retrieval (12,395 at v117); v83 file-hash discrepancy RESOLVED at activation 3994; **v115 artifact hash discrepancy OPEN**; **v117 on-disk sha256 `647ae10f...` vs handoff-recorded `877398a4...` OPEN** — flagged for reconciliation without editing the artifact.
 
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.
