@@ -91,6 +91,13 @@ Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not rep
 - Activation 4173 pending: same clock gate; re-check at/after ≈2026-12-23T06:49:09Z for frontier advance v118 (ranks 2951–2975), next batch 2976–3000 after v118.
 - Initial task message for 4173 written to `research_state/agent_task_message.md` at operator request.
 
+## Activation 4193 completion record (2026-12-23T17:38:28Z)
+- Prior task: frontier advance **v120 (ranks 3001–3025)** — **NOT executed**; clock gate checked first (NOT met). Current UTC 2026-12-23T17:38:28Z < v120 cooldown deadline ≈2026-12-23T21:00:39Z (v119 retrieval 2026-12-23T17:30:39.952833Z; cooldown ≈3.5 h). ~3 h 22 m remaining. No CoinPaprika probe performed for v120. No new admissible source or state change detected.
+- Cheap checks verified: `date -u` = 2026-12-23T17:38:28Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output); `git diff --check` exit 0; v119 on-disk sha256 `d569d38bae106968d9dcef9bb2bd778cc98cc1a49b56171aef2f4a0406257a56` matches; v119 script sha256 `e3028d177d600c0229e55b1ae30046c3599fdcf5144f1ada57c4ad62f105328f` matches; v119 cursor `discovered_id_count` 2461 / `top_rank_covered` 3000 / next batch 3001–3025 / `rank_frontier_exhausted` false; v120 artifact and `scripts/advance_frontier_v120.py` absent (expected); v119 confirmed newest.
+- State unchanged. Full gates not re-run per v1.1 addendum (no code/test/config/frontier change); last verified at activation 4179: 324 cells / 18 passed. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
+- Activation 4194 pending: same clock gate; re-check at/after ≈2026-12-23T21:00:39Z for frontier advance v120 (ranks 3001–3025), next batch 3026–3050 after v120.
+- Initial task message for 4194 written to `research_state/agent_task_message.md` at operator request.
+
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.
 
