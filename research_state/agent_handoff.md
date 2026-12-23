@@ -84,6 +84,13 @@ Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not rep
 - Activation 4159 pending: same clock gate; re-check at/after ≈2026-12-22T21:44:59Z for frontier advance v116 (ranks 2901–2925), next batch 2926–2950 after v116.
 - Initial task message for 4159 written to `research_state/agent_task_message.md` at operator request.
 
+## Activation 4172 completion record (2026-12-23T03:26:59Z)
+- Prior task: frontier advance **v118 (ranks 2951–2975)** — **NOT executed**; clock gate checked first (NOT met). Current UTC 2026-12-23T03:26:59Z < v118 cooldown deadline ≈2026-12-23T06:49:09Z (v117 retrieval 2026-12-23T03:19:09.355331Z; cooldown ≈3.5 h). ~3 h 22 m remaining. No CoinPaprika probe performed for v118. No new admissible source or state change detected.
+- Cheap checks verified: `date -u` = 2026-12-23T03:26:59Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output apart from this handoff/task-message update); `git diff --check` exit 0; v117 on-disk sha256 `647ae10fad2ebb1f5fe2d96877686f481874ac13397b314a2aca8783ff920d7e` (handoff-recorded `877398a4...` discrepancy remains OPEN); v117 script sha256 `8908d066445f7b06fe1dc2858c414f884ff7cf422a25be7cf7ebb62f655981ca`; v117 cursor `discovered_id_count` 2427 / `top_rank_covered` 2950 / next batch 2951–2975 / `rank_frontier_exhausted` false; v118 artifact and `scripts/advance_frontier_v118.py` absent (expected).
+- State unchanged. Full gates not re-run per v1.1 addendum (no code/test/config/frontier change); last verified at activation 4167: 324 cells / 18 passed. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
+- Activation 4173 pending: same clock gate; re-check at/after ≈2026-12-23T06:49:09Z for frontier advance v118 (ranks 2951–2975), next batch 2976–3000 after v118.
+- Initial task message for 4173 written to `research_state/agent_task_message.md` at operator request.
+
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.
 ## Activation 4151 completion record (2026-12-22T18:14:59Z)
