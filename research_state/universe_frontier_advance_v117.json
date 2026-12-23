@@ -1,0 +1,207 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V117",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-23T03:19:09.355331Z",
+  "task_activation": 4167,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V116",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-23T03:19:09.355331Z",
+    "response_sha256": "94b57f43851e9117e8767e5733340bcad3b6e32e52c8055dfd855d5f9228c8f6",
+    "total_items_in_response": 63142,
+    "ranked_items_in_response": 12395
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      2926,
+      2950
+    ],
+    "known_ids_before_dedup": 2406,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 21,
+    "duplicates_skipped_count": 4,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "cbdc-central-bank-digital-currency-memecoin",
+      "rank": 2926,
+      "name": "Central Bank Digital Currency Memecoin",
+      "symbol": "CBDC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bomi-book-of-miggles",
+      "rank": 2927,
+      "name": "Book of Miggles",
+      "symbol": "BOMI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "step-step-finance",
+      "rank": 2929,
+      "name": "Step Finance",
+      "symbol": "STEP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kek14-kek",
+      "rank": 2930,
+      "name": "Kek",
+      "symbol": "KEK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ctd1-chain-talk-daily",
+      "rank": 2931,
+      "name": "Chain Talk Daily",
+      "symbol": "CTD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bcoq-black-coqinu",
+      "rank": 2932,
+      "name": "BLACK COQINU",
+      "symbol": "BCOQ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "undead-undead-blocks",
+      "rank": 2933,
+      "name": "Undead Blocks",
+      "symbol": "UNDEAD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mkr-maker-pulsechain",
+      "rank": 2934,
+      "name": "Maker (PulseChain)",
+      "symbol": "MKR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fullsend-fullsend-community-coin",
+      "rank": 2935,
+      "name": "Fullsend Community Coin",
+      "symbol": "FULLSEND",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "zyd-zayedcoin",
+      "rank": 2936,
+      "name": "Zayedcoin",
+      "symbol": "ZYD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bark-barking-dog",
+      "rank": 2938,
+      "name": "Barking Dog",
+      "symbol": "BARK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tnt-tierion",
+      "rank": 2939,
+      "name": "Tierion",
+      "symbol": "TNT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pal-palio",
+      "rank": 2940,
+      "name": "Palio",
+      "symbol": "PAL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dark-dark-protocol",
+      "rank": 2941,
+      "name": "Dark Protocol",
+      "symbol": "DARK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "uis-unitus",
+      "rank": 2943,
+      "name": "Unitus",
+      "symbol": "UIS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kick-kickcoin",
+      "rank": 2944,
+      "name": "KickToken",
+      "symbol": "KICK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "epik-epik-prime-via-chainportio",
+      "rank": 2945,
+      "name": "Epik Prime [via ChainPort.io]",
+      "symbol": "EPIK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lair-lair-finance",
+      "rank": 2946,
+      "name": "Lair Finance",
+      "symbol": "LAIR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lrt2-lrt-squared",
+      "rank": 2947,
+      "name": "LRT Squared",
+      "symbol": "LRT2",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "naft-nafter",
+      "rank": 2948,
+      "name": "Nafter",
+      "symbol": "NAFT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "agency-agency",
+      "rank": 2949,
+      "name": "Agency",
+      "symbol": "AGENCY",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "brkl-brokoli",
+      "rank": 2928,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "jgn-juggernaut7492",
+      "rank": 2937,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dnx-dynex",
+      "rank": 2942,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "keydog-keydog",
+      "rank": 2950,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2427,
+    "top_rank_covered": 2950,
+    "next_batch_start_rank": 2951,
+    "next_batch_end_rank": 2975,
+    "rank_frontier_exhausted": false
+  }
+}
