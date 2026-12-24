@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 4221
+# Agent task message (EBCR-001) — activation 4222
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — activation 4220 completion record appended (2026-12-24T09:21:00Z; v123 NOT executed, clock gate not met). See also prior task record in the handoff (activation 4220).
+- `research_state/agent_handoff.md` — activation 4221 completion record appended (2026-12-24T09:23:07Z; v123 NOT executed, clock gate not met). See also prior task record in the handoff (activation 4221).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -57,7 +57,7 @@ git diff --check
 Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; EBCR-H002/H003/H004 gated as above; frontier discovery open-ended at rank 3075 (v123 gate ≈2026-12-24T12:39:28Z); source `ranked_items_in_response` count varies between retrievals and must be recorded per retrieval (12279 at v120, 11925 at v121, 11863 at v122); v115 hash-discrepancy flag remains OPEN (on-disk `ce9cc3bf9da68a2d8809b8ae24cea1296be898c05cf8862dd7f804ea4f0aa43b` vs activation-4151-recorded `108148ba0ef86830d136772da2a639611a4c36bd97a8fa0be9bbb42658ebae94`; v115 script matches; no frozen edit).
 
 ## Next activation
-Activation 4222 pending: same clock gate; re-check at/after ≈2026-12-24T12:39:28Z for frontier advance v123 (ranks 3076–3100), next batch 3101–3125 after v123. Before executing, re-read the latest frontier artifact; if v123 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
+Activation 4223 pending: same clock gate; re-check at/after ≈2026-12-24T12:39:28Z for frontier advance v123 (ranks 3076–3100), next batch 3101–3125 after v123. Before executing, re-read the latest frontier artifact; if v123 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
 
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.
