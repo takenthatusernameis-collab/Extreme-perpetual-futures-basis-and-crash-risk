@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 4223
+# Agent task message (EBCR-001) — activation 4224
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — Activation 4222 completion record appended at the tail (2026-12-24T09:28:07Z; v123 NOT executed, clock gate not met). The handoff's first-line header is stale (activation 3838); the authoritative latest record is the appended Activation 4222 record at the end. See also prior records 4215/4216/4217/4218/4219/4220/4221 in the tail.
+- `research_state/agent_handoff.md` — Activation 4223 completion record appended at the tail (2026-12-24T09:28:47Z; v123 NOT executed, clock gate not met). The handoff's first-line header is stale (activation 3838); the authoritative latest record is the appended Activation 4223 record at the end. See also prior records 4215/4216/4217/4218/4219/4220/4221/4222 in the tail.
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -9,7 +9,7 @@
 - Last frontier retrieval/creation: **v122 at 2026-12-24T09:09:28.507712Z**. Cooldown convention ≈**3.5 h**.
 - **Frontier advance v123 (ranks 3076–3100) is actionable at/after ≈2026-12-24T12:39:28Z.**
 - If `date -u` is **at/after** ≈2026-12-24T12:39:28Z: gate is met — proceed to objective (a) below.
-- If `date -u` is **before** ≈2026-12-24T12:39:28Z and no state change is detected: run the cheap check below, then **exit as NO-OP** — no frontier artifact, no CoinPaprika probe, no handoff/task-message rewrite beyond what the operator explicitly asks, no commit. Record activation 4223 pending.
+- If `date -u` is **before** ≈2026-12-24T12:39:28Z and no state change is detected: run the cheap check below, then **exit as NO-OP** — no frontier artifact, no CoinPaprika probe, no handoff/task-message rewrite beyond what the operator explicitly asks, no commit. Record activation 4224 pending.
 - Do not tight-poll. Do not wait for the gate inside an activation.
 - Before executing, re-read the latest frontier artifact; if v123 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
 
@@ -27,8 +27,8 @@ ls research_state/universe_frontier_advance_v*.json | sort -V | tail -2   # conf
 ls scripts/advance_frontier_v*.py | sort -V | tail -2                     # confirm v122 script is newest
 ```
 
-## Objective (activation 4223), priority order
-- **(a) Frontier advance v123 — ranks 3076–3100** — ONLY if now ≥ ≈2026-12-24T12:39:28Z. Follow the v122 procedure (`scripts/advance_frontier_v122.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v122 observed-id union = 2508 known ids), write `research_state/universe_frontier_advance_v123.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V123`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 4223 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 3100, next batch 3101–3125. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (11863 at v122; counts vary per retrieval).
+## Objective (activation 4224), priority order
+- **(a) Frontier advance v123 — ranks 3076–3100** — ONLY if now ≥ ≈2026-12-24T12:39:28Z. Follow the v122 procedure (`scripts/advance_frontier_v122.py`): fresh CoinPaprika `/v1/coins`, record retrieval UTC + response_sha256, dedup against the known-id union (reconstructed v1–v122 observed-id union = 2508 known ids), write `research_state/universe_frontier_advance_v123.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V123`, status `rank_unverified_discovery_only`, `task_activation` set to the executing activation (not hard-coded to 4224 if a later activation executes). Cursor → `discovered_id_count`, `top_rank_covered` 3100, next batch 3101–3125. Record both hashes externally in the handoff; do not store self-referential hash fields. Re-check and record the `ranked_items_in_response` count each retrieval (11863 at v122; counts vary per retrieval).
 - Create `scripts/advance_frontier_v123.py` (new script with v123 constants: window 3076–3100, prior artifact V122, known-id reconstruction over v1–v122). Do not reuse the v122 script's hardcoded v122 output path or activation number.
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
 - **(c)** NO-OP per the clock gate above.
@@ -53,17 +53,17 @@ python3 -m venv .venv && .venv/bin/python -m pip install -q pytest              
 git diff --check
 ```
 
-## Verified baseline (activation 4222, 2026-12-24T09:28:07Z)
+## Verified baseline (activation 4223, 2026-12-24T09:28:47Z)
 - Clock: v122 delivered (activation 4215, 2026-12-24T09:09:28Z); v123 gate ≈2026-12-24T12:39:28Z.
 - State: config `753d9357…`; git status clean before handoff/task-message update; git diff --check exit 0; frontier v122 sha256 observed `4b8d03c432dabaf7fc2b86c73584ed5bd647917e4b027398386e26f05ca7d278`; v122 cursor `discovered_id_count` 2508 / `top_rank_covered` 3075 / next batch 3076–3100 / `rank_frontier_exhausted` false; v123 artifact and `scripts/advance_frontier_v123.py` absent (expected); v122 confirmed newest.
 - Full gates not re-run at this activation per v1.1 addendum (no code/test/config/frontier change); last verified at activation 4215: 324 cells / 18 passed.
-- Activation 4222 was a directed NO-OP (gate not met) with handoff/task-message update at operator request.
+- Activation 4223 was a directed NO-OP (gate not met) with handoff/task-message update at operator request.
 
 ## Known open blockers
-Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; EBCR-H002/H003/H004 gated as above; frontier discovery open-ended at rank 3075 (v123 gate ≈2026-12-24T12:39:28Z); source `ranked_items_in_response` count varies between retrievals and must be recorded per retrieval (12279 at v120, 11925 at v121, 11863 at v122); v115 hash-discrepancy flag remains OPEN (on-disk `ce9cc3bf9da68a2d8809b8ae24cea1296be898c05cf8862dd7f804ea4f0aa43b` vs activation-4151-recorded `108148ba0ef86830d136772da2a639611a4c36bd97a8fa0be9bbb42658ebae94`; v115 script matches; no frozen edit).
+Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; EBCR-H002/H003/H004 gated as above; frontier discovery open-ended at rank 3075 (v123 gate ≈2026-12-24T12:39:28Z); source `ranked_items_in_response` count varies between retrievals and must be recorded per retrieval (12279 at v120, 11925 at v121, 11863 at v122); v115 hash-discrepancy flag remains OPEN (on-disk `ce9cc3bf9da68a2d8809b8ae24cea1296be898c05cf8862dd7f804ea4f0aa43b` vs activation-4151-recorded `108148ba0ef86830d136772da2a639611a4c36bd97a8fa0be9bbb42658ebae94`; v115 script matches; no frozen edit); v83 file-hash discrepancy was resolved at activation 4189 (trailing-newline/serialization difference; artifact unchanged).
 
 ## Next activation
-Activation 4224 pending: same clock gate. If v123 was NOT executed: re-check at/after ≈2026-12-24T12:39:28Z for frontier advance v123 (ranks 3076–3100), next batch 3101–3125 after v123. If v123 WAS executed: re-check at/after (v123 retrieval + ≈3.5 h) for frontier advance v124 (ranks 3101–3125), next batch 3126–3150 after v124. Before executing, re-read the latest frontier artifact; if v123 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
+Activation 4225 pending: same clock gate. If v123 was NOT executed: re-check at/after ≈2026-12-24T12:39:28Z for frontier advance v123 (ranks 3076–3100), next batch 3101–3125 after v123. If v123 WAS executed: re-check at/after (v123 retrieval + ≈3.5 h) for frontier advance v124 (ranks 3101–3125), next batch 3126–3150 after v124. Before executing, re-read the latest frontier artifact; if v123 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
 
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.
