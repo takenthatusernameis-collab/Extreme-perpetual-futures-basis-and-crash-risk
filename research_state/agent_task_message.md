@@ -1,7 +1,7 @@
-# Agent task message (EBCR-001) — activation 4242
+# Agent task message (EBCR-001) — activation 4243
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — Activation 4241 completion record appended at the tail (2026-12-24T21:31:56Z; v125 NOT executed, NO-OP). The handoff's first-line header is activation 4236; the authoritative latest record is the appended Activation 4241 record at the end.
+- `research_state/agent_handoff.md` — Activation 4242 completion record appended at the tail (2026-12-24T21:34:37Z; v125 NOT executed, NO-OP). The handoff's first-line header is activation 4236; the authoritative latest record is the appended Activation 4242 record at the end.
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -9,7 +9,7 @@
 - Last frontier retrieval/creation: **v124 at 2026-12-24T21:23:30.218544Z**. Cooldown convention ≈**3.5 h**.
 - **Frontier advance v125 (ranks 3126–3150) is actionable at/after ≈2026-12-25T00:53:30Z.**
 - If `date -u` is **at/after** ≈2026-12-25T00:53:30Z: gate is met — proceed to objective (a) below.
-- If `date -u` is **before** ≈2026-12-25T00:53:30Z and no state change is detected: run the cheap check below, then **exit as NO-OP** — no frontier artifact, no CoinPaprika probe, no handoff/task-message rewrite beyond what the operator explicitly asks, no commit. Record activation 4242 pending.
+- If `date -u` is **before** ≈2026-12-25T00:53:30Z and no state change is detected: run the cheap check below, then **exit as NO-OP** — no frontier artifact, no CoinPaprika probe, no handoff/task-message rewrite beyond what the operator explicitly asks, no commit. Record activation 4243 pending.
 - Do not tight-poll. Do not wait for the gate inside an activation.
 - Before executing, re-read the latest frontier artifact; if v125 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
 
@@ -27,11 +27,11 @@ ls research_state/universe_frontier_advance_v*.json | sort -V | tail -2   # conf
 ls scripts/advance_frontier_v*.py | sort -V | tail -2                    # confirm v124 script is newest
 ```
 
-## Objective (activation 4242), priority order
+## Objective (activation 4243), priority order
 - **(a) Frontier advance v125 — ranks 3126–3150** — ONLY if now ≥ ≈2026-12-25T00:53:30Z. Follow the v124 procedure (`scripts/advance_frontier_v124.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response` (12,156 at v124; counts vary per retrieval).
   - Dedup against the reconstructed v1–v124 known-id union = **2542** known ids. Window items 25 (ranks 3126–3150); record new/duplicates/collisions.
-  - Write `research_state/universe_frontier_advance_v125.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V125`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4242 if executed; do not copy 4240).
+  - Write `research_state/universe_frontier_advance_v125.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V125`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4243 if executed; do not copy 4240).
   - Create `scripts/advance_frontier_v125.py` with v125 constants: window 3126–3150, prior artifact V124, known-id reconstruction over v1–v124. Do not reuse the v124 script's hardcoded output path or activation number.
   - Hash fix: after writing, compute and record the **exact on-disk file sha256** (payload including the trailing newline) as well as the compact content sha256. For v125, record the on-disk file hash externally in the handoff; do not store self-referential hash fields in the artifact.
   - Cursor → `discovered_id_count`, `top_rank_covered` 3150, next batch 3151–3175, `rank_frontier_exhausted` false.
@@ -57,17 +57,6 @@ python3 -m venv .venv && .venv/bin/python -m pip install -q pytest              
 .venv/bin/python -m pytest -q tests                                                # expect 18 passed
 git diff --check
 ```
-
-## Verified baseline (activation 4241, 2026-12-24T21:31:56Z)
-- Clock: v124 delivered (activation 4237, 2026-12-24T21:23:30Z); v125 gate ≈2026-12-25T00:53:30Z.
-- State: config `753d9357…`; git status clean before handoff/task-message update; git diff --check exit 0; frontier v124 on-disk sha256 `225491d7…`; v124 script sha256 `61bfa944…`; v124 cursor `discovered_id_count` 2542 / `top_rank_covered` 3125 / next batch 3126–3150 / `rank_frontier_exhausted` false; v125 artifact and `scripts/advance_frontier_v125.py` absent (expected); v124 confirmed newest.
-- Full gates not re-run at this activation per v1.1 addendum (no code/test/config/frontier change); last verified at activation 4237: 324 cells / 18 passed.
-- v123 `task_activation` metadata flag OPEN (artifact/script 4226 vs execution 4227; not edited).
-- v115 on-disk sha256 `ce9cc3bf9da68a2d8809b8ae24cea1296be898c05cf8862dd7f804ea4f0aa43b` remains OPEN against the activation-4151-recorded `108148ba0ef86830d136772da2a639611a4c36bd97a8fa0be9bbb42658ebae94` (serialization-only, artifact not edited). v115 script sha256 `adb74cd5363eb8d0e444cc5c0a34a1bb6a972e34d87171b841c480ab1abf1604` matches.
-- Do not commit unless explicitly asked.
-
-## Next activation
-Activation 4243 pending: same clock gate. If v125 was NOT executed: re-check at/after ≈2026-12-25T00:53:30Z for frontier advance v125 (ranks 3126–3150), next batch 3151–3175 after v125. If v125 WAS executed: re-check at/after (v125 retrieval + ≈3.5 h) for frontier advance v126 (ranks 3151–3175), next batch 3176–3200 after v126. Before executing, re-read the latest frontier artifact; if v125 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
 
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.
