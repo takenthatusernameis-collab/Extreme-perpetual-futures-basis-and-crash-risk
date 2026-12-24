@@ -1,4 +1,4 @@
-# Agent task message (EBCR-001) — activation 4234
+# Agent task message (EBCR-001) — activation 4235
 
 ## Read first (required)
 - `research_state/agent_handoff.md` — Activation 4233 completion record appended at the tail (2026-12-24T16:52:01Z; v124 NOT executed, clock gate not met; state unchanged). The handoff's first-line header is stale (activation 3838); the authoritative latest record is the appended Activation 4233 record at the end.
@@ -9,7 +9,7 @@
 - Last frontier retrieval/creation: **v123 at 2026-12-24T16:29:52.315064Z**. Cooldown convention ≈**3.5 h**.
 - **Frontier advance v124 (ranks 3101–3125) is actionable at/after ≈2026-12-24T19:59:52Z.**
 - If `date -u` is **at/after** ≈2026-12-24T19:59:52Z: gate is met — proceed to objective (a) below.
-- If `date -u` is **before** ≈2026-12-24T19:59:52Z and no state change is detected: run the cheap check below, then **exit as NO-OP** — no frontier artifact, no CoinPaprika probe, no handoff/task-message rewrite beyond what the operator explicitly asks, no commit. Record activation 4234 pending.
+- If `date -u` is **before** ≈2026-12-24T19:59:52Z and no state change is detected: run the cheap check below, then **exit as NO-OP** — no frontier artifact, no CoinPaprika probe, no handoff/task-message rewrite beyond what the operator explicitly asks, no commit. Record activation 4235 pending.
 - Do not tight-poll. Do not wait for the gate inside an activation.
 - Before executing, re-read the latest frontier artifact; if v124 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
 
@@ -27,7 +27,7 @@ ls research_state/universe_frontier_advance_v*.json | sort -V | tail -2   # conf
 ls scripts/advance_frontier_v*.py | sort -V | tail -2                    # confirm v123 script is newest
 ```
 
-## Objective (activation 4234), priority order
+## Objective (activation 4235), priority order
 - **(a) Frontier advance v124 — ranks 3101–3125** — ONLY if now ≥ ≈2026-12-24T19:59:52Z. Follow the v123 procedure (`scripts/advance_frontier_v123.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response` (12,198 at v123; counts vary per retrieval).
   - Dedup against the reconstructed v1–v123 known-id union = **2520** known ids. Window items 25 (ranks 3101–3125); record new/duplicates/collisions.
