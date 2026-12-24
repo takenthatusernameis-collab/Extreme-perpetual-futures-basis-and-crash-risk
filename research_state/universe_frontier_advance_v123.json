@@ -1,0 +1,189 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V123",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-24T16:29:52.315064Z",
+  "task_activation": 4226,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V122",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-24T16:29:52.315064Z",
+    "response_sha256": "85d1d7f55acacf8afd7aa9920eb9b968248af7d205f74623b3c2fe8833003834",
+    "total_items_in_response": 63151,
+    "ranked_items_in_response": 12198
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3076,
+      3100
+    ],
+    "known_ids_before_dedup": 2508,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 12,
+    "duplicates_skipped_count": 13,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "mates-mates",
+      "rank": 3077,
+      "name": "MATES",
+      "symbol": "MATES",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "babybull-baby-bull",
+      "rank": 3078,
+      "name": "Baby Bull",
+      "symbol": "BABYBULL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "deebo-deebo-the-bear",
+      "rank": 3082,
+      "name": "Deebo the Bear",
+      "symbol": "DEEBO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "qude-qudeai-framework",
+      "rank": 3083,
+      "name": "QudeAI Framework",
+      "symbol": "QUDE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "evil-evil-coin",
+      "rank": 3087,
+      "name": "Evil Coin",
+      "symbol": "EVIL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dyor3-dyor-token",
+      "rank": 3090,
+      "name": "DYOR Token",
+      "symbol": "DYOR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "giga-gigachadgpt",
+      "rank": 3091,
+      "name": "GigaChadGPT",
+      "symbol": "GIGA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pro-protoken",
+      "rank": 3092,
+      "name": "Protoken",
+      "symbol": "PRO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "heu-heurist",
+      "rank": 3093,
+      "name": "Heurist",
+      "symbol": "HEU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "port3-port3-network",
+      "rank": 3094,
+      "name": "Port3 Network",
+      "symbol": "PORT3",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rspy-spdr-sampp-500-tokenized-stock-reality",
+      "rank": 3098,
+      "name": "SPDR S&P 500 Tokenized Stock (Reality)",
+      "symbol": "RSPY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bif-bonkwifhat",
+      "rank": 3099,
+      "name": "bonkwifhat",
+      "symbol": "BIF",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "u2u-u2u-network",
+      "rank": 3076,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "bwjup-bsc-wrapped-jupiter",
+      "rank": 3079,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "don-don-key",
+      "rank": 3080,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ulti-ulti",
+      "rank": 3081,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "niky-niky",
+      "rank": 3084,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "btcp-bitcoin-pro",
+      "rank": 3085,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "chillhouse-chill-house",
+      "rank": 3086,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "gua-superfortune",
+      "rank": 3088,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "fina-defina-finance",
+      "rank": 3089,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ldy-ledgity-yield",
+      "rank": 3095,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dexnet-dexnet",
+      "rank": 3096,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "avinoc-avinoc",
+      "rank": 3097,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "boost-boost1",
+      "rank": 3100,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2520,
+    "top_rank_covered": 3100,
+    "next_batch_start_rank": 3101,
+    "next_batch_end_rank": 3125,
+    "rank_frontier_exhausted": false
+  }
+}
