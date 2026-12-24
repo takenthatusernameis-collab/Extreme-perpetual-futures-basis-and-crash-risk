@@ -1,4 +1,4 @@
-# Agent task message (EBCR-001) — activation 3838
+# Agent task message (EBCR-001) — activation 4236
 
 ## Read first (required)
 - `research_state/agent_handoff.md` — activation 3837 completion record appended (2026-12-14T17:26:51Z). See also `research_state/agent_task_message.md` (activation 3837, prior task).
@@ -2898,3 +2898,11 @@ Report only verified findings. Do not commit unless explicitly asked.
 - State unchanged. Full gates not re-run per v1.1 addendum (no code/test/config/frontier change). Last verified at activation 4229: 324 cells / 18 passed. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
 - Activation 4236 pending: same clock gate; re-check at/after ≈2026-12-24T19:59:52Z for frontier advance v124 (ranks 3101–3125), next batch 3126–3150 after v124. Before executing, re-read the latest frontier artifact; if v124 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
 - Initial task message for 4236 written to `research_state/agent_task_message.md` at operator request.
+
+## Activation 4236 completion record (2026-12-24T16:58:26Z)
+- Prior task: frontier advance **v124 (ranks 3101–3125)** — **NOT executed**; clock gate checked first (NOT met). Current UTC 2026-12-24T16:58:26Z < v124 cooldown deadline ≈2026-12-24T19:59:52Z (v123 retrieval 2026-12-24T16:29:52.315064Z; cooldown ≈3.5 h). ~3 h 1 m remaining. No CoinPaprika probe performed for v124. No new admissible source or state change detected.
+- Cheap checks verified: `date -u` = 2026-12-24T16:58:26Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output); `git diff --check` exit 0; v123 on-disk sha256 `5820af703824425811ab9a4dc9bbbbdbb3c1ab14551d88fb301d267193b9c702` matches; v123 script sha256 `c804e369c56ed4daf6706a55868b3b155967ea190e13baaf752b98674179fd39` matches; v123 cursor `discovered_id_count` 2520 / `top_rank_covered` 3100 / next batch 3101–3125 / `rank_frontier_exhausted` false; v124 artifact and `scripts/advance_frontier_v124.py` absent (expected); v123 confirmed newest.
+- v123 metadata discrepancy remains OPEN (metadata only): artifact and script record `task_activation` 4226, while `created_at_utc` is 2026-12-24T16:29:52Z (activation 4227) and the 4227 handoff claims 4227. Artifact not edited; v124 must set the actual executing activation and must not reuse 4226.
+- State unchanged. Full gates not re-run per v1.1 addendum (no code/test/config/frontier change). Last verified at activation 4229: 324 cells / 18 passed. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
+- Activation 4237 pending: same clock gate; re-check at/after ≈2026-12-24T19:59:52Z for frontier advance v124 (ranks 3101–3125), next batch 3126–3150 after v124. Before executing, re-read the latest frontier artifact; if v124 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
+- Initial task message for 4237 written to `research_state/agent_task_message.md` at operator request.
