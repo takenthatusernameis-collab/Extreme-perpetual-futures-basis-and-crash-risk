@@ -1,0 +1,209 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V124",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-24T21:23:30.218544Z",
+  "task_activation": 4237,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V123",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-24T21:23:30.218544Z",
+    "response_sha256": "1587518eb19b6aef79e9cd93c208d7fdb92fb44c7a7d2e2c9928ba76ec3656f7",
+    "total_items_in_response": 63151,
+    "ranked_items_in_response": 12156
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3101,
+      3125
+    ],
+    "known_ids_before_dedup": 2520,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 22,
+    "duplicates_skipped_count": 3,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "bhc-billionhappiness",
+      "rank": 3101,
+      "name": "BillionHappiness",
+      "symbol": "BHC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tdn-todin",
+      "rank": 3102,
+      "name": "Todin",
+      "symbol": "TDN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mars2-mars",
+      "rank": 3103,
+      "name": "Mars",
+      "symbol": "MARS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cook-cook",
+      "rank": 3104,
+      "name": "Cook",
+      "symbol": "COOK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "enqai-enqai",
+      "rank": 3105,
+      "name": "enqAI",
+      "symbol": "ENQAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "crp-cropperfinance",
+      "rank": 3106,
+      "name": "CropperFinance",
+      "symbol": "CRP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "u-union",
+      "rank": 3107,
+      "name": "Union",
+      "symbol": "U",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cryorat-cryorat",
+      "rank": 3108,
+      "name": "CRYORAT",
+      "symbol": "CRYORAT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "supercycle-supercyclereal",
+      "rank": 3109,
+      "name": "supercycle(real)",
+      "symbol": "SUPERCYCLE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "suai-suiai",
+      "rank": 3110,
+      "name": "SuiAI",
+      "symbol": "SUAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "deai-zero1-token",
+      "rank": 3111,
+      "name": "Zero1 Token",
+      "symbol": "DEAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "loafcat-loafcat",
+      "rank": 3112,
+      "name": "LOAFCAT",
+      "symbol": "LOAFCAT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "jaihoz-jaihoz-by-virtuals",
+      "rank": 3113,
+      "name": "Jaihoz by Virtuals",
+      "symbol": "JAIHOZ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "paca-paca-ai",
+      "rank": 3114,
+      "name": "Paca AI",
+      "symbol": "PACA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lite-liteusd",
+      "rank": 3115,
+      "name": "LiteUSD",
+      "symbol": "LITE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lumi-lumi-agent",
+      "rank": 3116,
+      "name": "LUMI AGENT",
+      "symbol": "LUMI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "loa-league-of-ancients",
+      "rank": 3118,
+      "name": "League of Ancients",
+      "symbol": "LOA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mvp-magavp",
+      "rank": 3119,
+      "name": "MagaVP",
+      "symbol": "MVP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mnd-mind",
+      "rank": 3120,
+      "name": "Mind",
+      "symbol": "MND",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vtru-vitruveo-bridged-vtru",
+      "rank": 3121,
+      "name": "Vitruveo Bridged VTRU",
+      "symbol": "VTRU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tkn-token-name-service",
+      "rank": 3123,
+      "name": "Token Name Service",
+      "symbol": "TKN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gol-golazo",
+      "rank": 3124,
+      "name": "Golazo",
+      "symbol": "GOL",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "bonkey-bonkey",
+      "rank": 3117,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "coqai-coq-ai",
+      "rank": 3122,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "lock-houdini-swap",
+      "rank": 3125,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2542,
+    "top_rank_covered": 3125,
+    "next_batch_start_rank": 3126,
+    "next_batch_end_rank": 3150,
+    "rank_frontier_exhausted": false
+  }
+}
