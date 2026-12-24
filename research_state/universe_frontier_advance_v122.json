@@ -1,0 +1,201 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V122",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-24T09:09:28.507712Z",
+  "task_activation": 4215,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V121",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-24T09:09:28.507712Z",
+    "response_sha256": "29514841ca7bfea206d81ff7a80110a15ee9d3d0e2b61627088a8697c573f2a2",
+    "total_items_in_response": 63151,
+    "ranked_items_in_response": 11863
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3051,
+      3075
+    ],
+    "known_ids_before_dedup": 2490,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 18,
+    "duplicates_skipped_count": 7,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "cats-goldencat",
+      "rank": 3051,
+      "name": "GoldenCat",
+      "symbol": "CATS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gfly-battlefly",
+      "rank": 3053,
+      "name": "BattleFly",
+      "symbol": "GFLY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "scihub-sci-hub",
+      "rank": 3056,
+      "name": "sci-hub",
+      "symbol": "SCIHUB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shik-shikoku",
+      "rank": 3057,
+      "name": "Shikoku",
+      "symbol": "SHIK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xtz-tezos-token",
+      "rank": 3058,
+      "name": "Tezos Token",
+      "symbol": "XTZ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "meow-meow-meow-meow-meow",
+      "rank": 3059,
+      "name": "meow meow meow meow",
+      "symbol": "MEOW",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "alpa-alpaca-city",
+      "rank": 3062,
+      "name": "Alpaca City",
+      "symbol": "ALPA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "boppy-boppy-the-bat",
+      "rank": 3064,
+      "name": "Boppy The Bat",
+      "symbol": "BOPPY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pisscoin-pisscoin",
+      "rank": 3065,
+      "name": "Pisscoin",
+      "symbol": "PISSCOIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mxc-machine-xchange-coin",
+      "rank": 3066,
+      "name": "MXC",
+      "symbol": "MXC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dzhv-dizzyhavoc",
+      "rank": 3067,
+      "name": "DizzyHavoc",
+      "symbol": "DZHV",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "doge1-doge-1",
+      "rank": 3068,
+      "name": "DOGE-1",
+      "symbol": "DOGE1",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ram-ramses-exchange",
+      "rank": 3069,
+      "name": "Ramses Exchange",
+      "symbol": "RAM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "coqai-coq-ai",
+      "rank": 3070,
+      "name": "COQ AI",
+      "symbol": "COQAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ibeur-iron-bank-euro",
+      "rank": 3071,
+      "name": "Iron Bank EURO",
+      "symbol": "IBEUR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "slerf-slerf",
+      "rank": 3072,
+      "name": "Slerf",
+      "symbol": "SLERF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nbt-nanobyte-token",
+      "rank": 3073,
+      "name": "NanoByte Token",
+      "symbol": "NBT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vets-veterans-for-the-cause",
+      "rank": 3075,
+      "name": "Veterans for the Cause",
+      "symbol": "VETS",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "hatchy-hatchy",
+      "rank": 3052,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ball-powerball",
+      "rank": 3054,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "broke-brokecoin",
+      "rank": 3055,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "bcut-bitscrunch-token",
+      "rank": 3060,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "1earth-earthfund",
+      "rank": 3061,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dexnet-dexnet",
+      "rank": 3063,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "shegen-aiwithdaddyissues",
+      "rank": 3074,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2508,
+    "top_rank_covered": 3075,
+    "next_batch_start_rank": 3076,
+    "next_batch_end_rank": 3100,
+    "rank_frontier_exhausted": false
+  }
+}
