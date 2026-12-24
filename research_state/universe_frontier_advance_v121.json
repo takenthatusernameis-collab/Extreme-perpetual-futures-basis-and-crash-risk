@@ -1,0 +1,193 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V121",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-24T02:28:42.587599Z",
+  "task_activation": 4214,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V120",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-24T02:28:42.587599Z",
+    "response_sha256": "71ab67adb50895a13d36b2863751962ea69a0b5183826e3fd458e3522d946e40",
+    "total_items_in_response": 63151,
+    "ranked_items_in_response": 11925
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3026,
+      3050
+    ],
+    "known_ids_before_dedup": 2476,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 14,
+    "duplicates_skipped_count": 11,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "nftl-nftlaunch",
+      "rank": 3026,
+      "name": "NFTLaunch",
+      "symbol": "NFTL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cws-crowns",
+      "rank": 3029,
+      "name": "Crowns",
+      "symbol": "CWS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "avg-avocado-dao-token",
+      "rank": 3033,
+      "name": "Avocado DAO Token",
+      "symbol": "AVG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "robot-robot",
+      "rank": 3036,
+      "name": "Robot",
+      "symbol": "ROBOT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "edx-edexa",
+      "rank": 3037,
+      "name": "edeXa",
+      "symbol": "EDX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vctrai-victorai-by-virtuals",
+      "rank": 3039,
+      "name": "Victorai by Virtuals",
+      "symbol": "VCTRAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "linu-luna-inu",
+      "rank": 3040,
+      "name": "Luna Inu",
+      "symbol": "LINU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "zillionxo-zillion-aakar-xo",
+      "rank": 3041,
+      "name": "Zillion Aakar XO",
+      "symbol": "ZILLIONXO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bul-bul",
+      "rank": 3043,
+      "name": "bul",
+      "symbol": "BUL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "efc-everton-fan-token",
+      "rank": 3044,
+      "name": "Everton Fan Token",
+      "symbol": "EFC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cadc-cad-coin",
+      "rank": 3046,
+      "name": "CAD Coin",
+      "symbol": "CADC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kton-darwinia-commitment-token",
+      "rank": 3047,
+      "name": "Darwinia Commitment Token",
+      "symbol": "KTON",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "null2-nulltrace",
+      "rank": 3048,
+      "name": "NullTrace",
+      "symbol": "NULL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "stamp-zcash-shielded-assets",
+      "rank": 3050,
+      "name": "Zcash Shielded Assets",
+      "symbol": "STAMP",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "slim-solanium",
+      "rank": 3027,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "nyc-newyorkcoin",
+      "rank": 3028,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "zkwasm-zkwasm",
+      "rank": 3030,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dinu-dogey-inu",
+      "rank": 3031,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "btm-bitmark",
+      "rank": 3032,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "storm-storm-token",
+      "rank": 3034,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "e-eaglebuilder",
+      "rank": 3035,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "nftb-nftb",
+      "rank": 3038,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "qntm-quan2um",
+      "rank": 3042,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "myth-mythos",
+      "rank": 3045,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mikami-mikami-coin",
+      "rank": 3049,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2490,
+    "top_rank_covered": 3050,
+    "next_batch_start_rank": 3051,
+    "next_batch_end_rank": 3075,
+    "rank_frontier_exhausted": false
+  }
+}
