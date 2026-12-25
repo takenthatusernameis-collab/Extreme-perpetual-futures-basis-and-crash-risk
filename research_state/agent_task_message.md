@@ -1,4 +1,4 @@
-# Agent task message (EBCR-001) — activation 4268
+# Agent task message (EBCR-001) — activation 4269
 
 ## Read first (required)
 - `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4267** completion record (2026-12-25T08:08:52Z, NO-OP); the file's first-line header is activation 4236. Do not rely on the header line alone.
@@ -9,7 +9,7 @@
 - Last frontier retrieval/creation: **v126 at 2026-12-25T07:58:53.607517Z**. Cooldown convention ≈**3.5 h**.
 - **Frontier advance v127 (ranks 3176–3200) is actionable at/after ≈2026-12-25T11:28:54Z.**
 - If `date -u` is **at/after** ≈2026-12-25T11:28:54Z: gate is met — proceed to objective (a) below.
-- If `date -u` is **before** ≈2026-12-25T11:28:54Z and no state change is detected: run the cheap check below, then **exit as NO-OP** — no frontier artifact, no CoinPaprika probe, no handoff/task-message rewrite beyond what the operator explicitly asks, no commit. Record activation 4268 pending.
+- If `date -u` is **before** ≈2026-12-25T11:28:54Z and no state change is detected: run the cheap check below, then **exit as NO-OP** — no frontier artifact, no CoinPaprika probe, no handoff/task-message rewrite beyond what the operator explicitly asks, no commit. Record activation 4269 pending.
 - Do not tight-poll. Do not wait for the gate inside an activation.
 - Before executing, re-read the latest frontier artifact; if v127 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
 
@@ -33,7 +33,7 @@ ls research_state/universe_frontier_advance_v*.json | sort -V | tail -2   # conf
 ls scripts/advance_frontier_v*.py | sort -V | tail -2                    # confirm v126 script is newest
 ```
 
-## Objective (activation 4268), priority order
+## Objective (activation 4269), priority order
 - **(a) Frontier advance v127 — ranks 3176–3200** — ONLY if now ≥ ≈2026-12-25T11:28:54Z. Follow the v126 procedure (`scripts/advance_frontier_v126.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response` (12,029 at v126; counts vary per retrieval).
   - Dedup against the reconstructed v1–v126 known-id union = **2584** known ids. Window items 25 (ranks 3176–3200); record new/duplicates/collisions.
