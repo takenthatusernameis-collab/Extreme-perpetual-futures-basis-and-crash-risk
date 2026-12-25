@@ -1,0 +1,197 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V127",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-25T15:31:20.171195Z",
+  "task_activation": 4271,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V125",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-25T15:31:20.171195Z",
+    "response_sha256": "a609ffa4067d5a7adc7743d534c812e4457cc1ae7d950dc3c9821afb1eb1a428",
+    "total_items_in_response": 63151,
+    "ranked_items_in_response": 12098
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3176,
+      3200
+    ],
+    "known_ids_before_dedup": 2584,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 16,
+    "duplicates_skipped_count": 9,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "cat-catcoin-bsc",
+      "rank": 3177,
+      "name": "Catcoin BSC",
+      "symbol": "CAT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "btcst-btc-standard-hashrate-token",
+      "rank": 3178,
+      "name": "BTC Standard Hashrate Token",
+      "symbol": "BTCST",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tidal-tidal-finance",
+      "rank": 3180,
+      "name": "Tidal Finance",
+      "symbol": "TIDAL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "os-origin-sonic",
+      "rank": 3181,
+      "name": "Origin Sonic",
+      "symbol": "OS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "klw-killer-whale",
+      "rank": 3183,
+      "name": "KILLER WHALE",
+      "symbol": "KLW",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "slb-solberg",
+      "rank": 3185,
+      "name": "Solberg",
+      "symbol": "SLB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "qcv-qubecv-ai",
+      "rank": 3186,
+      "name": "QubeCV AI",
+      "symbol": "QCV",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "euroe-euroe-stablecoin",
+      "rank": 3187,
+      "name": "EUROe Stablecoin",
+      "symbol": "EUROE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cdt-checkdot",
+      "rank": 3188,
+      "name": "CheckDot",
+      "symbol": "CDT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "thol-tholana",
+      "rank": 3189,
+      "name": "Tholana",
+      "symbol": "THOL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "startup-startup",
+      "rank": 3192,
+      "name": "Startup",
+      "symbol": "STARTUP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fckn-fried-chicken",
+      "rank": 3193,
+      "name": "Fried Chicken",
+      "symbol": "FCKN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "croak-croakey",
+      "rank": 3194,
+      "name": "Croakey",
+      "symbol": "CROAK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cudis-cudis",
+      "rank": 3197,
+      "name": "CUDIS",
+      "symbol": "CUDIS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hmtr-hampterfi",
+      "rank": 3199,
+      "name": "HampterFi",
+      "symbol": "HMTR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "oggie-oggie",
+      "rank": 3200,
+      "name": "Oggie",
+      "symbol": "OGGIE",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "nyn2-nyan-heroes",
+      "rank": 3176,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "fyni-fyni-ai-by-virtuals",
+      "rank": 3179,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "bscpad-bscpad",
+      "rank": 3182,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "balajis-balajis",
+      "rank": 3184,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dark-dark-eclipse",
+      "rank": 3190,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "stake-xdai-stake",
+      "rank": 3191,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "pumpit-bogdanoff",
+      "rank": 3195,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "legend2-legend",
+      "rank": 3196,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "fullsend-fullsend-community-coin",
+      "rank": 3198,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2600,
+    "top_rank_covered": 3200,
+    "next_batch_start_rank": 3201,
+    "next_batch_end_rank": 3225,
+    "rank_frontier_exhausted": false
+  }
+}
