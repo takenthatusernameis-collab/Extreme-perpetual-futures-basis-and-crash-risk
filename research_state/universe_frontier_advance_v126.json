@@ -1,0 +1,207 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V126",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-25T07:58:53.607517Z",
+  "task_activation": 4261,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V125",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-25T07:58:53.607517Z",
+    "response_sha256": "e6dfa465f5ae26df8d5a52ba24a52074252ddabc169af0e49d1a7423e681b97d",
+    "total_items_in_response": 63151,
+    "ranked_items_in_response": 12029
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3151,
+      3175
+    ],
+    "known_ids_before_dedup": 2563,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 21,
+    "duplicates_skipped_count": 4,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "babysol-baby-solana",
+      "rank": 3151,
+      "name": "Baby Solana",
+      "symbol": "BABYSOL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "oogi-oogi",
+      "rank": 3152,
+      "name": "OOGI",
+      "symbol": "OOGI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cabal-the-lokie-cabal",
+      "rank": 3153,
+      "name": "The Lokie Cabal",
+      "symbol": "CABAL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "barebears-barebears",
+      "rank": 3154,
+      "name": "BAREBEARS",
+      "symbol": "BAREBEARS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "devin-devin-on-solana",
+      "rank": 3156,
+      "name": "Devin on Solana",
+      "symbol": "DEVIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fdt-fiat-dao-token",
+      "rank": 3158,
+      "name": "FIAT DAO Token",
+      "symbol": "FDT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "stake-xdai-stake",
+      "rank": 3160,
+      "name": "xDAI Stake",
+      "symbol": "STAKE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fyni-fyni-ai-by-virtuals",
+      "rank": 3161,
+      "name": "Fyni AI by Virtuals",
+      "symbol": "FYNI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "trisig-tri-sigma",
+      "rank": 3162,
+      "name": "Tri Sigma",
+      "symbol": "TRISIG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "flay-flayer",
+      "rank": 3163,
+      "name": "Flayer",
+      "symbol": "FLAY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ava-ava-chiang-mai-night-safari-ava",
+      "rank": 3164,
+      "name": "AVA Chiang Mai Night Safari (AVA)",
+      "symbol": "AVA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cool-coolcat",
+      "rank": 3165,
+      "name": "coolcat",
+      "symbol": "COOL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rtx-ratex",
+      "rank": 3166,
+      "name": "RateX",
+      "symbol": "RTX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "aionix-aionix-the-hub-of-ai",
+      "rank": 3167,
+      "name": "Aionix, the Hub of AI",
+      "symbol": "AIONIX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pumpit-bogdanoff",
+      "rank": 3168,
+      "name": "BOGDANOFF",
+      "symbol": "PUMPIT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cgx-chill-guy-xmas",
+      "rank": 3169,
+      "name": "Chill Guy Xmas",
+      "symbol": "CGX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "zex-zex",
+      "rank": 3170,
+      "name": "ZEX",
+      "symbol": "ZEX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shape-the-shape-store",
+      "rank": 3171,
+      "name": "The Shape Store",
+      "symbol": "SHAPE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "izi-izumi-finance",
+      "rank": 3172,
+      "name": "Izumi Finance",
+      "symbol": "IZI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xmusk-merry-christmusk",
+      "rank": 3174,
+      "name": "Merry Christmusk",
+      "symbol": "XMUSK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sx-sx-network",
+      "rank": 3175,
+      "name": "SX Network",
+      "symbol": "SX",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "crp-cropperfinance",
+      "rank": 3155,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "8chan-8chan",
+      "rank": 3157,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "balajis-balajis",
+      "rank": 3159,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mxx-multiplier",
+      "rank": 3173,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2584,
+    "top_rank_covered": 3175,
+    "next_batch_start_rank": 3176,
+    "next_batch_end_rank": 3200,
+    "rank_frontier_exhausted": false
+  }
+}
