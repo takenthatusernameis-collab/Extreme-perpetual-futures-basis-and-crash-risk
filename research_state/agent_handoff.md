@@ -142,6 +142,13 @@ Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not rep
 
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.
+
+## Activation 4263 completion record (2026-12-25T08:03:25Z)
+- Prior task: frontier advance **v127 (ranks 3176–3200)** — **NOT executed**; clock gate checked first (NOT met). Current UTC 2026-12-25T08:03:25Z < v127 cooldown deadline ≈2026-12-25T11:28:54Z (v126 retrieval 2026-12-25T07:58:53.607517Z; cooldown ≈3.5 h). ~3 h 26 m remaining. No CoinPaprika probe performed for v127. No new admissible source or state change detected.
+- Cheap checks verified: `date -u` = 2026-12-25T08:03:25Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output); `git diff --check` exit 0; v126 on-disk sha256 `427e73fd9d033a95ba81ce0d24640d0768d9f6fa7cc9233a87146d7472327a96` matches; v126 script sha256 `6ee8efb1b2f557106d5dbee0c5c74f7fe41fc2d33fe37b31c69ee4da6235f70c` matches; v126 cursor `discovered_id_count` 2584 / `top_rank_covered` 3175 / next batch 3176–3200 / `rank_frontier_exhausted` false; v127 artifact and `scripts/advance_frontier_v127.py` absent (expected); v126 confirmed newest.
+- State unchanged. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
+- Activation 4264 pending: same clock gate; re-check at/after ≈2026-12-25T11:28:54Z for frontier advance v127 (ranks 3176–3200), next batch 3201–3225 after v127.
+- Initial task message for 4264 written to `research_state/agent_task_message.md` at operator request.
 ## Activation 4207 completion record (2026-12-23T22:11:21Z)
 - Prior task: frontier advance **v121 (ranks 3026–3050)** — **NOT executed**; clock gate checked first (NOT met). Current UTC 2026-12-23T22:11:21Z < v121 cooldown deadline ≈2026-12-24T01:36:13Z (v120 retrieval 2026-12-23T22:06:13.369242Z; cooldown ≈3.5 h). ~3 h 25 m remaining. No CoinPaprika probe performed for v121. No new admissible source or state change detected.
 - Cheap checks verified: `date -u` = 2026-12-23T22:11:21Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output); `git diff --check` exit 0; frontier v120 on-disk sha256 `90467310e7d49ff758b38b1db45a6ad1119ac375dbbbcf0929c1489a6603aca5` matches; v120 script sha256 `f007d4d951715e6830a3d7a4898b53355c9c193bd339128469f1b1a736dc5011` matches; v120 cursor `discovered_id_count` 2476 / `top_rank_covered` 3025 / next batch 3026–3050 / `rank_frontier_exhausted` false; v121 artifact and `scripts/advance_frontier_v121.py` absent (expected); v120 confirmed newest.
