@@ -1,0 +1,207 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V125",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-25T01:29:44.193105Z",
+  "task_activation": 4250,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V124",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-25T01:29:44.193105Z",
+    "response_sha256": "a382d1c336255a68c61951566df50a992da19a068a6810fc9df40c7d40aeb017",
+    "total_items_in_response": 63151,
+    "ranked_items_in_response": 12005
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3126,
+      3150
+    ],
+    "known_ids_before_dedup": 2542,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 21,
+    "duplicates_skipped_count": 4,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "pinkm-pinkmoon",
+      "rank": 3126,
+      "name": "PinkMoon",
+      "symbol": "PINKM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "chat-openchat",
+      "rank": 3127,
+      "name": "OpenChat",
+      "symbol": "CHAT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "paws-paws",
+      "rank": 3129,
+      "name": "Paws",
+      "symbol": "PAWS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xpi-xpi",
+      "rank": 3130,
+      "name": "XPi",
+      "symbol": "XPI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "port-it39s-time-to-full-port",
+      "rank": 3131,
+      "name": "it's time to full port",
+      "symbol": "PORT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ice-decentral-games-ice",
+      "rank": 3133,
+      "name": "Decentral Games ICE",
+      "symbol": "ICE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "flux-datamine-flux",
+      "rank": 3134,
+      "name": "Datamine FLUX",
+      "symbol": "FLUX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "zix-coinzix-token",
+      "rank": 3135,
+      "name": "Coinzix Token",
+      "symbol": "ZIX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ted7-agent-ted",
+      "rank": 3136,
+      "name": "Agent Ted",
+      "symbol": "TED",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "smt-swarm-markets",
+      "rank": 3137,
+      "name": "Swarm Markets",
+      "symbol": "SMT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "clap-clapcat",
+      "rank": 3138,
+      "name": "CLAPCAT",
+      "symbol": "$CLAP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "alice-adaptlearnintellectcompanyengine",
+      "rank": 3139,
+      "name": "AdaptLearnIntellectCompanyEngine",
+      "symbol": "ALICE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "agixt-agixt",
+      "rank": 3140,
+      "name": "AGiXT",
+      "symbol": "AGIXT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "skrt-skrt-token",
+      "rank": 3141,
+      "name": "Sekuritance",
+      "symbol": "SKRT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tuki-tuki",
+      "rank": 3142,
+      "name": "tuki",
+      "symbol": "TUKI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mint-mint-club",
+      "rank": 3143,
+      "name": "Mint Club",
+      "symbol": "MINT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "balto1-balto",
+      "rank": 3146,
+      "name": "BALTO",
+      "symbol": "BALTO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tada-ta-da",
+      "rank": 3147,
+      "name": "Ta-da",
+      "symbol": "TADA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "stc-satoshi-island",
+      "rank": 3148,
+      "name": "Satoshi Island",
+      "symbol": "STC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "treeincat-tree-stuck-in-cat",
+      "rank": 3149,
+      "name": "Tree stuck in cat",
+      "symbol": "TREEINCAT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "beets-beethoven-x",
+      "rank": 3150,
+      "name": "Beets",
+      "symbol": "BEETS",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "godcat-godcatexplodingkittens",
+      "rank": 3128,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "kima-kima",
+      "rank": 3132,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "maps-maps",
+      "rank": 3144,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "bbf-bubblefong",
+      "rank": 3145,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2563,
+    "top_rank_covered": 3150,
+    "next_batch_start_rank": 3151,
+    "next_batch_end_rank": 3175,
+    "rank_frontier_exhausted": false
+  }
+}

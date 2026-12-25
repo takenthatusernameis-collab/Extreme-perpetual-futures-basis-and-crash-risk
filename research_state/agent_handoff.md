@@ -2999,3 +2999,14 @@ Report only verified findings. Do not commit unless explicitly asked.
 - State unchanged. Full gates not re-run per v1.1 addendum (no code/test/config/frontier change). No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
 - Activation 4250 pending: same clock gate; re-check at/after ≈2026-12-25T00:53:30Z for frontier advance v125 (ranks 3126–3150), next batch 3151–3175 after v125.
 - Initial task message for 4250 written to `research_state/agent_task_message.md` at operator request.
+
+## Activation 4250 completion record (2026-12-25T01:29:44Z)
+- Prior task: frontier advance **v125 (ranks 3126–3150)** — **EXECUTED**; clock gate met (current UTC 2026-12-25T01:29:35Z ≥ v125 deadline ≈2026-12-25T00:53:30Z; v124 retrieval 2026-12-24T21:23:30.218544Z, cooldown ≈3.5 h).
+- Fresh CoinPaprika `/v1/coins` retrieval at 2026-12-25T01:29:44.193105Z, `response_sha256` `a382d1c336255a68c61951566df50a992da19a068a6810fc9df40c7d40aeb017`; `total_items_in_response` 63151, `ranked_items_in_response` 12005 (was 12,156 at v124; count varies per retrieval, recorded here).
+- Dedup against reconstructed v1–v124 known-id union = 2542 known ids. Window items 25; net new candidates 21; duplicates skipped 4; symbol collisions 0.
+- Wrote `research_state/universe_frontier_advance_v125.json` (artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V125`, status `rank_unverified_discovery_only`, `task_activation` 4250) and `scripts/advance_frontier_v125.py`. On-disk file sha256 `e36b69b42d54a91ddb3efef68ef3176d7c761fc7ac4275b802f34dd67dff9d5b`; compact content sha256 `9ffc10b515b0b8fd11be92714b11f0bbab23dab619801eb4b9c2a394f4bf4a76`; script sha256 `e2adea15528d92a69d695c0a28329515b0c375df8599acca3f1a9e0d6ccf6c77`. No self-referential hash fields stored.
+- Cursor: `discovered_id_count` 2563, `top_rank_covered` 3150, next batch 3151–3175, `rank_frontier_exhausted` false.
+- Required checks: `python3 scripts/generate_grid_manifest.py --output /tmp/basis-grid-manifest.json` → 324 cells, config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; `.venv/bin/python -m pytest -q tests` → 18 passed; `git diff --check` exit 0. Config sha256 unchanged `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16`.
+- State: new v125 artifact/script untracked pending operator commit instruction; no frozen edit, no commit made. Do not commit unless explicitly asked.
+- Activation 4251 pending: clock gate for v126 (ranks 3151–3175) not actionable before ≈2026-12-25T04:59:44Z (v125 retrieval + ≈3.5 h). If before then and no state change, cheap check then NO-OP per v1.1 addendum.
+- Initial task message for 4251 written to `research_state/agent_task_message.md` at operator request.
