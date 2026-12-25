@@ -1,0 +1,199 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V128",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-25T20:49:15.473890Z",
+  "task_activation": 4283,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V127",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-25T20:49:15.473890Z",
+    "response_sha256": "c6b471673e11101d325b5b1e37a567bf83ccbf7f8a0c2847708d1d4dc9473aa7",
+    "total_items_in_response": 63151,
+    "ranked_items_in_response": 11878
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3201,
+      3225
+    ],
+    "known_ids_before_dedup": 2600,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 17,
+    "duplicates_skipped_count": 8,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "voltx-volatilityx",
+      "rank": 3201,
+      "name": "VolatilityX",
+      "symbol": "VOLTX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "eth6900-eth6900",
+      "rank": 3202,
+      "name": "ETH6900",
+      "symbol": "ETH6900",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fred3-first-convicted-raccon",
+      "rank": 3203,
+      "name": "First Convicted RACCON",
+      "symbol": "FRED",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "furm-furmula",
+      "rank": 3205,
+      "name": "Furmula",
+      "symbol": "FURM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "heehaw-justice-for-heehaw",
+      "rank": 3208,
+      "name": "Justice for HeeHaw",
+      "symbol": "HEEHAW",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gag-gag-token",
+      "rank": 3209,
+      "name": "GAG Token",
+      "symbol": "GAG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "arc-advanced-technology-coin",
+      "rank": 3210,
+      "name": "Advanced Technology Coin",
+      "symbol": "ARC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "qbit-qubit-1",
+      "rank": 3212,
+      "name": "Qubit",
+      "symbol": "QBIT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vbea-virtubeauty-by-virtuals",
+      "rank": 3213,
+      "name": "VirtuBeauty by Virtuals",
+      "symbol": "VBEA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "idrt-rupiah-token",
+      "rank": 3214,
+      "name": "Rupiah Token",
+      "symbol": "IDRT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "primal-primal",
+      "rank": 3215,
+      "name": "PRIMAL",
+      "symbol": "PRIMAL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "aigmx-generative-market-explorer",
+      "rank": 3216,
+      "name": "Generative Market eXplorer",
+      "symbol": "AIGMX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cpl-caterpillar",
+      "rank": 3217,
+      "name": "CATERPILLAR",
+      "symbol": "CPL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mxm-mixmob",
+      "rank": 3218,
+      "name": "MixMob",
+      "symbol": "MXM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "forex-handlefi",
+      "rank": 3220,
+      "name": "handle.fi",
+      "symbol": "FOREX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "clo-cloudland",
+      "rank": 3223,
+      "name": "Cloudland",
+      "symbol": "CLO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "logx-logx-network",
+      "rank": 3225,
+      "name": "LogX Network",
+      "symbol": "LOGX",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "raven-raven-protocol",
+      "rank": 3204,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "supercycle-supercyclereal",
+      "rank": 3206,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "wait-hourglass",
+      "rank": 3207,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "grail-camelot-token",
+      "rank": 3211,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "auto-auto",
+      "rank": 3219,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mystery-mystery",
+      "rank": 3221,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "blormmy-blormmy",
+      "rank": 3222,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "bone-bone-token",
+      "rank": 3224,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2617,
+    "top_rank_covered": 3225,
+    "next_batch_start_rank": 3226,
+    "next_batch_end_rank": 3250,
+    "rank_frontier_exhausted": false
+  }
+}

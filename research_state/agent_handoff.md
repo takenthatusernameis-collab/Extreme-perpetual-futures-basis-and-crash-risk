@@ -1,4 +1,4 @@
-# Agent handoff (EBCR-001) — activation 4279
+# Agent handoff (EBCR-001) — activation 4283
 
 ## Read first (required)
 - `research_state/agent_handoff.md` — activation 3837 completion record appended (2026-12-14T17:26:51Z). See also `research_state/agent_task_message.md` (activation 3837, prior task).
@@ -3247,3 +3247,14 @@ Report only verified findings. Do not commit unless explicitly asked.
 - State unchanged. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
 - Activation 4283 pending: same clock gate; re-check at/after ≈2026-12-25T19:01:20Z for frontier advance v128 (ranks 3201–3225), next batch 3226–3250 after v128.
 - Initial task message for 4283 written to `research_state/agent_task_message.md` at operator request.
+
+## Activation 4283 completion record (2026-12-25T20:49:15Z)
+- Prior task: frontier advance **v128 (ranks 3201–3225)** — **EXECUTED**; clock gate met (current UTC 2026-12-25T20:48:35Z ≥ v128 cooldown deadline ≈2026-12-25T19:01:20Z; v127 retrieval 2026-12-25T15:31:20.171195Z, cooldown ≈3.5 h).
+- Fresh CoinPaprika `/v1/coins` retrieval at 2026-12-25T20:49:15.473890Z, `response_sha256` `c6b471673e11101d325b5b1e37a567bf83ccbf7f8a0c2847708d1d4dc9473aa7`; `total_items_in_response` 63151, `ranked_items_in_response` 11878 (was 12,098 at v127 — count varies per retrieval, recorded here).
+- Dedup against reconstructed v1–v127 known-id union = 2600 known ids. Window items 25; net new candidates 17; duplicates skipped 8; symbol collisions 0.
+- Wrote `research_state/universe_frontier_advance_v128.json` (artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V128`, status `rank_unverified_discovery_only`, `task_activation` 4283) and `scripts/advance_frontier_v128.py`. File sha256 `93085a3f0e21ee83c88e7432ecf5561f7a555fd38d47927d6e821669f160f29b`; script sha256 `35c49cafeb2000ecdfd7bacdc38a1fafe7e5c66efbed714b1cfafb64ef2614b1`; compact content sha256 `3131357ef8ef229e2fde84268807c7d9e4ff2f7a42f63fa2d1fa70512ae0c28e`. No self-referential hash fields stored.
+- Cursor: `discovered_id_count` 2617, `top_rank_covered` 3225, next batch 3226–3250, `rank_frontier_exhausted` false.
+- Required checks (deliverable produced): `python3 scripts/generate_grid_manifest.py --output /tmp/basis-grid-manifest.json` → 324 cells, config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; `.venv/bin/python -m pytest -q tests` → 18 passed; `git diff --check` exit 0. Config sha256 unchanged `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16`; v127 file sha256 unchanged `32af627c63672848e34df576b38a62d7d554d7c8570875222f32a80b254e16ba`.
+- State: new v128 artifact/script untracked pending operator commit instruction; no frozen edit, no commit made. Do not commit unless explicitly asked.
+- Activation 4284 pending: clock gate for v129 (ranks 3226–3250) not actionable before ≈2026-12-26T00:19:15Z (v128 retrieval + ≈3.5 h). If before then and no state change, cheap check then NO-OP per v1.1 addendum.
+- Initial task message for 4284 written to `research_state/agent_task_message.md` at operator request.
