@@ -1,4 +1,4 @@
-# Agent handoff (EBCR-001) — activation 4283
+# Agent handoff (EBCR-001) — activation 4286
 
 ## Read first (required)
 - `research_state/agent_handoff.md` — activation 3837 completion record appended (2026-12-14T17:26:51Z). See also `research_state/agent_task_message.md` (activation 3837, prior task).
@@ -3272,3 +3272,12 @@ Report only verified findings. Do not commit unless explicitly asked.
 - State unchanged. Full gates not re-run per v1.1 addendum (no code/test/config/frontier change); last verified at activation 4283: 324 cells / 18 passed (manifest regeneration → 324 cells, config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; pytest 18 passed). No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
 - Activation 4286 pending: same clock gate; re-check at/after ≈2026-12-26T00:19:15Z for frontier advance v129 (ranks 3226–3250), next batch 3251–3275 after v129. Before executing, re-read the latest frontier artifact; if v129 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
 - Initial task message for 4286 written to `research_state/agent_task_message.md` at operator request.
+
+## Activation 4286 completion record (2026-12-25T20:56:07Z)
+- Prior task: frontier advance **v129 (ranks 3226–3250)** — **NOT executed**; clock gate checked first (NOT met). Current UTC 2026-12-25T20:56:07Z < v129 cooldown deadline ≈2026-12-26T00:19:15Z (v128 retrieval 2026-12-25T20:49:15.473890Z; cooldown ≈3.5 h). ~3 h 23 m remaining. No CoinPaprika probe performed for v129. No new admissible source or state change detected: workflow diagnostics last captured 2026-12-25T20:48:04Z (run 51807448490, head_sha f22343e1), before the v128 retrieval at 20:49:15.473890Z; no v129-or-newer frontier artifact and no source event after v128.
+- Cheap checks verified: `date -u` = 2026-12-25T20:56:07Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output before this handoff/task-message update); `git diff --check` exit 0; frontier v128 artifact sha256 `93085a3f0e21ee83c88e7432ecf5561f7a555fd38d47927d6e821669f160f29b` matches; v128 script sha256 `35c49cafeb2000ecdfd7bacdc38a1fafe7e5c66efbed714b1cfafb64ef2614b1` matches; v128 cursor `discovered_id_count` 2617 / `top_rank_covered` 3225 / next batch 3226–3250 / `rank_frontier_exhausted` false; v129 artifact and `scripts/advance_frontier_v129.py` absent (expected); v128 confirmed newest (`ls … | sort -V | tail -2` → v127/v128).
+- Classification: **NO-OP** per v1.1 addendum — gate closed and all relevant identities unchanged (config, v128 artifact/script hashes and cursor, registry, frozen artifacts, code/tests). No durable_state_upkeep artifact created; grid manifest not regenerated; full pytest suite not re-run; no frozen edit; no frontier artifact; no commit. Do not commit unless explicitly asked.
+- State unchanged. Last full-gate verification at activation 4283: 324 cells / 18 passed (manifest regeneration → 324 cells, config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; pytest 18 passed).
+- Handoff header corrected from the stale 4283 to 4286 so the header points at this activation's record.
+- Activation 4287 pending: same clock gate; re-check at/after ≈2026-12-26T00:19:15Z for frontier advance v129 (ranks 3226–3250), next batch 3251–3275 after v129. Before executing, re-read the latest frontier artifact; if v129 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
+- Clear initial task message for 4287 written to `research_state/agent_task_message.md` at operator request.
