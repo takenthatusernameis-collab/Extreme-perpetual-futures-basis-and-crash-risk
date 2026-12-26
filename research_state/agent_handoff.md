@@ -153,6 +153,13 @@ Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not rep
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.
 
+## Activation 4314 completion record (2026-12-26T18:31:05Z)
+- Prior task: frontier advance **v133 (ranks 3326–3350)** — **NOT executed**; clock gate checked first (NOT met). Current UTC 2026-12-26T18:31:05Z < v133 cooldown deadline ≈2026-12-26T21:56:36Z (v132 retrieval 2026-12-26T18:26:36.017274Z; cooldown ≈3.5 h). ~3 h 25 m remaining. No CoinPaprika probe performed for v133. No new admissible source or state change detected.
+- Cheap checks verified: `date -u` = 2026-12-26T18:31:05Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output); `git diff --check` exit 0; v132 on-disk sha256 `b544f65fa756ce4e51c2feac48d05c382c0e98ccbfa3129781d0f955478f2f56` matches; v132 script sha256 `50e1de0935b69e8c7451ef869996867e8394a5af08de181a46726e41cc9f4fc6` matches; v132 cursor `discovered_id_count` 2681 / `top_rank_covered` 3325 / next batch 3326–3350 / `rank_frontier_exhausted` false; v133 artifact and `scripts/advance_frontier_v133.py` absent (expected); v132 confirmed newest.
+- State unchanged. Full gates not re-run per v1.1 addendum (no code/test/config/frontier change); last verified at activation 4312: 324 cells / 18 passed. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
+- Activation 4315 pending: same clock gate; re-check at/after ≈2026-12-26T21:56:36Z for frontier advance v133 (ranks 3326–3350), next batch 3351–3375 after v133.
+- Initial task message for 4315 written to `research_state/agent_task_message.md` at operator request.
+
 ## Activation 4312 completion record (2026-12-26T18:26:36Z)
 - Prior task: frontier advance **v132 (ranks 3301–3325)** — **EXECUTED**; clock gate met (current UTC 2026-12-26T18:26:27Z ≥ v132 deadline ≈2026-12-26T17:14:06Z; v131 retrieval 2026-12-26T13:44:06.075140Z, cooldown ≈3.5 h).
 - Fresh CoinPaprika `/v1/coins` retrieval at 2026-12-26T18:26:36.017274Z, `response_sha256` `a93e6c53eb5e928cdb6378e773eceb42e0b96893a58c4f40b9d91d3ae6a50e32`; `total_items_in_response` 63151, `ranked_items_in_response` 11351.
