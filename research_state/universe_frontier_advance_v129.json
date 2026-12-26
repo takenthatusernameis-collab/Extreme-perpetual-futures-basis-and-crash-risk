@@ -1,0 +1,195 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V129",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-26T00:41:27.184160Z",
+  "task_activation": 4287,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V128",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-26T00:41:27.184160Z",
+    "response_sha256": "0ccb024478f2b574392f1ae3e8c76ab945617216c82d1c1362df5ab4d00b7c7f",
+    "total_items_in_response": 63151,
+    "ranked_items_in_response": 11861
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3226,
+      3250
+    ],
+    "known_ids_before_dedup": 2617,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 15,
+    "duplicates_skipped_count": 10,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "ai4-ai-recursive-superintelligence",
+      "rank": 3226,
+      "name": "AI\u2074 | Recursive Superintelligence",
+      "symbol": "AI4",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gorilla4-gorilla",
+      "rank": 3228,
+      "name": "GORILLA",
+      "symbol": "GORILLA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "spore-spore",
+      "rank": 3229,
+      "name": "Spore",
+      "symbol": "SPORE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fury1-engines-of-fury",
+      "rank": 3232,
+      "name": "Engines of Fury",
+      "symbol": "FURY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "poshi-purple-toshi",
+      "rank": 3235,
+      "name": "Purple Toshi",
+      "symbol": "POSHI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hanta-hantavirus",
+      "rank": 3237,
+      "name": "Hantavirus",
+      "symbol": "HANTA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "qom-shiba-predator",
+      "rank": 3238,
+      "name": "Shiba Predator",
+      "symbol": "QOM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "coc-coin-of-the-champions",
+      "rank": 3239,
+      "name": "Coin of the champions",
+      "symbol": "COC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "stacy-giga-stacy",
+      "rank": 3240,
+      "name": "Giga Stacy",
+      "symbol": "STACY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "flat-flat-earth-coin",
+      "rank": 3241,
+      "name": "Flat Earth Coin",
+      "symbol": "FLAT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xbbx-bitblocksdao",
+      "rank": 3244,
+      "name": "BitblocksDAO",
+      "symbol": "XBBX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kart-henlo-kart",
+      "rank": 3245,
+      "name": "Henlo Kart",
+      "symbol": "KART",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "joi-joi",
+      "rank": 3247,
+      "name": "Joi",
+      "symbol": "JOI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "flnchy-flaunchy",
+      "rank": 3248,
+      "name": "Flaunchy",
+      "symbol": "FLNCHY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sone-sbercoinone",
+      "rank": 3250,
+      "name": "SbercoinOne",
+      "symbol": "SONE",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "kysol-kyros-restaked-sol",
+      "rank": 3227,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "buz-buz-economy",
+      "rank": 3230,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "hedge1-hedgefi",
+      "rank": 3231,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "flux-datamine-flux",
+      "rank": 3233,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "startup-startup",
+      "rank": 3234,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "zlw-zelwin",
+      "rank": 3236,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "sani-sanin-inu",
+      "rank": 3242,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "btm-bitmark",
+      "rank": 3243,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "andyman-andyman",
+      "rank": 3246,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mist-mist",
+      "rank": 3249,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2632,
+    "top_rank_covered": 3250,
+    "next_batch_start_rank": 3251,
+    "next_batch_end_rank": 3275,
+    "rank_frontier_exhausted": false
+  }
+}
