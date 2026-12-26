@@ -1,0 +1,199 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V133",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-26T22:15:49.078840Z",
+  "task_activation": 4322,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V132",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-26T22:15:49.078840Z",
+    "response_sha256": "1fe21a372294c4e09edda89afdadef3e3e92b4ac38e32ad48e71fe687faf0492",
+    "total_items_in_response": 63151,
+    "ranked_items_in_response": 11238
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3326,
+      3350
+    ],
+    "known_ids_before_dedup": 2681,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 17,
+    "duplicates_skipped_count": 8,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "stonks8-stonks",
+      "rank": 3327,
+      "name": "STONKS",
+      "symbol": "STONKS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bccoin-blackcardcoin",
+      "rank": 3328,
+      "name": "BlackCardCoin",
+      "symbol": "BCCOIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "taddy-daddy-trump",
+      "rank": 3329,
+      "name": "DADDY TRUMP",
+      "symbol": "TADDY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "moca-museum-of-crypto-art",
+      "rank": 3331,
+      "name": "Museum of Crypto Art",
+      "symbol": "MOCA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "skill-cryptoblades",
+      "rank": 3333,
+      "name": "CryptoBlades",
+      "symbol": "SKILL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rcade-rcade-network",
+      "rank": 3336,
+      "name": "RCADE Network",
+      "symbol": "RCADE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wif-wif-secondchance",
+      "rank": 3337,
+      "name": "Wif - SecondChance",
+      "symbol": "WIF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "higgs-higgspad",
+      "rank": 3338,
+      "name": "Higgspad",
+      "symbol": "HIGGS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pare-pare",
+      "rank": 3339,
+      "name": "Pare",
+      "symbol": "PARE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kitnet-kitnet-token",
+      "rank": 3340,
+      "name": "Kitnet Token",
+      "symbol": "KITNET",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shibsc-shiba-bsc",
+      "rank": 3341,
+      "name": "SHIBA BSC",
+      "symbol": "SHIBSC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cheyenne-cheyenne",
+      "rank": 3342,
+      "name": "Cheyenne",
+      "symbol": "CHEYENNE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "car-central-african-republic-meme",
+      "rank": 3343,
+      "name": "Central African Republic Meme",
+      "symbol": "CAR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "spo-spores-network",
+      "rank": 3344,
+      "name": "Spores Network",
+      "symbol": "SPO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lrn-loopring-neo",
+      "rank": 3345,
+      "name": "Loopring [NEO]",
+      "symbol": "LRN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "earn-hold",
+      "rank": 3348,
+      "name": "HOLD",
+      "symbol": "EARN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "harambe-harambe-on-solana",
+      "rank": 3350,
+      "name": "Harambe on Solana",
+      "symbol": "HARAMBE",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "cdb-zenkoku",
+      "rank": 3326,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ala-alanyaspor-fan-token",
+      "rank": 3330,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mystery-mystery",
+      "rank": 3332,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "babyshark1-baby-shark-meme",
+      "rank": 3334,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "qom-shiba-predator",
+      "rank": 3335,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "loa-league-of-ancients",
+      "rank": 3346,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "gua-superfortune",
+      "rank": 3347,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "yooshi-yooshi",
+      "rank": 3349,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2698,
+    "top_rank_covered": 3350,
+    "next_batch_start_rank": 3351,
+    "next_batch_end_rank": 3375,
+    "rank_frontier_exhausted": false
+  }
+}
