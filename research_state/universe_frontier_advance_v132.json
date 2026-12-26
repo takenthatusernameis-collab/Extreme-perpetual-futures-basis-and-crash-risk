@@ -1,0 +1,199 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V132",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-26T18:26:36.017274Z",
+  "task_activation": 4312,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V131",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-26T18:26:36.017274Z",
+    "response_sha256": "a93e6c53eb5e928cdb6378e773eceb42e0b96893a58c4f40b9d91d3ae6a50e32",
+    "total_items_in_response": 63151,
+    "ranked_items_in_response": 11351
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3301,
+      3325
+    ],
+    "known_ids_before_dedup": 2664,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 17,
+    "duplicates_skipped_count": 8,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "cyt-coinary-token",
+      "rank": 3302,
+      "name": "Coinary Token",
+      "symbol": "CYT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "noot-noot-ordinals",
+      "rank": 3304,
+      "name": "NOOT (Ordinals)",
+      "symbol": "NOOT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "katy-katymemecom",
+      "rank": 3305,
+      "name": "KatyMEME.com",
+      "symbol": "KATY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ishi-ishi-go",
+      "rank": 3306,
+      "name": "Ishi Go",
+      "symbol": "ISHI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pemdas-chad-grammatical-model-launch",
+      "rank": 3307,
+      "name": "Chad Grammatical Model Launch",
+      "symbol": "PEMDAS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cps-cryptostone",
+      "rank": 3308,
+      "name": "Cryptostone",
+      "symbol": "CPS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xla-scala",
+      "rank": 3309,
+      "name": "Scala",
+      "symbol": "XLA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mtos-momoai",
+      "rank": 3311,
+      "name": "MomoAI",
+      "symbol": "MTOS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "akita-akita-bsc",
+      "rank": 3313,
+      "name": "AKITA-BSC",
+      "symbol": "AKITA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "inu-inu",
+      "rank": 3314,
+      "name": "Inu.",
+      "symbol": "INU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pipt-power-index-pool-token",
+      "rank": 3315,
+      "name": "Power Index Pool Token",
+      "symbol": "PIPT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "galien-green-alien",
+      "rank": 3318,
+      "name": "Green Alien",
+      "symbol": "GALIEN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tadc-the-amazing-digital-circus",
+      "rank": 3319,
+      "name": "The Amazing Digital Circus",
+      "symbol": "TADC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dobo-dogebonk",
+      "rank": 3321,
+      "name": "DogeBonk",
+      "symbol": "DOBO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "verdis-free-republic-of-verdis",
+      "rank": 3323,
+      "name": "Free Republic of Verdis",
+      "symbol": "VERDIS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dgln-dogelana",
+      "rank": 3324,
+      "name": "Dogelana",
+      "symbol": "DGLN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "conv-convergence",
+      "rank": 3325,
+      "name": "Convergence",
+      "symbol": "CONV",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "sendor-sendor",
+      "rank": 3301,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "elx-elixir",
+      "rank": 3303,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "aria-aria",
+      "rank": 3310,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mmit-mangoman-intelligent",
+      "rank": 3312,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "paws-paws",
+      "rank": 3316,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "txjp-tenx-community-japan",
+      "rank": 3317,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "p-pike-finance",
+      "rank": 3320,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "tru-truefi",
+      "rank": 3322,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2681,
+    "top_rank_covered": 3325,
+    "next_batch_start_rank": 3326,
+    "next_batch_end_rank": 3350,
+    "rank_frontier_exhausted": false
+  }
+}
