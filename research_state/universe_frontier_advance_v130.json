@@ -1,0 +1,195 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V130",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-26T06:42:40.654573Z",
+  "task_activation": 4296,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V129",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-26T06:42:40.654573Z",
+    "response_sha256": "9ef0fc476fb60aff17fe3a4469fe71b51ff0d6f4c6098b74793300add04bdec8",
+    "total_items_in_response": 63151,
+    "ranked_items_in_response": 11830
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3251,
+      3275
+    ],
+    "known_ids_before_dedup": 2632,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 15,
+    "duplicates_skipped_count": 10,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "potus-giga-potus",
+      "rank": 3251,
+      "name": "Giga POTUS",
+      "symbol": "POTUS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "okayeg-okayeg",
+      "rank": 3252,
+      "name": "Okayeg",
+      "symbol": "OKAYEG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "santino-luce-dog",
+      "rank": 3254,
+      "name": "Luce Dog",
+      "symbol": "SANTINO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "l8cap-late-capitalism",
+      "rank": 3255,
+      "name": "Late Capitalism",
+      "symbol": "L8CAP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "surf-surffinance",
+      "rank": 3257,
+      "name": "Surf.Finance",
+      "symbol": "SURF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "chta-cheetahcoin",
+      "rank": 3260,
+      "name": "Cheetahcoin",
+      "symbol": "CHTA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "powsche-powsche",
+      "rank": 3261,
+      "name": "Powsche",
+      "symbol": "POWSCHE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "molecular-molecular-entity",
+      "rank": 3264,
+      "name": "Molecular Entity",
+      "symbol": "MOLECULAR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fu-fu-coin",
+      "rank": 3266,
+      "name": "FU coin",
+      "symbol": "FU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cat20-catcoin",
+      "rank": 3269,
+      "name": "Catcoin",
+      "symbol": "CAT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rmt-remint",
+      "rank": 3270,
+      "name": "Remint",
+      "symbol": "RMT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "habibi-habibi-sol",
+      "rank": 3271,
+      "name": "Habibi (Sol)",
+      "symbol": "HABIBI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "moge-moge",
+      "rank": 3273,
+      "name": "Moge",
+      "symbol": "MOGE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dxy-us-degen-index-6900",
+      "rank": 3274,
+      "name": "US Degen Index 6900",
+      "symbol": "DXY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "choctopus-choctopus",
+      "rank": 3275,
+      "name": "Choctopus",
+      "symbol": "CHOCTOPUS",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "brett2-brett",
+      "rank": 3253,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "fckn-fried-chicken",
+      "rank": 3256,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "bscpad-bscpad",
+      "rank": 3258,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "cat-catcoin-bsc",
+      "rank": 3259,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "xtag-xhashtag",
+      "rank": 3262,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "cone-bitcone",
+      "rank": 3263,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mpl-maple-finance",
+      "rank": 3265,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "bg-beast-games",
+      "rank": 3267,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "croak-croakey",
+      "rank": 3268,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "pillzumi-pillzumi",
+      "rank": 3272,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2647,
+    "top_rank_covered": 3275,
+    "next_batch_start_rank": 3276,
+    "next_batch_end_rank": 3300,
+    "rank_frontier_exhausted": false
+  }
+}
