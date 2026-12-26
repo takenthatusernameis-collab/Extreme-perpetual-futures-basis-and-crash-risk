@@ -1,7 +1,7 @@
 # Agent handoff (EBCR-001) — activation 4304
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4305** completion record (2026-12-26T13:50:30Z), classified NO-OP (v132 clock gate not met); the operator also requested this handoff/task-message update. See also `research_state/agent_task_message.md` (initial task message for the next activation, 4306).
+- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4306** completion record (2026-12-26T13:52:05Z), classified NO-OP (v132 clock gate not met); the operator also requested this handoff/task-message update. See also `research_state/agent_task_message.md` (initial task message for the next activation, 4307).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -3437,3 +3437,11 @@ Report only verified findings. Do not commit unless explicitly asked.
 - State unchanged. Full gates not re-run per v1.1 addendum (no code/test/config/frontier change); last verified at activation 4303: 324 cells / 18 passed. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
 - Activation 4306 pending: same clock gate; re-check at/after ≈2026-12-26T17:14:06Z for frontier advance v132 (ranks 3301–3325), next batch 3326–3350 after v132.
 - Initial task message for 4306 written to `research_state/agent_task_message.md` at operator request.
+
+## Activation 4306 completion record (2026-12-26T13:52:05Z)
+- Prior task: frontier advance **v132 (ranks 3301–3325)** — **NOT executed**; clock gate checked first (NOT met). Current UTC 2026-12-26T13:52:05Z < v132 cooldown deadline ≈2026-12-26T17:14:06Z (v131 retrieval 2026-12-26T13:44:06.075140Z; cooldown ≈3.5 h). ~3 h 22 m remaining. No CoinPaprika probe performed for v132. No new admissible source or state change detected.
+- Cheap checks verified: `date -u` = 2026-12-26T13:52:05Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output apart from this handoff/task-message update); `git diff --check` exit 0; frontier v131 artifact sha256 `f821f495afd6b315b619ed8db82f1e302be856d0845cf571f32840d5e6fd75c4` matches; v131 script sha256 `fde0079c15705820565a6e1d179bfc52478c7f172943bc67d6a6e04012c840c3` matches; v131 cursor re-read from artifact: `discovered_id_count` 2664 / `top_rank_covered` 3300 / next batch 3301–3325 / `rank_frontier_exhausted` false; v132 artifact and `scripts/advance_frontier_v132.py` absent (expected); v131 confirmed newest.
+- Classification: **NO-OP** per v1.1 addendum — gate closed and all relevant identities unchanged (config, v131 artifact/script hashes and cursor, registry, frozen artifacts, code/tests). No durable_state_upkeep artifact created; grid manifest not regenerated; full pytest suite not re-run; no frozen edit; no frontier artifact; no commit. The handoff header, this record, and the next task message were updated at operator request (the only requested state change).
+- State unchanged. Last full-gate verification at activation 4303: 324 cells / 18 passed (v131 delivery at 4303 also recorded 324 cells / 18 passed). No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
+- Activation 4307 pending: same clock gate; re-check at/after ≈2026-12-26T17:14:06Z for frontier advance v132 (ranks 3301–3325), next batch 3326–3350 after v132. Before executing, re-read the latest frontier artifact; if v132 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
+- Initial task message for 4307 written to `research_state/agent_task_message.md` at operator request.
