@@ -1,0 +1,199 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V131",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-26T13:44:06.075140Z",
+  "task_activation": 4303,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V130",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-26T13:44:06.075140Z",
+    "response_sha256": "b625ef25f8ad258c9438810e9aa255eab872e374a8aca7352ca098301f5c4fb2",
+    "total_items_in_response": 63151,
+    "ranked_items_in_response": 11349
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3276,
+      3300
+    ],
+    "known_ids_before_dedup": 2647,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 17,
+    "duplicates_skipped_count": 8,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "messenger-koae-kea",
+      "rank": 3276,
+      "name": "Koa\u2019e Kea",
+      "symbol": "MESSENGER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "geoff-geoff",
+      "rank": 3278,
+      "name": "Geoff",
+      "symbol": "GEOFF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hermes-hermes-ai-investment-fund",
+      "rank": 3279,
+      "name": "Hermes AI Investment Fund",
+      "symbol": "HERMES",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hachi-hachi",
+      "rank": 3280,
+      "name": "HACHI",
+      "symbol": "HACHI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cpd-coinspaid",
+      "rank": 3281,
+      "name": "CoinsPaid",
+      "symbol": "CPD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wap-wet-ass-pussy",
+      "rank": 3282,
+      "name": "Wet Ass Pussy",
+      "symbol": "WAP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dvy-divvybet",
+      "rank": 3285,
+      "name": "Divvy.bet",
+      "symbol": "DVY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "realm-realm",
+      "rank": 3286,
+      "name": "Realm",
+      "symbol": "REALM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "taker-taker",
+      "rank": 3289,
+      "name": "Taker",
+      "symbol": "TAKER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nyx-nyx-by-virtuals",
+      "rank": 3290,
+      "name": "Nyx by Virtuals",
+      "symbol": "NYX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rizo-hahayes",
+      "rank": 3292,
+      "name": "HahaYes",
+      "symbol": "RIZO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "game-gamestarter",
+      "rank": 3293,
+      "name": "Gamestarter",
+      "symbol": "GAME",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "solito-solito",
+      "rank": 3294,
+      "name": "SOLITO",
+      "symbol": "SOLITO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "quarm-quarm",
+      "rank": 3296,
+      "name": "quarm",
+      "symbol": "QUARM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "trumpius-trumpius-maximus",
+      "rank": 3297,
+      "name": "Trumpius Maximus",
+      "symbol": "TRUMPIUS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "solana-fartgoatpengubutthole6900ai16z",
+      "rank": 3298,
+      "name": "FartGoatPenguButthole6900ai16z",
+      "symbol": "SOLANA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pac9-america-pac",
+      "rank": 3300,
+      "name": "America Pac",
+      "symbol": "PAC",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "lyn-everlyn-ai",
+      "rank": 3277,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "furm-furmula",
+      "rank": 3283,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "lto-lto-network",
+      "rank": 3284,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "thol-tholana",
+      "rank": 3287,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "klw-killer-whale",
+      "rank": 3288,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "forky1-forky",
+      "rank": 3291,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mogging-mogging",
+      "rank": 3295,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "king10-king",
+      "rank": 3299,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2664,
+    "top_rank_covered": 3300,
+    "next_batch_start_rank": 3301,
+    "next_batch_end_rank": 3325,
+    "rank_frontier_exhausted": false
+  }
+}
