@@ -1,7 +1,7 @@
-# Initial task message — activation 4313 (EBCR-001)
+# Initial task message — activation 4314 (EBCR-001)
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4312** completion record (2026-12-26T18:26:36Z): v132 EXECUTED, v131 delivered at 13:44:06Z.
+- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4313** completion record (2026-12-26T18:27:54Z), classified NO-OP (v133 clock gate not met); v132 EXECUTED at activation 4312 (2026-12-26T18:26:36Z).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` and `resumable-research-operations` before frontier work.
 
@@ -34,11 +34,11 @@ ls scripts/advance_frontier_v*.py | sort -V | tail -2                    # confi
 python3 -c "import json; d=json.load(open('research_state/universe_frontier_advance_v132.json')); print(d['cursor'])"  # expect 2681 / 3325 / 3326-3350 / false
 ```
 
-## Objective (activation 4313), priority order
+## Objective (activation 4314), priority order
 - **(a) Frontier advance v133 — ranks 3326–3350** — ONLY if now ≥ ≈2026-12-26T21:56:36Z. Follow the v132 procedure (`scripts/advance_frontier_v132.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response`.
   - Dedup against the reconstructed v1–v132 known-id union = **2681** known ids. Window items 25 (ranks 3326–3350); record new/duplicates/collisions.
-  - Write `research_state/universe_frontier_advance_v133.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V133`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4313 if executed).
+  - Write `research_state/universe_frontier_advance_v133.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V133`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4314 if executed).
   - Create `scripts/advance_frontier_v133.py` with v133 constants: window 3326–3350, prior artifact V132, known-id reconstruction over v1–v132. Do not reuse the v132 script's hardcoded output path or activation number.
   - Hash fix: after writing, compute and record the exact on-disk file sha256 (payload including trailing newline) as well as compact content sha256. Record on-disk file hash externally in handoff; no self-referential hash fields.
   - Cursor → `discovered_id_count`, `top_rank_covered` 3350, next batch 3351–3375, `rank_frontier_exhausted` false.
