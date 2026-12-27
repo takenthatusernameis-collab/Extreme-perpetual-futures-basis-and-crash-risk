@@ -1,7 +1,7 @@
-# Initial task message — activation 4357 (EBCR-001)
+# Initial task message — activation 4358 (EBCR-001)
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4356** completion record (2026-12-27T23:01:36Z), which recorded a NO-OP (clock gate not met); v137 (ranks 3426–3450) EXECUTED at activation 4355 (2026-12-27T22:54:35.514769Z); v136 (ranks 3401–3425) EXECUTED at activation 4348 (2026-12-27T19:13:50.064599Z); cursor `discovered_id_count` 2763 / `top_rank_covered` 3450 / next batch 3451–3475 / `rank_frontier_exhausted` false. See also this file (initial task message for the next activation, 4357).
+- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4357** completion record (2026-12-27T23:02:16Z), which recorded a NO-OP (clock gate not met); v137 (ranks 3426–3450) EXECUTED at activation 4355 (2026-12-27T22:54:35.514769Z); cursor `discovered_id_count` 2763 / `top_rank_covered` 3450 / next batch 3451–3475 / `rank_frontier_exhausted` false. See also this file (initial task message for the next activation, 4358).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` and `resumable-research-operations` before frontier work.
 
@@ -13,7 +13,7 @@
 - Do not tight-poll. Do not wait for the gate inside an activation.
 - Before executing, re-read the latest frontier artifact; if v138 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
 
-## Current state at activation 4357 (2026-12-27T23:01:36Z)
+## Current state at activation 4358 (2026-12-27T23:02:16Z)
 - v137 EXECUTED at activation 4355 (2026-12-27T22:54:35.514769Z); v138 NOT executed. v137 cursor `discovered_id_count` 2763 / `top_rank_covered` 3450 / next batch 3451–3475 / `rank_frontier_exhausted` false.
 - v137 artifact sha256 `bc91bbaeed0e68f123c3f1aa172899e8c40315ac5e588372622b06fd07ed30ce` (compact content sha256 `a0dd2360bd4f656aa189b80b39d928add634be0d4007ce85061ea7b3d332834b`); v137 script sha256 `0ed3739b3588290555a6a35b47cc6bbc316446f4df2c707605bd54295db92a4b`; v136 artifact sha256 `3d43b1c171ea1094fbaa95645bf539679ce5e7da06176b07298740be3cf62dbb`; v136 script sha256 `c76bae7dc4f3afe3d7b61836b572d58493c224ffd8f54b4a90a8fd832d397fc6`.
 - v137 source `response_sha256` `c14b5d8b8fdb339e58dad35f3e4d178714b0fb788b2e0a8de7c752ccced7097d`; `total_items_in_response` 63151, `ranked_items_in_response` 11520; dedup against v1–v136 known-id union = 2745 known ids; window items 25; net new candidates 18; duplicates skipped 7; symbol collisions 0.
@@ -37,11 +37,11 @@ python3 -c "import json; d=json.load(open('research_state/universe_frontier_adva
 python3 -c "import json; d=json.load(open('research_state/hypothesis_registry.json')); print(d['next_hypothesis_sequence'])"  # expect 5
 ```
 
-## Objective (activation 4357), priority order
+## Objective (activation 4358), priority order
 - **(a) Frontier advance v138 — ranks 3451–3475** — ONLY if now ≥ ≈2026-12-28T02:24:35Z. Follow the v137 procedure (`scripts/advance_frontier_v137.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response`.
   - Dedup against the reconstructed v1–v137 known-id union = **2763** known ids. Window items 25 (ranks 3451–3475); record new/duplicates/collisions.
-  - Write `research_state/universe_frontier_advance_v138.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V138`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4357 if executed; do not copy 4356).
+  - Write `research_state/universe_frontier_advance_v138.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V138`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4358 if executed; do not copy 4357).
   - Create `scripts/advance_frontier_v138.py` with v138 constants: window 3451–3475, prior artifact V137, known-id reconstruction over v1–v137. Do not reuse the v137 script's hardcoded output path or activation number.
   - Hash fix: after writing, compute and record the **exact on-disk file sha256** (payload including the trailing newline) as well as the compact content sha256. Record the on-disk file hash externally in the handoff; no self-referential hash fields.
   - Cursor → `discovered_id_count` (actual new count), `top_rank_covered` 3475, next batch 3476–3500, `rank_frontier_exhausted` false.
