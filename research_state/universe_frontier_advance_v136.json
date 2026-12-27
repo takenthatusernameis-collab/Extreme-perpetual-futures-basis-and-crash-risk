@@ -1,0 +1,197 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V136",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-27T19:13:50.064599Z",
+  "task_activation": 4348,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V135",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-27T19:13:50.064599Z",
+    "response_sha256": "281a82d8c5592469575254967b4f4e8b0d114e2221358ed814cd21d104a8c33c",
+    "total_items_in_response": 63151,
+    "ranked_items_in_response": 11502
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3401,
+      3425
+    ],
+    "known_ids_before_dedup": 2729,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 16,
+    "duplicates_skipped_count": 9,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "phil-phil",
+      "rank": 3401,
+      "name": "Phil",
+      "symbol": "PHIL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sanshu-sanshu-inu",
+      "rank": 3402,
+      "name": "Sanshu Inu",
+      "symbol": "SANSHU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "boring-boringdao",
+      "rank": 3403,
+      "name": "BoringDAO",
+      "symbol": "BORING",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "seam-seamless",
+      "rank": 3406,
+      "name": "Seamless",
+      "symbol": "SEAM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "snor-snor",
+      "rank": 3407,
+      "name": "SNOR",
+      "symbol": "SNOR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "radio-fomo-radio-ai",
+      "rank": 3408,
+      "name": "FOMO RADIO AI",
+      "symbol": "RADIO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ccx-conceal",
+      "rank": 3409,
+      "name": "Conceal",
+      "symbol": "CCX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "memesai-memes-ai",
+      "rank": 3410,
+      "name": "Memes AI",
+      "symbol": "MEMESAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bao-bao-finance-v2",
+      "rank": 3411,
+      "name": "Bao Finance V2",
+      "symbol": "BAO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "aaa-arcadia-finance",
+      "rank": 3413,
+      "name": "Arcadia Finance",
+      "symbol": "AAA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ufi-purefi",
+      "rank": 3414,
+      "name": "PureFi",
+      "symbol": "UFI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "stonkcats-stonk-cats",
+      "rank": 3415,
+      "name": "Stonk Cats",
+      "symbol": "STONKCATS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "smole-smolecoin",
+      "rank": 3419,
+      "name": "smolecoin",
+      "symbol": "SMOLE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tobi-tobi",
+      "rank": 3420,
+      "name": "tobi",
+      "symbol": "TOBI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "void7-the-void",
+      "rank": 3421,
+      "name": "the void",
+      "symbol": "VOID",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ballz-ballz-of-steel",
+      "rank": 3423,
+      "name": "Ballz of Steel",
+      "symbol": "BALLZ",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "solvbtcbbn-solv-protocol-solvbtcbbn",
+      "rank": 3404,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "unsys-uncertain-systems",
+      "rank": 3405,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "lite-liteusd",
+      "rank": 3412,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "jgn-juggernaut7492",
+      "rank": 3416,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dck-dexcheck",
+      "rank": 3417,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "boss-ibiza-final-boss",
+      "rank": 3418,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "doge-baby-doge-baby",
+      "rank": 3422,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "sph-spheroid-universe",
+      "rank": 3424,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "broke-brokecoin",
+      "rank": 3425,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2745,
+    "top_rank_covered": 3425,
+    "next_batch_start_rank": 3426,
+    "next_batch_end_rank": 3450,
+    "rank_frontier_exhausted": false
+  }
+}
