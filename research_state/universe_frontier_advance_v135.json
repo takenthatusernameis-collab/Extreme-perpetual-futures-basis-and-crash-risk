@@ -1,0 +1,193 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V135",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-27T14:50:21.330440Z",
+  "task_activation": 4340,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V134",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-27T14:50:21.330440Z",
+    "response_sha256": "1755bd20cbbe5432ee16b74c91ce9b67fe43081f32c560cb3afdd7c392159174",
+    "total_items_in_response": 63151,
+    "ranked_items_in_response": 11348
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3376,
+      3400
+    ],
+    "known_ids_before_dedup": 2715,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 14,
+    "duplicates_skipped_count": 11,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "lumio-solana-mascot",
+      "rank": 3377,
+      "name": "Solana Mascot",
+      "symbol": "LUMIO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "solholder-solholder",
+      "rank": 3381,
+      "name": "SOLHolder",
+      "symbol": "SOLHOLDER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "joel-joel",
+      "rank": 3384,
+      "name": "Joel",
+      "symbol": "JOEL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "loaf-loaf-cat",
+      "rank": 3386,
+      "name": "LOAF CAT",
+      "symbol": "LOAF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "idrx-idrx",
+      "rank": 3387,
+      "name": "IDRX",
+      "symbol": "IDRX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "unsys-uncertain-systems",
+      "rank": 3388,
+      "name": "Uncertain Systems",
+      "symbol": "UNSYS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "stake1-stakelayer",
+      "rank": 3389,
+      "name": "StakeLayer",
+      "symbol": "STAKE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "jyai-jerry-the-turtle-by-matt-furie",
+      "rank": 3390,
+      "name": "Jerry The Turtle By Matt Furie",
+      "symbol": "JYAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bet-betbase",
+      "rank": 3392,
+      "name": "BetBase",
+      "symbol": "BET",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bdxn-bondex",
+      "rank": 3393,
+      "name": "Bondex",
+      "symbol": "BDXN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "heheh-heheh",
+      "rank": 3394,
+      "name": "heheh",
+      "symbol": "HEHEH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mirror-black-mirror",
+      "rank": 3395,
+      "name": "Black Mirror",
+      "symbol": "MIRROR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "haggord-ps1-hagrid",
+      "rank": 3398,
+      "name": "ps1 hagrid",
+      "symbol": "HAGGORD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "usdcet-usd-coin-wormhole-from-ethereum",
+      "rank": 3400,
+      "name": "USD Coin (Wormhole from Ethereum)",
+      "symbol": "USDCET",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "typh-typhoon-network",
+      "rank": 3376,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "achi-achi",
+      "rank": 3378,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "cato-cato",
+      "rank": 3379,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dx-dxchain-token",
+      "rank": 3380,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "xgn-0xgen",
+      "rank": 3382,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "lock-houdini-swap",
+      "rank": 3383,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "king10-king",
+      "rank": 3385,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "zulu-zulu-network",
+      "rank": 3391,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ava-ava-chiang-mai-night-safari-ava",
+      "rank": 3396,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "corgib-the-corgi-of-polkabridge",
+      "rank": 3397,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "gol-golazo",
+      "rank": 3399,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2729,
+    "top_rank_covered": 3400,
+    "next_batch_start_rank": 3401,
+    "next_batch_end_rank": 3425,
+    "rank_frontier_exhausted": false
+  }
+}
