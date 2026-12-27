@@ -1,7 +1,7 @@
-# Initial task message — activation 4339 (EBCR-001)
+# Initial task message — activation 4340 (EBCR-001)
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4338** completion record (2026-12-27T07:45:12Z), classified NO-OP (v135 clock gate not met); v134 remains EXECUTED (activation 4336, 2026-12-27T07:43:46Z; ranks 3351–3375); `discovered_id_count` 2715 / `top_rank_covered` 3375 / next batch 3376–3400 / `rank_frontier_exhausted` false. See also this file (initial task message for the next activation, 4339).
+- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4339** completion record (2026-12-27T07:49:39Z), classified NO-OP (v135 clock gate not met); v134 remains EXECUTED (activation 4336, 2026-12-27T07:43:46Z; ranks 3351–3375); `discovered_id_count` 2715 / `top_rank_covered` 3375 / next batch 3376–3400 / `rank_frontier_exhausted` false. See also this file (initial task message for the next activation, 4340).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` and `resumable-research-operations` before frontier work.
 
@@ -13,7 +13,7 @@
 - Do not tight-poll. Do not wait for the gate inside an activation.
 - Before executing, re-read the latest frontier artifact; if v135 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
 
-## Current state at activation 4338 (2026-12-27T07:45:12Z)
+## Current state at activation 4339 (2026-12-27T07:49:39Z)
 - v134 EXECUTED at activation 4336 (2026-12-27T07:43:46Z); v135 NOT executed. v134 cursor `discovered_id_count` 2715 / `top_rank_covered` 3375 / next batch 3376–3400 / `rank_frontier_exhausted` false.
 - v134 artifact sha256 `63f480bea6aab6992a408609aac1a9fee89c269095d62537987be5b7198ba9b1`; script sha256 `95cff7b32db0cb5167420ac74043e24ab1b626d30475477483200c3137ddb4fe`; compact content sha256 `3271f10715973d46fcf9a297744e5a1a7171ad23c95291243f249404a3d6938f`.
 - Full gates verified at activation 4336: 324 cells / 18 passed.
@@ -33,11 +33,11 @@ ls scripts/advance_frontier_v*.py | sort -V | tail -2                    # confi
 python3 -c "import json; d=json.load(open('research_state/universe_frontier_advance_v134.json')); print(d['cursor'])"  # expect 2715 / 3375 / 3376-3400 / false
 ```
 
-## Objective (activation 4339), priority order
+## Objective (activation 4340), priority order
 - **(a) Frontier advance v135 — ranks 3376–3400** — ONLY if now ≥ ≈2026-12-27T11:13:46Z. Follow the v134 procedure (`scripts/advance_frontier_v134.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response`.
   - Dedup against the reconstructed v1–v134 known-id union = **2715** known ids. Window items 25 (ranks 3376–3400); record new/duplicates/collisions.
-  - Write `research_state/universe_frontier_advance_v135.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V135`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4339 if executed).
+  - Write `research_state/universe_frontier_advance_v135.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V135`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4340 if executed).
   - Create `scripts/advance_frontier_v135.py` with v135 constants: window 3376–3400, prior artifact V134, known-id reconstruction over v1–v134. Do not reuse the v134 script's hardcoded output path or activation number.
   - Hash fix: after writing, compute and record the exact on-disk file sha256 (payload including trailing newline) as well as compact content sha256. Record on-disk file hash externally in the handoff; no self-referential hash fields.
   - Cursor → `discovered_id_count` (actual new count), `top_rank_covered` 3400, next batch 3401–3425, `rank_frontier_exhausted` false.
