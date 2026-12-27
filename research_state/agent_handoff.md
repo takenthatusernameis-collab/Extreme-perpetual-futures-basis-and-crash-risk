@@ -207,6 +207,13 @@ Report only verified findings. Do not commit unless explicitly asked.
 - Activation 4315 pending: same clock gate; re-check at/after ≈2026-12-26T21:56:36Z for frontier advance v133 (ranks 3326–3350), next batch 3351–3375 after v133.
 - Initial task message for 4315 written to `research_state/agent_task_message.md` at operator request.
 
+## Activation 4337 completion record (2026-12-27T07:44:24Z)
+- Prior task: frontier advance **v135 (ranks 3376–3400)** — **NOT executed**; clock gate checked first (NOT met). Current UTC 2026-12-27T07:44:24Z < v135 cooldown deadline ≈2026-12-27T11:13:46Z (v134 retrieval 2026-12-27T07:43:46.008707Z; cooldown ≈3.5 h). ~3 h 29 m remaining. No CoinPaprika probe performed for v135. No new admissible source or state change detected.
+- Cheap checks verified: `date -u` = 2026-12-27T07:44:24Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (apart from this handoff/task-message update); `git diff --check` exit 0; v134 on-disk sha256 `63f480bea6aab6992a408609aac1a9fee89c269095d62537987be5b7198ba9b1` matches; v134 script sha256 `95cff7b32db0cb5167420ac74043e24ab1b626d30475477483200c3137ddb4fe` matches; v134 cursor `discovered_id_count` 2715 / `top_rank_covered` 3375 / next batch 3376–3400 / `rank_frontier_exhausted` false; v135 artifact and `scripts/advance_frontier_v135.py` absent (expected); v134 confirmed newest.
+- State unchanged. Full gates not re-run per v1.1 addendum (no code/test/config/frontier change); last verified at activation 4336: 324 cells / 18 passed. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
+- Activation 4338 pending: same clock gate; re-check at/after ≈2026-12-27T11:13:46Z for frontier advance v135 (ranks 3376–3400), next batch 3401–3425 after v135.
+- Initial task message for 4338 written to `research_state/agent_task_message.md` at operator request.
+
 ## Activation 4312 completion record (2026-12-26T18:26:36Z)
 - Prior task: frontier advance **v132 (ranks 3301–3325)** — **EXECUTED**; clock gate met (current UTC 2026-12-26T18:26:27Z ≥ v132 deadline ≈2026-12-26T17:14:06Z; v131 retrieval 2026-12-26T13:44:06.075140Z, cooldown ≈3.5 h).
 - Fresh CoinPaprika `/v1/coins` retrieval at 2026-12-26T18:26:36.017274Z, `response_sha256` `a93e6c53eb5e928cdb6378e773eceb42e0b96893a58c4f40b9d91d3ae6a50e32`; `total_items_in_response` 63151, `ranked_items_in_response` 11351.
