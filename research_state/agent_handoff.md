@@ -3663,3 +3663,14 @@ Report only verified findings. Do not commit unless explicitly asked.
 - State unchanged. Last full-gate verification at activation 4322: 324 cells / 18 passed. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
 - Activation 4336 pending: same clock gate; re-check at/after ≈2026-12-27T05:15:49Z for frontier advance v134 (ranks 3351–3375), next batch 3376–3400 after v134. Before executing, re-read the latest frontier artifact; if v134 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
 - Initial task message for 4336 written to `research_state/agent_task_message.md` at operator request.
+
+## Activation 4336 completion record (2026-12-27T07:43:46Z)
+- Prior task: frontier advance **v134 (ranks 3351–3375)** — **EXECUTED**; clock gate met (current UTC 2026-12-27T07:43:32Z ≥ v134 deadline ≈2026-12-27T05:15:49Z; v133 retrieval 2026-12-26T22:15:49.078840Z, cooldown ≈3.5 h).
+- Fresh CoinPaprika `/v1/coins` retrieval at 2026-12-27T07:43:46.008707Z, `response_sha256` `1f3c0d9aa0d4ebedda2d5f98a243c17b793bf28c32bc5b0f73d9f13a83b660a2`; `total_items_in_response` 63151, `ranked_items_in_response` 11139.
+- Dedup against reconstructed v1–v133 known-id union = 2698 known ids. Window items 25; net new candidates 17; duplicates skipped 8; symbol collisions 0.
+- Wrote `research_state/universe_frontier_advance_v134.json` (artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V134`, status `rank_unverified_discovery_only`, `task_activation` 4336) and `scripts/advance_frontier_v134.py`. File sha256 `63f480bea6aab6992a408609aac1a9fee89c269095d62537987be5b7198ba9b1`; script sha256 `95cff7b32db0cb5167420ac74043e24ab1b626d30475477483200c3137ddb4fe`; compact content sha256 `3271f10715973d46fcf9a297744e5a1a7171ad23c95291243f249404a3d6938f`. No self-referential hash fields stored.
+- Cursor: `discovered_id_count` 2715, `top_rank_covered` 3375, next batch 3376–3400, `rank_frontier_exhausted` false.
+- Required checks: `python3 scripts/generate_grid_manifest.py --output /tmp/basis-grid-manifest.json` → 324 cells, config_sha256 `55caedf84ac723289f70f49bbed4712c8195425feb4a95e737f3e8929479a0e0`; `.venv/bin/python -m pytest -q tests` → 18 passed; `git diff --check` exit 0. Config sha256 unchanged `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16`.
+- State: new v134 artifact/script untracked pending operator commit instruction; no frozen edit, no commit made. Do not commit unless explicitly asked.
+- Activation 4337 pending: clock gate for v135 (ranks 3376–3400) not actionable before ≈2026-12-27T11:13:46Z (v134 retrieval + ≈3.5 h). If before then and no state change, cheap check then NO-OP per v1.1 addendum.
+- Initial task message for 4337 written to `research_state/agent_task_message.md` at operator request.

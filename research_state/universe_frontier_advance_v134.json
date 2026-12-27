@@ -1,0 +1,199 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V134",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-27T07:43:46.008707Z",
+  "task_activation": 4336,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V133",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-27T07:43:46.008707Z",
+    "response_sha256": "1f3c0d9aa0d4ebedda2d5f98a243c17b793bf28c32bc5b0f73d9f13a83b660a2",
+    "total_items_in_response": 63151,
+    "ranked_items_in_response": 11139
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3351,
+      3375
+    ],
+    "known_ids_before_dedup": 2698,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 17,
+    "duplicates_skipped_count": 8,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "xgn-0xgen",
+      "rank": 3351,
+      "name": "0xGen",
+      "symbol": "XGN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "poly-polytrader-by-virtuals",
+      "rank": 3352,
+      "name": "Polytrader by Virtuals",
+      "symbol": "POLY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "prisma-prisma-governance-token",
+      "rank": 3354,
+      "name": "Prisma Governance Token",
+      "symbol": "PRISMA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "isk-iskra-token",
+      "rank": 3355,
+      "name": "ISKRA Token",
+      "symbol": "ISK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "idia-impossible-decentralized-incubator-access-token",
+      "rank": 3356,
+      "name": "Impossible Decentralized Incubator Access Token",
+      "symbol": "IDIA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "landwu-landwu",
+      "rank": 3357,
+      "name": "Landwu",
+      "symbol": "LANDWU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bsb-based-street-bets",
+      "rank": 3358,
+      "name": "Based Street Bets",
+      "symbol": "BSB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bnblion-bnb-lion",
+      "rank": 3360,
+      "name": "BNB LION",
+      "symbol": "BNBLION",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mrsmiggles-mrs-miggles",
+      "rank": 3361,
+      "name": "Mrs Miggles",
+      "symbol": "MRSMIGGLES",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xo-xociety",
+      "rank": 3362,
+      "name": "Xociety",
+      "symbol": "XO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gael-gaelium",
+      "rank": 3363,
+      "name": "Gaelium",
+      "symbol": "GAEL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pwar-polkawar",
+      "rank": 3364,
+      "name": "PolkaWar",
+      "symbol": "PWAR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "node-nodeops",
+      "rank": 3367,
+      "name": "NodeOps",
+      "symbol": "NODE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "brett8-brett-eth",
+      "rank": 3368,
+      "name": "Brett (ETH)",
+      "symbol": "BRETT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "erowan-sifchain",
+      "rank": 3372,
+      "name": "Sifchain",
+      "symbol": "EROWAN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vlx-velas",
+      "rank": 3373,
+      "name": "Velas",
+      "symbol": "VLX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nezha-nezha",
+      "rank": 3374,
+      "name": "NEZHA",
+      "symbol": "NEZHA",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "okayeg-okayeg",
+      "rank": 3353,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "metg-meta-smart-token",
+      "rank": 3359,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "peanut-1-tiktok-squirrel",
+      "rank": 3365,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "qom-shiba-predator",
+      "rank": 3366,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "kuma-kuma-inu",
+      "rank": 3369,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ram-ramses-exchange",
+      "rank": 3370,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "barronsol-official-barron-meme",
+      "rank": 3371,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "pell-pell-network-token",
+      "rank": 3375,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2715,
+    "top_rank_covered": 3375,
+    "next_batch_start_rank": 3376,
+    "next_batch_end_rank": 3400,
+    "rank_frontier_exhausted": false
+  }
+}
