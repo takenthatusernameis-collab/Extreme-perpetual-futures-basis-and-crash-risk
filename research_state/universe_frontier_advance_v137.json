@@ -1,0 +1,201 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V137",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-27T22:54:35.514769Z",
+  "task_activation": 4355,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V136",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-27T22:54:35.514769Z",
+    "response_sha256": "c14b5d8b8fdb339e58dad35f3e4d178714b0fb788b2e0a8de7c752ccced7097d",
+    "total_items_in_response": 63151,
+    "ranked_items_in_response": 11520
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3426,
+      3450
+    ],
+    "known_ids_before_dedup": 2745,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 18,
+    "duplicates_skipped_count": 7,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "stak-jigstack",
+      "rank": 3426,
+      "name": "Jigstack",
+      "symbol": "STAK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "solace-solace1",
+      "rank": 3427,
+      "name": "Solace",
+      "symbol": "$SOLACE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "solaris-solaris-ai",
+      "rank": 3428,
+      "name": "Solaris AI",
+      "symbol": "SOLARIS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "flies-mutatio-xcopyflies",
+      "rank": 3429,
+      "name": "MUTATIO XCOPYFLIES",
+      "symbol": "FLIES",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "genesis-genesis-worlds",
+      "rank": 3430,
+      "name": "Genesis Worlds",
+      "symbol": "GENESIS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lmt-lympo-market-token",
+      "rank": 3431,
+      "name": "Lympo Market Token",
+      "symbol": "LMT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "prq-parsiq",
+      "rank": 3432,
+      "name": "PARSIQ",
+      "symbol": "PRQ",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "0x0-0x0ai-ai-smart-contract",
+      "rank": 3435,
+      "name": "0x0.ai: AI Smart Contract",
+      "symbol": "0X0",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "supa-supa-pump",
+      "rank": 3436,
+      "name": "Supa Pump",
+      "symbol": "SUPA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shibai-aishiba",
+      "rank": 3437,
+      "name": "AiShiba",
+      "symbol": "SHIBAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rou-routine-coin",
+      "rank": 3438,
+      "name": "ROUTINE COIN",
+      "symbol": "ROU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "babycheems-baby-cheems",
+      "rank": 3444,
+      "name": "Baby Cheems",
+      "symbol": "BABYCHEEMS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "last-lastcountry",
+      "rank": 3445,
+      "name": "lastcountry",
+      "symbol": "LAST",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dunald-dunald-tromp",
+      "rank": 3446,
+      "name": "Dunald Tromp",
+      "symbol": "DUNALD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ap-america-party-eth",
+      "rank": 3447,
+      "name": "America Party",
+      "symbol": "AP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "baby-babyswap",
+      "rank": 3448,
+      "name": "BabySwap",
+      "symbol": "BABY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xccx-blockchaincoinx",
+      "rank": 3449,
+      "name": "BlockChainCoinX",
+      "symbol": "XCCX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "uwu-unicorn",
+      "rank": 3450,
+      "name": "Unicorn",
+      "symbol": "UWU",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "xym-symbol",
+      "rank": 3433,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "k-sidekick",
+      "rank": 3434,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "croc-croc-cat",
+      "rank": 3439,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "qrx-quiverx",
+      "rank": 3440,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "remilia-remilia",
+      "rank": 3441,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "lotto5-just-a-lotto",
+      "rank": 3442,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "gak-gakster",
+      "rank": 3443,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2763,
+    "top_rank_covered": 3450,
+    "next_batch_start_rank": 3451,
+    "next_batch_end_rank": 3475,
+    "rank_frontier_exhausted": false
+  }
+}
