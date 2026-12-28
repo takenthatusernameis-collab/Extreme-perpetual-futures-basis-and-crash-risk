@@ -1,7 +1,7 @@
-# Initial task message — activation 4391 (EBCR-001)
+# Initial task message — activation 4392 (EBCR-001)
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — latest record: Activation 4390 completion (2026-12-28T20:56:54Z): v141 (ranks 3526–3550) **NOT executed** (clock gate not met). v140 (ranks 3501–3525) EXECUTED at activation 4386 (2026-12-28T20:50:35.524966Z); cursor `discovered_id_count` 2795 / `top_rank_covered` 3525 / next batch 3526–3550 / `rank_frontier_exhausted` false. v141 artifact and script absent. See this file for activation 4391.
+- `research_state/agent_handoff.md` — latest record: Activation 4390 completion (2026-12-28T20:56:54Z): v141 (ranks 3526–3550) **NOT executed** (clock gate not met). v140 (ranks 3501–3525) EXECUTED at activation 4386 (2026-12-28T20:50:35.524966Z); cursor `discovered_id_count` 2795 / `top_rank_covered` 3525 / next batch 3526–3550 / `rank_frontier_exhausted` false. v141 artifact and script absent. See this file for activation 4392.
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` and `resumable-research-operations` before frontier work.
 
@@ -29,7 +29,7 @@ python3 -c "import json; d=json.load(open('research_state/universe_frontier_adva
 python3 -c "import json; d=json.load(open('research_state/hypothesis_registry.json')); print(d['next_hypothesis_sequence'])"  # expect 5
 ```
 
-## Objective (activation 4391), priority order
+## Objective (activation 4392), priority order
 - **(a) Frontier advance v141 — ranks 3526–3550** — ONLY if now ≥ ≈2026-12-29T00:20:35Z. Follow the v140 procedure (`scripts/advance_frontier_v140.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response`.
   - Dedup against the reconstructed v1–v140 known-id union = **2795** known ids. Window items 25 (ranks 3526–3550); record new/duplicates/collisions.
