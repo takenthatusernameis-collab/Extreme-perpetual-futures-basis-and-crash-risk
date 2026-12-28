@@ -1,0 +1,189 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V139",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-28T10:11:12.239167Z",
+  "task_activation": 4376,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V138",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-28T10:11:12.239167Z",
+    "response_sha256": "ba2cf9b493ae5f5a21c9e3f7071bdb04651ef1dc90524a2c37b975c6dee75be5",
+    "total_items_in_response": 63151,
+    "ranked_items_in_response": 11973
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3476,
+      3500
+    ],
+    "known_ids_before_dedup": 2771,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 12,
+    "duplicates_skipped_count": 13,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "holo-holozone",
+      "rank": 3481,
+      "name": "Holozone",
+      "symbol": "HOLO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ario-ario-network",
+      "rank": 3482,
+      "name": "AR.IO Network",
+      "symbol": "ARIO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "alpha12-alphaarc",
+      "rank": 3483,
+      "name": "AlphaArc",
+      "symbol": "ALPHA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lily-lily39s-coin",
+      "rank": 3484,
+      "name": "Lily's Coin",
+      "symbol": "$LILY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dickbutt-dickbutt",
+      "rank": 3485,
+      "name": "Dickbutt",
+      "symbol": "DICKBUTT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cdai-compound-dai",
+      "rank": 3486,
+      "name": "Compound Dai",
+      "symbol": "CDAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nftxbt-nftxbt",
+      "rank": 3487,
+      "name": "nftxbt",
+      "symbol": "NFTXBT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sb-snowbank",
+      "rank": 3490,
+      "name": "Snowbank",
+      "symbol": "SB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "occ-occamfi",
+      "rank": 3492,
+      "name": "OccamFi",
+      "symbol": "OCC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sonny-staring-robot",
+      "rank": 3493,
+      "name": "staring robot",
+      "symbol": "SONNY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "umx-unimex-network",
+      "rank": 3494,
+      "name": "UniMex Network",
+      "symbol": "UMX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lyn-lyn",
+      "rank": 3498,
+      "name": "Lyn",
+      "symbol": "LYN",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "mak-metacene",
+      "rank": 3476,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "clv-clover-finance",
+      "rank": 3477,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "lrt2-lrt-squared",
+      "rank": 3478,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "fdt-fiat-dao-token",
+      "rank": 3479,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "stonkcats-stonk-cats",
+      "rank": 3480,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "zeus-pepes-dog",
+      "rank": 3488,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "stc-satoshi-island",
+      "rank": 3489,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "sanshu-sanshu-inu",
+      "rank": 3491,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dov-dovu",
+      "rank": 3495,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "maga-maga-hat",
+      "rank": 3496,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "pythia-pythia",
+      "rank": 3497,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dose-dose",
+      "rank": 3499,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "robot-robot",
+      "rank": 3500,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2783,
+    "top_rank_covered": 3500,
+    "next_batch_start_rank": 3501,
+    "next_batch_end_rank": 3525,
+    "rank_frontier_exhausted": false
+  }
+}
