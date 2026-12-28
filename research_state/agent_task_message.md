@@ -1,7 +1,7 @@
-# Initial task message — activation 4378 (EBCR-001)
+# Initial task message — activation 4379 (EBCR-001)
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — latest record: Activation 4377 completion (2026-12-28T10:11:45Z): v140 (ranks 3501–3525) NOT executed (clock gate not met); v139 (ranks 3476–3500) EXECUTED at activation 4376 (2026-12-28T10:11:12.239167Z); cursor `discovered_id_count` 2783 / `top_rank_covered` 3500 / next batch 3501–3525 / `rank_frontier_exhausted` false. See this file for activation 4378.
+- `research_state/agent_handoff.md` — latest record: Activation 4378 completion (2026-12-28T10:12:08Z): v140 (ranks 3501–3525) NOT executed (clock gate not met); v139 (ranks 3476–3500) EXECUTED at activation 4376 (2026-12-28T10:11:12.239167Z); cursor `discovered_id_count` 2783 / `top_rank_covered` 3500 / next batch 3501–3525 / `rank_frontier_exhausted` false. See this file for activation 4379.
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` and `resumable-research-operations` before frontier work.
 
@@ -11,8 +11,8 @@
 - If `date -u` is at/after that time: gate met — proceed to objective (a).
 - If before: run cheap check, then exit NO-OP.
 
-## Objective (activation 4378)
-- (a) Frontier advance v140 — ranks 3501–3525, ONLY if gate met. Follow v139 procedure (`scripts/advance_frontier_v139.py`), with corrections: fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; dedup against reconstructed v1–v139 known-id union = 2783 known ids; write `research_state/universe_frontier_advance_v140.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V140`, status `rank_unverified_discovery_only`, `task_activation` = 4378; create `scripts/advance_frontier_v140.py`; record exact on-disk file sha256 + compact content sha256; cursor → `discovered_id_count` (actual new count), `top_rank_covered` 3525, next batch 3526–3550, `rank_frontier_exhausted` false.
+## Objective (activation 4379)
+- (a) Frontier advance v140 — ranks 3501–3525, ONLY if gate met. Follow v139 procedure (`scripts/advance_frontier_v139.py`), with corrections: fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; dedup against reconstructed v1–v139 known-id union = 2783 known ids; write `research_state/universe_frontier_advance_v140.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V140`, status `rank_unverified_discovery_only`, `task_activation` = 4379; create `scripts/advance_frontier_v140.py`; record exact on-disk file sha256 + compact content sha256; cursor → `discovered_id_count` (actual new count), `top_rank_covered` 3525, next batch 3526–3550, `rank_frontier_exhausted` false.
 - (b) Other permitted task only if new input/source.
 - (c) NO-OP per clock gate.
 
