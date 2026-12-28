@@ -1,7 +1,7 @@
-# Initial task message — activation 4387 (EBCR-001)
+# Initial task message — activation 4388 (EBCR-001)
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — latest record: Activation 4386 completion (2026-12-28T20:50:35Z): v140 (ranks 3501–3525) **EXECUTED**. Fresh CoinPaprika `/v1/coins` at 2026-12-28T20:50:35.524966Z, `response_sha256` `0fe3607e52122e02f0c0188ec8d645335164235046811fd9b16021fa17e6e2d7`; `total_items_in_response` 63164, `ranked_items_in_response` 11894; dedup against v1–v139 known-id union = 2783 known ids; window items 25; net new candidates 12; duplicates skipped 13; symbol collisions 0. Artifact `research_state/universe_frontier_advance_v140.json` (artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V140`, status `rank_unverified_discovery_only`, `task_activation` 4386) and `scripts/advance_frontier_v140.py` written. Cursor `discovered_id_count` 2795 / `top_rank_covered` 3525 / next batch 3526–3550 / `rank_frontier_exhausted` false. Required checks passed: 324 cells / 18 passed / `git diff --check` exit 0.
+- `research_state/agent_handoff.md` — latest record: Activation 4387 completion (2026-12-28T20:52:29Z): v141 (ranks 3526–3550) **NOT executed** (clock gate not met). v140 (ranks 3501–3525) EXECUTED at activation 4386 (2026-12-28T20:50:35.524966Z); cursor `discovered_id_count` 2795 / `top_rank_covered` 3525 / next batch 3526–3550 / `rank_frontier_exhausted` false. v141 artifact and script absent. See this file for activation 4388.
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` and `resumable-research-operations` before frontier work.
 
@@ -29,11 +29,11 @@ python3 -c "import json; d=json.load(open('research_state/universe_frontier_adva
 python3 -c "import json; d=json.load(open('research_state/hypothesis_registry.json')); print(d['next_hypothesis_sequence'])"  # expect 5
 ```
 
-## Objective (activation 4387), priority order
+## Objective (activation 4388), priority order
 - **(a) Frontier advance v141 — ranks 3526–3550** — ONLY if now ≥ ≈2026-12-29T00:20:35Z. Follow the v140 procedure (`scripts/advance_frontier_v140.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response`.
   - Dedup against the reconstructed v1–v140 known-id union = **2795** known ids. Window items 25 (ranks 3526–3550); record new/duplicates/collisions.
-  - Write `research_state/universe_frontier_advance_v141.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V141`, status `rank_unverified_discovery_only`, `task_activation` = 4387.
+  - Write `research_state/universe_frontier_advance_v141.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V141`, status `rank_unverified_discovery_only`, `task_activation` = 4388.
   - Create `scripts/advance_frontier_v141.py` with v141 constants: window 3526–3550, prior artifact V140, known-id reconstruction over v1–v140. Do not reuse the v140 script's hardcoded output path or activation number.
   - Hash fix: after writing, compute and record the **exact on-disk file sha256** (payload including the trailing newline) as well as the compact content sha256. Record the on-disk file hash externally in the handoff; no self-referential hash fields in the artifact.
   - Cursor → `discovered_id_count` (actual new count), `top_rank_covered` 3550, next batch 3551–3575, `rank_frontier_exhausted` false.
