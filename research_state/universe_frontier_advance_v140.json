@@ -1,0 +1,190 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V140",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-28T20:50:35.524966Z",
+  "task_activation": 4386,
+  "purpose": "universe_frontier_advance",
+  "status": "rank_unverified_discovery_only",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V139",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-28T20:50:35.524966Z",
+    "response_sha256": "0fe3607e52122e02f0c0188ec8d645335164235046811fd9b16021fa17e6e2d7",
+    "total_items_in_response": 63164,
+    "ranked_items_in_response": 11894
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3501,
+      3525
+    ],
+    "known_ids_before_dedup": 2783,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 12,
+    "duplicates_skipped_count": 13,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "hemule-hemule",
+      "rank": 3502,
+      "name": "Hemule",
+      "symbol": "HEMULE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lynx2-lynex",
+      "rank": 3508,
+      "name": "Lynex",
+      "symbol": "LYNX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "debt-debtcoin",
+      "rank": 3509,
+      "name": "DebtCoin",
+      "symbol": "DEBT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nect-nectar",
+      "rank": 3511,
+      "name": "Nectar",
+      "symbol": "NECT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vidya-vidya",
+      "rank": 3512,
+      "name": "Vidya",
+      "symbol": "VIDYA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "spike-spike",
+      "rank": 3514,
+      "name": "Spike",
+      "symbol": "SPIKE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ait-ait-protocol",
+      "rank": 3515,
+      "name": "AIT Protocol",
+      "symbol": "AIT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bth-buy-the-hat",
+      "rank": 3516,
+      "name": "BUY THE HAT",
+      "symbol": "BTH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pizzaguy-justice-for-pizza-guy",
+      "rank": 3519,
+      "name": "Justice For Pizza Guy",
+      "symbol": "PIZZAGUY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bubb-bubb",
+      "rank": 3520,
+      "name": "Bubb",
+      "symbol": "BUBB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ket-ket2",
+      "rank": 3523,
+      "name": "Ket",
+      "symbol": "KET",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "deri-deri-protocol",
+      "rank": 3524,
+      "name": "Deri Protocol",
+      "symbol": "DERI",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "primal-primal",
+      "rank": 3501,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "bro-neurobro",
+      "rank": 3503,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "csix-carbon-browser",
+      "rank": 3504,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "2give-2give",
+      "rank": 3505,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "solito-solito",
+      "rank": 3506,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "balto1-balto",
+      "rank": 3507,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "cryorat-cryorat",
+      "rank": 3510,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "shill-shill-token",
+      "rank": 3513,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ami-avax-meme-index",
+      "rank": 3517,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "brett8-brett-eth",
+      "rank": 3518,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "yofarm-yofarmnet",
+      "rank": 3521,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "fuego-fuego",
+      "rank": 3522,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ylay-yelay",
+      "rank": 3525,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2795,
+    "top_rank_covered": 3525,
+    "next_batch_start_rank": 3526,
+    "next_batch_end_rank": 3550,
+    "rank_frontier_exhausted": false
+  }
+}
