@@ -1,0 +1,181 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V138",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-28T02:29:02.226863Z",
+  "task_activation": 4365,
+  "purpose": "universe_frontier_advance",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V137",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-28T02:29:02.226863Z",
+    "response_sha256": "7e8c6f748c8875d408f3e75710695b5d5aaa7681fabd769a3f25b5f43a53be0f",
+    "total_items_in_response": 63151,
+    "ranked_items_in_response": 11655
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3451,
+      3475
+    ],
+    "known_ids_before_dedup": 2763,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 8,
+    "duplicates_skipped_count": 17,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "gnon-numogram",
+      "rank": 3453,
+      "name": "numogram",
+      "symbol": "GNON",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rbies-rubies",
+      "rank": 3455,
+      "name": "Rubies",
+      "symbol": "RBIES",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "flies-mutatio-flies",
+      "rank": 3458,
+      "name": "MUTATIO FLIES",
+      "symbol": "FLIES",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hsf-hillstone",
+      "rank": 3459,
+      "name": "Hillstone",
+      "symbol": "HSF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gyat-gyat-coin",
+      "rank": 3469,
+      "name": "Gyat Coin",
+      "symbol": "GYAT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vai-vaiot",
+      "rank": 3471,
+      "name": "VAIOT",
+      "symbol": "VAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "zcx-unizen",
+      "rank": 3472,
+      "name": "Unizen",
+      "symbol": "ZCX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gai-graphai",
+      "rank": 3474,
+      "name": "GraphAI",
+      "symbol": "GAI",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "last-lastcountry",
+      "rank": 3451,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "nflxx-netflix-tokenized-stock-xstock",
+      "rank": 3452,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "enqai-enqai",
+      "rank": 3454,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dck-dexcheck",
+      "rank": 3456,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "farm-this-is-a-farm",
+      "rank": 3457,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "bitdog-bitdog",
+      "rank": 3460,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "rep-augur",
+      "rank": 3461,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "stak-jigstack",
+      "rank": 3462,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mtos-momoai",
+      "rank": 3463,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "lotto5-just-a-lotto",
+      "rank": 3464,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "rou-routine-coin",
+      "rank": 3465,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "xym-symbol",
+      "rank": 3466,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "eefi-elastic-finance",
+      "rank": 3467,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "gak-gakster",
+      "rank": 3468,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ap-america-party-eth",
+      "rank": 3470,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "flies-mutatio-xcopyflies",
+      "rank": 3473,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "lmt-lympo-market-token",
+      "rank": 3475,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2771,
+    "top_rank_covered": 3475,
+    "next_batch_start_rank": 3476,
+    "next_batch_end_rank": 3500,
+    "rank_frontier_exhausted": false
+  }
+}
