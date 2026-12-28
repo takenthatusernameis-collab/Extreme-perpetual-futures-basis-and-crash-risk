@@ -1,4 +1,4 @@
-# Initial task message — activation 4368 (EBCR-001)
+# Initial task message — activation 4369 (EBCR-001)
 
 ## Read first (required)
 - `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4367** completion record (2026-12-28T02:31:02Z), which recorded a NO-OP (clock gate not met); v138 (ranks 3451–3475) EXECUTED at activation 4365 (2026-12-28T02:29:02.226863Z); cursor `discovered_id_count` 2771 / `top_rank_covered` 3475 / next batch 3476–3500 / `rank_frontier_exhausted` false. See also this file (initial task message for the next activation, 4368).
@@ -13,7 +13,7 @@
 - Do not tight-poll. Do not wait for the gate inside an activation.
 - Before executing, re-read the latest frontier artifact; if v139 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
 
-## Current state at activation 4368 (2026-12-28T02:31:02Z)
+## Current state at activation 4369 (2026-12-28T02:35:12Z)
 - v138 EXECUTED at activation 4365 (2026-12-28T02:29:02.226863Z); v139 NOT executed. v138 cursor `discovered_id_count` 2771 / `top_rank_covered` 3475 / next batch 3476–3500 / `rank_frontier_exhausted` false.
 - v138 artifact sha256 `f829ccd3f1d36c584f87aea690108d23bd246970321664d743a3c75af482e65e` (compact content sha256 `5f020240026dcd0ae417b8659c4f7706828632ae7536d6ba2ceb2bb2b53981e4`); v138 script sha256 `512a51a6682a2326a2d47286623efd6999fa7dcd0da0a3202ec20a9a12fa1f17`; v137 artifact sha256 `bc91bbaeed0e68f123c3f1aa172899e8c40315ac5e588372622b06fd07ed30ce`; v137 script sha256 `0ed3739b3588290555a6a35b47cc6bbc316446f4df2c707605bd54295db92a4b`.
 - v138 source `response_sha256` `7e8c6f748c8875d408f3e75710695b5d5aaa7681fabd769a3f25b5f43a53be0f`; `total_items_in_response` 63151, `ranked_items_in_response` 11655; dedup against v1–v137 known-id union = 2763 known ids; window items 25; net new candidates 8; duplicates skipped 17; symbol collisions 0.
@@ -37,7 +37,7 @@ python3 -c "import json; d=json.load(open('research_state/universe_frontier_adva
 python3 -c "import json; d=json.load(open('research_state/hypothesis_registry.json')); print(d['next_hypothesis_sequence'])"  # expect 5
 ```
 
-## Objective (activation 4368), priority order
+## Objective (activation 4369), priority order
 - **(a) Frontier advance v139 — ranks 3476–3500** — ONLY if now ≥ ≈2026-12-28T05:59:02Z. Follow the v138 procedure (`scripts/advance_frontier_v138.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response`.
   - Dedup against the reconstructed v1–v138 known-id union = **2771** known ids. Window items 25 (ranks 3476–3500); record new/duplicates/collisions.
