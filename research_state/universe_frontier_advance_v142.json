@@ -1,0 +1,198 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V142",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-29T11:15:47.606239Z",
+  "task_activation": 4403,
+  "purpose": "universe_frontier_advance",
+  "status": "rank_unverified_discovery_only",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V141",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-29T11:15:47.606239Z",
+    "response_sha256": "dc0800f16c04d97eb5e6e490e8c0a6949ce4f084944e6bba6455cbf72a56b6d1",
+    "total_items_in_response": 63166,
+    "ranked_items_in_response": 11668
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3551,
+      3575
+    ],
+    "known_ids_before_dedup": 2809,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 16,
+    "duplicates_skipped_count": 9,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "vai-vai",
+      "rank": 3552,
+      "name": "Vai",
+      "symbol": "VAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fofartron-fofar",
+      "rank": 3554,
+      "name": "Fofar",
+      "symbol": "FOFARTRON",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "trog-trog",
+      "rank": 3555,
+      "name": "Trog",
+      "symbol": "TROG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dalc-dalecoin",
+      "rank": 3556,
+      "name": "Dalecoin",
+      "symbol": "DALC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dorky-dork-lord",
+      "rank": 3558,
+      "name": "Dork Lord",
+      "symbol": "DORKY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "usdc-usd-coin-wormhole",
+      "rank": 3559,
+      "name": "USD Coin (Wormhole)",
+      "symbol": "USDC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rocks-rocki",
+      "rank": 3560,
+      "name": "Rocki",
+      "symbol": "ROCKI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kyve-kyve-network",
+      "rank": 3563,
+      "name": "KYVE Network",
+      "symbol": "KYVE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tema-tema",
+      "rank": 3566,
+      "name": "Tema",
+      "symbol": "TEMA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wndr-wonderman-nation",
+      "rank": 3567,
+      "name": "Wonderman Nation",
+      "symbol": "WNDR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "aaa-aaa-cat",
+      "rank": 3568,
+      "name": "aaa cat",
+      "symbol": "AAA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bscv-bscview",
+      "rank": 3569,
+      "name": "Bscview",
+      "symbol": "BSCV",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "0xbtc-0xbitcoin",
+      "rank": 3570,
+      "name": "0xBitcoin",
+      "symbol": "0xBTC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "iamai-iamai-by-virtuals",
+      "rank": 3571,
+      "name": "IAMAI by Virtuals",
+      "symbol": "IAMAI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "beni-beni",
+      "rank": 3572,
+      "name": "Beni",
+      "symbol": "BENI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ethys-ethereum-stake",
+      "rank": 3574,
+      "name": "Ethereum Stake",
+      "symbol": "ETHYS",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "babysol-baby-solana",
+      "rank": 3551,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "lmeow-lmeow-eth",
+      "rank": 3553,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mystery-mystery",
+      "rank": 3557,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "pepe-pepe-on-sui",
+      "rank": 3561,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "slerf-slerf",
+      "rank": 3562,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "oort-oort",
+      "rank": 3564,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "vibestr-vibestrategy",
+      "rank": 3565,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "sqdgn-degenerate-squid-by-virtuals",
+      "rank": 3573,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "tybg-base-god",
+      "rank": 3575,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2825,
+    "top_rank_covered": 3575,
+    "next_batch_start_rank": 3576,
+    "next_batch_end_rank": 3600,
+    "rank_frontier_exhausted": false
+  }
+}
