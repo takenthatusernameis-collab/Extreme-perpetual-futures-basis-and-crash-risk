@@ -1,0 +1,194 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V141",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-29T03:18:05.608058Z",
+  "task_activation": 4396,
+  "purpose": "universe_frontier_advance",
+  "status": "rank_unverified_discovery_only",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V140",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-29T03:18:05.608058Z",
+    "response_sha256": "4ae7cd4a37aac8ec8361d060516321ab26ff1b8a254dff14f71a1bc0e08c2e13",
+    "total_items_in_response": 63164,
+    "ranked_items_in_response": 11867
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3526,
+      3550
+    ],
+    "known_ids_before_dedup": 2795,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 14,
+    "duplicates_skipped_count": 11,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "tlx-tlx",
+      "rank": 3526,
+      "name": "TLX",
+      "symbol": "TLX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xpx-xpx",
+      "rank": 3529,
+      "name": "XPX",
+      "symbol": "XPX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "autism-autism-on-sol",
+      "rank": 3530,
+      "name": "Autism On Sol",
+      "symbol": "AUTISM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shibk-shibakeanu",
+      "rank": 3531,
+      "name": "ShibaKeanu",
+      "symbol": "SHIBK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "infopunks-infopunks",
+      "rank": 3533,
+      "name": "infopunks",
+      "symbol": "INFOPUNKS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shibu-doge-mascot-shibu",
+      "rank": 3534,
+      "name": "Doge Mascot Shibu",
+      "symbol": "SHIBU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "k21-k21",
+      "rank": 3536,
+      "name": "K21",
+      "symbol": "K21",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mewing-mewing-coin",
+      "rank": 3540,
+      "name": "Mewing Coin",
+      "symbol": "MEWING",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "usdv-verified-usd",
+      "rank": 3541,
+      "name": "Verified USD",
+      "symbol": "USDV",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gpu-gpu",
+      "rank": 3542,
+      "name": "GPU",
+      "symbol": "GPU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "tea-tea-fi",
+      "rank": 3544,
+      "name": "Tea-Fi",
+      "symbol": "TEA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "retardmaxx-retardmaxxing",
+      "rank": 3545,
+      "name": "Retardmaxxing",
+      "symbol": "RETARDMAXX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fld-fold",
+      "rank": 3547,
+      "name": "Fold",
+      "symbol": "FLD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mac-machinecoin",
+      "rank": 3549,
+      "name": "Machinecoin",
+      "symbol": "MAC",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "zlw-zelwin",
+      "rank": 3527,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "cub-cub-finance",
+      "rank": 3528,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "cl8y-ceramiclibertycom",
+      "rank": 3532,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "money-defimoney",
+      "rank": 3535,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "sonny-staring-robot",
+      "rank": 3537,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "gotti-gotti-token",
+      "rank": 3538,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "null-null-matrix",
+      "rank": 3539,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "supa-supa-pump",
+      "rank": 3543,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "kek12-kek",
+      "rank": 3546,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "cws-crowns",
+      "rank": 3548,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "bot-hyperbot",
+      "rank": 3550,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2809,
+    "top_rank_covered": 3550,
+    "next_batch_start_rank": 3551,
+    "next_batch_end_rank": 3575,
+    "rank_frontier_exhausted": false
+  }
+}
