@@ -1,0 +1,204 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V143",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-29T18:54:58.546479Z",
+  "task_activation": 4413,
+  "purpose": "universe_frontier_advance",
+  "status": "rank_unverified_discovery_only",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V141",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-29T18:54:58.546479Z",
+    "response_sha256": "56ae6da63bd87416f24081dff2f58156f8d95acfdf3c54a5b008352c7537a1d1",
+    "total_items_in_response": 63166,
+    "ranked_items_in_response": 11673
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3576,
+      3600
+    ],
+    "known_ids_before_dedup": 2825,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 19,
+    "duplicates_skipped_count": 6,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "prg-paragon",
+      "rank": 3577,
+      "name": "Paragon",
+      "symbol": "PRG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "eye-eye",
+      "rank": 3578,
+      "name": "EYE",
+      "symbol": "EYE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fly-flytrade",
+      "rank": 3579,
+      "name": "Fly.trade",
+      "symbol": "FLY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "four-4thpillar-technologies",
+      "rank": 3580,
+      "name": "FOUR",
+      "symbol": "FOUR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ibex-impermax",
+      "rank": 3582,
+      "name": "Impermax",
+      "symbol": "IBEX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kin-kin",
+      "rank": 3585,
+      "name": "Kin",
+      "symbol": "KIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "psi-trident",
+      "rank": 3586,
+      "name": "Trident",
+      "symbol": "PSI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cyc-cyclone-protocol",
+      "rank": 3588,
+      "name": "Cyclone Protocol",
+      "symbol": "CYC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pvu-plant-vs-undead-token",
+      "rank": 3589,
+      "name": "Plant vs Undead Token",
+      "symbol": "PVU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "phy-dephy",
+      "rank": 3590,
+      "name": "DePHY Network",
+      "symbol": "PHY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lordy-lordy",
+      "rank": 3591,
+      "name": "LORDY",
+      "symbol": "LORDY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ooo-flat-eric",
+      "rank": 3593,
+      "name": "Flat Eric",
+      "symbol": "OOO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ribbit-ribbit",
+      "rank": 3594,
+      "name": "Ribbit",
+      "symbol": "RIBBIT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ioi-ioi-token",
+      "rank": 3595,
+      "name": "IOI Token",
+      "symbol": "IOI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cel-celsius",
+      "rank": 3596,
+      "name": "Celsius",
+      "symbol": "CEL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "manlet-manlet",
+      "rank": 3597,
+      "name": "manlet",
+      "symbol": "MANLET",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dodo1-dodo",
+      "rank": 3598,
+      "name": "DODO",
+      "symbol": "DODO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mmf-mmfinance",
+      "rank": 3599,
+      "name": "MMFinance (Cronos)",
+      "symbol": "MMF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "digg-digg",
+      "rank": 3600,
+      "name": "Digg",
+      "symbol": "DIGG",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "zcx-unizen",
+      "rank": 3576,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "loud-loud",
+      "rank": 3581,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "isk-iskra-token",
+      "rank": 3583,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "bld-agoric",
+      "rank": 3584,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "port3-port3-network",
+      "rank": 3587,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "tn100x-tn100x",
+      "rank": 3592,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2844,
+    "top_rank_covered": 3600,
+    "next_batch_start_rank": 3601,
+    "next_batch_end_rank": 3625,
+    "rank_frontier_exhausted": false
+  }
+}
