@@ -1,7 +1,7 @@
-# Initial task message — activation 4402 (EBCR-001)
+# Initial task message — activation 4403 (EBCR-001)
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — latest record: Activation 4401 completion (2026-12-29T03:35:35Z): **NO-OP** — clock gate not met for frontier advance v142 (ranks 3551–3575); v141 (ranks 3526–3550) EXECUTED at activation 4396 remains latest frontier execution; cursor `discovered_id_count` 2809 / `top_rank_covered` 3550 / next batch 3551–3575 / `rank_frontier_exhausted` false. v142 artifact and script absent. See this file for activation 4401.
+- `research_state/agent_handoff.md` — latest record: Activation 4402 completion (2026-12-29T03:37:07Z): **NO-OP** — clock gate not met for frontier advance v142 (ranks 3551–3575); v141 (ranks 3526–3550) EXECUTED at activation 4396 remains latest frontier execution; cursor `discovered_id_count` 2809 / `top_rank_covered` 3550 / next batch 3551–3575 / `rank_frontier_exhausted` false. v142 artifact and script absent. See this file for activation 4402.
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` and `resumable-research-operations` before frontier work.
 
@@ -29,11 +29,11 @@ python3 -c "import json; d=json.load(open('research_state/universe_frontier_adva
 python3 -c "import json; d=json.load(open('research_state/hypothesis_registry.json')); print(d['next_hypothesis_sequence'])"  # expect 5
 ```
 
-## Objective (activation 4402), priority order
+## Objective (activation 4403), priority order
 - **(a) Frontier advance v142 — ranks 3551–3575** — ONLY if now ≥ ≈2026-12-29T06:48:05Z. Follow the v141 procedure (`scripts/advance_frontier_v141.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response`.
   - Dedup against the reconstructed v1–v141 known-id union = **2809** known ids. Window items 25 (ranks 3551–3575); record new/duplicates/collisions.
-  - Write `research_state/universe_frontier_advance_v142.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V142`, status `rank_unverified_discovery_only`, `task_activation` = 4402.
+  - Write `research_state/universe_frontier_advance_v142.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V142`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4403 if executed; do not copy earlier activations).
   - Create `scripts/advance_frontier_v142.py` with v142 constants: window 3551–3575, prior artifact V141, known-id reconstruction over v1–v141. Do not reuse the v141 script's hardcoded output path or activation number.
   - Hash fix: after writing, compute and record the **exact on-disk file sha256** (payload including the trailing newline) as well as the compact content sha256. Record the on-disk file hash externally in the handoff; no self-referential hash fields in the artifact.
   - Cursor → `discovered_id_count` (actual new count), `top_rank_covered` 3575, next batch 3576–3600, `rank_frontier_exhausted` false.
@@ -45,6 +45,14 @@ Frontier advances v1–v141 (including v140 and v141); candidate→perp mapping 
 
 ## Preserve invariants (must remain true and unchanged)
 Exclusions n=336 (28 `basis_incomplete` + 308 `incomplete_forward_horizon`); integrated 5,010 rows / 5,346 basis observations; anchor co-primary adjusted p-values `crash_incidence_15pct` 0.24830545694889028 and `expected_shortfall_5pct_forward_mae` 0.9485; EBCR-H001 `tested_not_supported`; EBCR-H002/H003/H004 `registered_secondary_not_tested`; `next_hypothesis_sequence` 5. No frozen artifact edits, no preregistration from grid hits, no deletion or rewriting of null/contradictory/failed evidence.
+
+## Required checks (only when a deliverable is produced)
+```bash
+python3 scripts/generate_grid_manifest.py --output /tmp/basis-grid-manifest.json   # expect 324 cells, config_sha256 55caedf8…
+python3 -m venv .venv && .venv/bin/python -m pip install -q pytest                 # .venv is gitignored; recreate if absent
+.venv/bin/python -m pytest -q tests                                                # expect 18 passed
+git diff --check
+```
 
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.
