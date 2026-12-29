@@ -1,7 +1,7 @@
-# Agent handoff (EBCR-001) — activation 4403
+# Agent handoff (EBCR-001) — activation 4406
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4403** completion record (2026-12-29T11:16:21Z): **v142 EXECUTED** (ranks 3551–3575) at activation 4403; v141 (ranks 3526–3550) was executed at activation 4396; cursor `discovered_id_count` 2825 / `top_rank_covered` 3575 / next batch 3576–3600 / `rank_frontier_exhausted` false. v142 artifact and script now present. See this file for activation 4402 and `research_state/agent_task_message.md` (initial task message for the next activation, 4404).
+- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4406** completion record (2026-12-29T11:22:19Z): **NO-OP** (clock gate not met); v142 EXECUTED (ranks 3551–3575) at activation 4403; cursor `discovered_id_count` 2825 / `top_rank_covered` 3575 / next batch 3576–3600 / `rank_frontier_exhausted` false. v142 artifact and script present. See this file for activation 4405 and `research_state/agent_task_message.md` (initial task message for the next activation, 4407).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -4265,6 +4265,14 @@ Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not rep
 - State: new v142 artifact/script untracked pending operator commit instruction; no frozen edit, no commit made. Do not commit unless explicitly asked.
 - Activation 4404 pending: clock gate for v143 (ranks 3576–3600) not actionable before ≈2026-12-29T14:45:47Z (v142 retrieval + ≈3.5 h). If before then and no state change, cheap check then NO-OP per v1.1 addendum. Before executing, re-read the latest frontier artifact; if v143 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
 - Initial task message for 4404 written to `research_state/agent_task_message.md`.
+
+## Activation 4406 completion record (2026-12-29T11:22:19Z)
+- Prior task: frontier advance **v143 (ranks 3576–3600)** — **NOT executed**; clock gate checked first (NOT met). Current UTC 2026-12-29T11:22:19Z < v143 cooldown deadline ≈2026-12-29T14:45:47Z (v142 retrieval 2026-12-29T11:15:47.606239Z; cooldown ≈3.5 h). ~3 h 23 m remaining. No CoinPaprika probe performed for v143. No new admissible source or state change detected.
+- Cheap checks verified: `date -u` = 2026-12-29T11:22:19Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean apart from handoff/task-message update; `git diff --check` exit 0; v142 on-disk sha256 `4127feaf8402d498fa78cc4d32594e35f52f6fdb0ce2d8ba21f656b61d8de2ed` matches; v142 script sha256 `1b1d150c25db3678bd74df3f539a5605551a9f1e72b5d00b128f2d256ca80582` matches; v142 cursor `discovered_id_count` 2825 / `top_rank_covered` 3575 / next batch 3576–3600 / `rank_frontier_exhausted` false; v143 artifact and `scripts/advance_frontier_v143.py` absent (expected); v142 confirmed newest; `next_hypothesis_sequence` 5.
+- Classification: **NO-OP** per v1.1 addendum — gate closed and all relevant identities unchanged. No durable_state_upkeep artifact created; grid manifest not regenerated; full pytest suite not re-run; no frozen edit; no frontier artifact; no commit. Handoff header, this record, and the next task message updated at operator request.
+- State unchanged. Last full-gate verification at activation 4403: 324 cells / 18 passed. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
+- Activation 4407 pending: same clock gate; re-check at/after ≈2026-12-29T14:45:47Z for frontier advance v143 (ranks 3576–3600), next batch 3601–3625 after v143. Before executing, re-read the latest frontier artifact; if v143 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
+- Initial task message for 4407 written to `research_state/agent_task_message.md`.
 
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.
