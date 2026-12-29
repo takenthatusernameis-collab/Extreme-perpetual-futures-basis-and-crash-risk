@@ -1,7 +1,7 @@
 # Agent handoff (EBCR-001) — activation 4418
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4418** completion record (2026-12-29T19:09:10Z): **NO-OP** (clock gate not met); v143 EXECUTED (ranks 3576–3600) at activation 4413; cursor `discovered_id_count` 2844 / `top_rank_covered` 3600 / next batch 3601–3625 / `rank_frontier_exhausted` false. v143 artifact and script present. See this file for activation 4418 and `research_state/agent_task_message.md` (initial task message for the next activation, 4419).
+- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4420** completion record (2026-12-29T19:16:24Z): **NO-OP** (clock gate not met); v143 EXECUTED (ranks 3576–3600) at activation 4413; cursor `discovered_id_count` 2844 / `top_rank_covered` 3600 / next batch 3601–3625 / `rank_frontier_exhausted` false. v143 artifact and script present. See this file for activation 4420 and `research_state/agent_task_message.md` (initial task message for the next activation, 4421).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -4371,3 +4371,11 @@ Report only verified findings. Do not commit unless explicitly asked.
 - State unchanged. Last full-gate verification at activation 4413: 324 cells / 18 passed. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
 - Activation 4420 pending: same clock gate; re-check at/after ≈2026-12-29T22:24:58Z for frontier advance v144 (ranks 3601–3625), next batch 3626–3650 after v144. Before executing, re-read the latest frontier artifact; if v144 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
 - Initial task message for 4420 written to `research_state/agent_task_message.md`.
+
+## Activation 4420 completion record (2026-12-29T19:16:24Z)
+- Prior task: frontier advance **v144 (ranks 3601–3625)** — **NOT executed**; clock gate checked first (NOT met). Current UTC 2026-12-29T19:16:24Z < v144 cooldown deadline ≈2026-12-29T22:24:58Z (v143 retrieval 2026-12-29T18:54:58.546479Z; cooldown ≈3.5 h). ~3 h 8 m remaining. No CoinPaprika probe performed for v144. No new admissible source or state change detected.
+- Cheap checks verified: `date -u` = 2026-12-29T19:16:24Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output); `git diff --check` exit 0; v143 on-disk sha256 `2d0ef3028c421bd60ccdd4558f38d7b181ba3b3bb4f67d8b8c5c6b1c6b499f9b` matches; v143 script sha256 `fda5b3d34c7c94c7aad2a8d2a4877af00a39ffa1e2401b824781b38d2b32e736` matches; v143 cursor `discovered_id_count` 2844 / `top_rank_covered` 3600 / next batch 3601–3625 / `rank_frontier_exhausted` false; v144 artifact and `scripts/advance_frontier_v144.py` absent (expected); v143 confirmed newest; `next_hypothesis_sequence` 5.
+- Classification: **NO-OP** per v1.1 addendum — gate closed and all relevant identities unchanged. No durable_state_upkeep artifact created; grid manifest not regenerated; full pytest suite not re-run; no frozen edit; no frontier artifact; no commit. Handoff header, this record, and the next task message updated at operator request.
+- State unchanged. Last full-gate verification at activation 4413: 324 cells / 18 passed. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
+- Activation 4421 pending: same clock gate; re-check at/after ≈2026-12-29T22:24:58Z for frontier advance v144 (ranks 3601–3625), next batch 3626–3650 after v144. Before executing, re-read the latest frontier artifact; if v144 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
+- Initial task message for 4421 written to `research_state/agent_task_message.md`.
