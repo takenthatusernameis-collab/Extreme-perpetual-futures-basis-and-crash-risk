@@ -1,7 +1,7 @@
-# Agent handoff (EBCR-001) — activation 4400
+# Agent handoff (EBCR-001) — activation 4401
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4400** completion record (2026-12-29T03:29:54Z): **NO-OP** — clock gate not met for frontier advance v142 (ranks 3551–3575); v141 (ranks 3526–3550) EXECUTED at activation 4396 remains latest frontier execution; cursor `discovered_id_count` 2809 / `top_rank_covered` 3550 / next batch 3551–3575 / `rank_frontier_exhausted` false. v142 artifact and script absent. See this file for activation 4399 and `research_state/agent_task_message.md` (initial task message for the next activation, 4401).
+- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4401** completion record (2026-12-29T03:35:35Z): **NO-OP** — clock gate not met for frontier advance v142 (ranks 3551–3575); v141 (ranks 3526–3550) EXECUTED at activation 4396 remains latest frontier execution; cursor `discovered_id_count` 2809 / `top_rank_covered` 3550 / next batch 3551–3575 / `rank_frontier_exhausted` false. v142 artifact and script absent. See this file for activation 4400 and `research_state/agent_task_message.md` (initial task message for the next activation, 4402).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -29,11 +29,11 @@ python3 -c "import json; d=json.load(open('research_state/universe_frontier_adva
 python3 -c "import json; d=json.load(open('research_state/hypothesis_registry.json')); print(d['next_hypothesis_sequence'])"  # expect 5
 ```
 
-## Objective (activation 4397), priority order
+## Objective (activation 4402), priority order
 - **(a) Frontier advance v142 — ranks 3551–3575** — ONLY if now ≥ ≈2026-12-29T06:48:05Z. Follow the v141 procedure (`scripts/advance_frontier_v141.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response`.
   - Dedup against the reconstructed v1–v141 known-id union = **2809** known ids. Window items 25 (ranks 3551–3575); record new/duplicates/collisions.
-  - Write `research_state/universe_frontier_advance_v142.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V142`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4397 if executed; do not copy earlier activations).
+  - Write `research_state/universe_frontier_advance_v142.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V142`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4402 if executed; do not copy earlier activations).
   - Create `scripts/advance_frontier_v142.py` with v142 constants: window 3551–3575, prior artifact V141, known-id reconstruction over v1–v141. Do not reuse the v141 script's hardcoded output path or activation number.
   - Hash fix: after writing, compute and record the **exact on-disk file sha256** (payload including the trailing newline) as well as the compact content sha256. Record the on-disk file hash externally in the handoff; no self-referential hash fields in the artifact.
   - Cursor → `discovered_id_count` (actual new count), `top_rank_covered` 3575, next batch 3576–3600, `rank_frontier_exhausted` false.
@@ -4215,3 +4215,11 @@ Report only verified findings. Do not commit unless explicitly asked.
 - State unchanged. Last full-gate verification at activation 4396: 324 cells / 18 passed. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
 - Activation 4401 pending: same clock gate; re-check at/after ≈2026-12-29T06:48:05Z for frontier advance v142 (ranks 3551–3575), next batch 3576–3600 after v142. Before executing, re-read the latest frontier artifact; if v142 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
 - Initial task message for 4401 written to `research_state/agent_task_message.md`.
+
+## Activation 4401 completion record (2026-12-29T03:35:35Z)
+- Prior task: frontier advance **v142 (ranks 3551–3575)** — **NOT executed**; clock gate checked first (NOT met). Current UTC 2026-12-29T03:35:35Z < v142 cooldown deadline ≈2026-12-29T06:48:05Z (v141 retrieval 2026-12-29T03:18:05.608058Z; cooldown ≈3.5 h). ~3 h 13 m remaining. No CoinPaprika probe performed for v142. No new admissible source or state change detected.
+- Cheap checks verified: `date -u` = 2026-12-29T03:35:35Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output); `git diff --check` exit 0; v141 on-disk sha256 `74f441991a1e68e455c6d406edb63f68a1ea6b8fb34691087f01626d65a117ba` matches; v141 script sha256 `259390120360bca35052d113f57acbfe15e357d6f3a942f5ebe81fa8710ba6c2` matches; v141 cursor `discovered_id_count` 2809 / `top_rank_covered` 3550 / next batch 3551–3575 / `rank_frontier_exhausted` false; v142 artifact and `scripts/advance_frontier_v142.py` absent (expected); v141 confirmed newest; hypothesis registry `next_hypothesis_sequence` 5.
+- Classification: **NO-OP** per v1.1 addendum — gate closed and all relevant identities unchanged. No durable_state_upkeep artifact created; grid manifest not regenerated; full pytest suite not re-run; no frozen edit; no frontier artifact; no commit. Handoff header, this record, and the next task message updated at operator request.
+- State unchanged. Last full-gate verification at activation 4396: 324 cells / 18 passed. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
+- Activation 4402 pending: same clock gate; re-check at/after ≈2026-12-29T06:48:05Z for frontier advance v142 (ranks 3551–3575), next batch 3576–3600 after v142. Before executing, re-read the latest frontier artifact; if v142 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
+- Initial task message for 4402 written to `research_state/agent_task_message.md` (the prior 4401 message was consumed by this completion and replaced).
