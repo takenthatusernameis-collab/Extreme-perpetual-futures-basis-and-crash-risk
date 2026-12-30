@@ -4565,3 +4565,11 @@ Report only verified findings. Do not commit unless explicitly asked.
 - State unchanged. Last full-gate verification at activation 4433: 324 cells / 18 passed. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
 - Activation 4443 pending: same clock gate; re-check at/after ≈2026-12-30T09:26:41Z for frontier advance v146 (ranks 3651–3675), next batch 3676–3700 after v146. Before executing, re-read the latest frontier artifact; if v146 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
 - Initial task message for 4443 written to `research_state/agent_task_message.md`.
+
+## Activation 4443 completion record (2026-12-30T13:38:00Z)
+- Prior task: frontier advance **v146 (ranks 3651–3675)** — **EXECUTED**. Clock gate met (UTC 2026-12-30T13:37:16Z >= 2026-12-30T09:26:41Z). Fresh CoinPaprika `/v1/coins` at 2026-12-30T13:38:00.302418Z, `response_sha256` `4369815d749308bb85f7502d714de07ab460c36b0065e13028d47b93e2d60ef9`; `total_items_in_response` 63172, `ranked_items_in_response` 11807; dedup against v1–v145 known-id union = 2877 known ids; window items 25; net new candidates 12; duplicates skipped 13; symbol collisions 0.
+- Artifact: `research_state/universe_frontier_advance_v146.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V146`, status `rank_unverified_discovery_only`, task_activation 4443. On-disk file sha256 `d292537b9435417942c7c1c43385f358dab5d71160aa6bf1bd12845421302a95`; compact content sha256 `d5863404868139ae06c0cc88b99f15bc2e7d6b2d75300aa5f9358dd3a12ef93d`. Script sha256 `88208cf25cd29ff8996be05b826b37029451c4b2db5292d25f899b097681417d`.
+- Cursor → `discovered_id_count` 2889 / `top_rank_covered` 3675 / next batch 3676–3700 / `rank_frontier_exhausted` false.
+- Required checks: manifest 324 cells, config sha256 `55caedf8…`; pytest 18 passed; `git diff --check` exit 0.
+- State unchanged otherwise: no frozen edit, no commit. v147 gate ≈2026-12-30T17:08:00Z (v146 retrieval + ≈3.5 h).
+- Initial task message for 4444 written to `research_state/agent_task_message.md`.

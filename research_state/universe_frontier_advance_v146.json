@@ -1,0 +1,190 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V146",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-30T13:38:00.302418Z",
+  "task_activation": 4443,
+  "purpose": "universe_frontier_advance",
+  "status": "rank_unverified_discovery_only",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V145",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-30T13:38:00.302418Z",
+    "response_sha256": "4369815d749308bb85f7502d714de07ab460c36b0065e13028d47b93e2d60ef9",
+    "total_items_in_response": 63172,
+    "ranked_items_in_response": 11807
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3651,
+      3675
+    ],
+    "known_ids_before_dedup": 2877,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 12,
+    "duplicates_skipped_count": 13,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "fishw-fishwar",
+      "rank": 3651,
+      "name": "Fishwar",
+      "symbol": "FISHW",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "realkendo-kendo-ai",
+      "rank": 3652,
+      "name": "Kendo AI",
+      "symbol": "$REALKENDO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "speedy1-speedy",
+      "rank": 3653,
+      "name": "SPEEDY",
+      "symbol": "SPEEDY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xd-xdoge",
+      "rank": 3657,
+      "name": "XDoge",
+      "symbol": "XD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fyn1-affyn",
+      "rank": 3661,
+      "name": "Affyn",
+      "symbol": "FYN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "stan-stanley-cup-coin",
+      "rank": 3662,
+      "name": "Stanley Cup Coin",
+      "symbol": "STAN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ethmny-ethereum-money",
+      "rank": 3664,
+      "name": "ETHEREUM MONEY",
+      "symbol": "ETHMNY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ever-everscale",
+      "rank": 3665,
+      "name": "Everscale",
+      "symbol": "EVER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "icr-intercrone",
+      "rank": 3667,
+      "name": "InterCrone",
+      "symbol": "ICR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "spurs-spurs",
+      "rank": 3668,
+      "name": "Tottenham Hotspur FC Fan Token",
+      "symbol": "SPURS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "phil-binance-mascot",
+      "rank": 3669,
+      "name": "Binance Mascot",
+      "symbol": "PHIL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "grrr-grrr",
+      "rank": 3674,
+      "name": "Grrr",
+      "symbol": "GRRR",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "charlie2-charlie",
+      "rank": 3654,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "null2-nulltrace",
+      "rank": 3655,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "chkn-chickencoin",
+      "rank": 3656,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "whales-whales-market",
+      "rank": 3658,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "psi-trident",
+      "rank": 3659,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "stonkcats-stonk-cats",
+      "rank": 3660,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "fm-finger-monkey",
+      "rank": 3663,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "last-lastcountry",
+      "rank": 3666,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ucash-universal-cash",
+      "rank": 3670,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "vain-vainguard",
+      "rank": 3671,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "sg-socialgood",
+      "rank": 3672,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "froc-based-froc",
+      "rank": 3673,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "cdai-compound-dai",
+      "rank": 3675,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2889,
+    "top_rank_covered": 3675,
+    "next_batch_start_rank": 3676,
+    "next_batch_end_rank": 3700,
+    "rank_frontier_exhausted": false
+  }
+}
