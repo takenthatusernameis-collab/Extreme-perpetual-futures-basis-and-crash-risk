@@ -1,4 +1,4 @@
-# Initial task message — activation 4432 (EBCR-001)
+# Initial task message — activation 4433 (EBCR-001)
 
 ## Read first (required)
 - `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4431** completion record (2026-12-30T00:21:10Z): **NO-OP** (clock gate not met); v144 EXECUTED (ranks 3601–3625) at activation 4424; cursor `discovered_id_count` 2863 / `top_rank_covered` 3625 / next batch 3626–3650 / `rank_frontier_exhausted` false. v144 artifact and script are tracked in HEAD (last committed in `78cacfa3`) with a clean worktree. v145 not executed; v145 artifact/script absent. `next_hypothesis_sequence` 5.
@@ -29,7 +29,7 @@ python3 -c "import json; d=json.load(open('research_state/universe_frontier_adva
 python3 -c "import json; d=json.load(open('research_state/hypothesis_registry.json')); print(d['next_hypothesis_sequence'])"  # expect 5
 ```
 
-## Objective (activation 4432), priority order
+## Objective (activation 4433), priority order
 - **(a) Frontier advance v145 — ranks 3626–3650** — ONLY if now ≥ ≈2026-12-30T03:31:52Z. Follow the v144 procedure (`scripts/advance_frontier_v144.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response`.
   - Dedup against the reconstructed v1–v144 known-id union = **2863** known ids. Window items 25 (ranks 3626–3650); record new/duplicates/collisions.
