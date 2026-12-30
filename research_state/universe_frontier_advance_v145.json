@@ -1,0 +1,194 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V145",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-30T05:56:41.719837Z",
+  "task_activation": 4433,
+  "purpose": "universe_frontier_advance",
+  "status": "rank_unverified_discovery_only",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V144",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-30T05:56:41.719837Z",
+    "response_sha256": "f60bda69341e01c1823a091a316e7aa2a25eb082b5684930c9de700dc37b1ba8",
+    "total_items_in_response": 63166,
+    "ranked_items_in_response": 11856
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3626,
+      3650
+    ],
+    "known_ids_before_dedup": 2863,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 14,
+    "duplicates_skipped_count": 11,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "love-ukrainedao-flag-nft",
+      "rank": 3627,
+      "name": "UkraineDAO Flag NFT",
+      "symbol": "LOVE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "vcat-vibing-cat",
+      "rank": 3628,
+      "name": "Vibing Cat",
+      "symbol": "VCAT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nvg8-navigate",
+      "rank": 3629,
+      "name": "Navigate",
+      "symbol": "NVG8",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bbft-babybft",
+      "rank": 3630,
+      "name": "BABYBFT",
+      "symbol": "BBFT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "noia-syntropy",
+      "rank": 3632,
+      "name": "Syntropy",
+      "symbol": "NOIA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "upo-uponly-token",
+      "rank": 3635,
+      "name": "UpOnly Token",
+      "symbol": "UPO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "niko-nikolai",
+      "rank": 3637,
+      "name": "NikolAI",
+      "symbol": "NIKO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dark-dark-frontiers",
+      "rank": 3639,
+      "name": "Dark Frontiers",
+      "symbol": "DARK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bop-bop-cat",
+      "rank": 3640,
+      "name": "Bop Cat",
+      "symbol": "BOP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "owo-owo",
+      "rank": 3643,
+      "name": "Owo",
+      "symbol": "OWO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mfg-smart-mfg",
+      "rank": 3644,
+      "name": "Smart MFG",
+      "symbol": "MFG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "zero-zero",
+      "rank": 3645,
+      "name": "Zero",
+      "symbol": "ZERO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rkl-rickle-from-mainnet",
+      "rank": 3648,
+      "name": "Rickle from Mainnet",
+      "symbol": "RKL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fsh-found-silver-hamster",
+      "rank": 3650,
+      "name": "Found Silver Hamster",
+      "symbol": "FSH",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "eggs-eggs-finance",
+      "rank": 3626,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "tup-tenup",
+      "rank": 3631,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "psi-trident",
+      "rank": 3633,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "wombat-wombat",
+      "rank": 3634,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dhv-dehivefinance",
+      "rank": 3636,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "zoon-cryptozoon",
+      "rank": 3638,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "lcc-litecoin-cash",
+      "rank": 3641,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "btcz-bitcoinz",
+      "rank": 3642,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "2give-2give",
+      "rank": 3646,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "xtp-tap",
+      "rank": 3647,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "gak-gakster",
+      "rank": 3649,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2877,
+    "top_rank_covered": 3650,
+    "next_batch_start_rank": 3651,
+    "next_batch_end_rank": 3675,
+    "rank_frontier_exhausted": false
+  }
+}
