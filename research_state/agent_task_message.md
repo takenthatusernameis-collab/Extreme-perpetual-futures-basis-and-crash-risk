@@ -1,7 +1,7 @@
-# Initial task message — activation 4440 (EBCR-001)
+# Initial task message — activation 4441 (EBCR-001)
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4439** completion record (2026-12-30T06:09:50Z): NO-OP (clock gate not met); prior v146 attempt at Activation 4437 was NO-OP; v145 EXECUTED (ranks 3626–3650) at activation 4433; cursor `discovered_id_count` 2877 / `top_rank_covered` 3650 / next batch 3651–3675 / `rank_frontier_exhausted` false. v145 artifact on-disk sha256 `9c1a57dde627f183dd9329f6f835a2cf26bc35ecb70f0d2b6948ba350cc4f26b`; script sha256 `12b2b17ad21f27b699f8629ae7f6af400d99d6c29beef79f367ca94f852a55f0`. `next_hypothesis_sequence` 5.
+- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4440** completion record (2026-12-30T06:11:44Z): NO-OP (clock gate not met); v145 EXECUTED (ranks 3626–3650) at activation 4433; cursor `discovered_id_count` 2877 / `top_rank_covered` 3650 / next batch 3651–3675 / `rank_frontier_exhausted` false. v145 artifact on-disk sha256 `9c1a57dde627f183dd9329f6f835a2cf26bc35ecb70f0d2b6948ba350cc4f26b`; script sha256 `12b2b17ad21f27b699f8629ae7f6af400d99d6c29beef79f367ca94f852a55f0`. `next_hypothesis_sequence` 5.
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` and `resumable-research-operations` before frontier work.
 
@@ -29,11 +29,11 @@ ls research_state/universe_frontier_advance_v*.json | sort -V | tail -2   # conf
 ls scripts/advance_frontier_v*.py | sort -V | tail -2                    # confirm v145 script is newest
 ```
 
-## Objective (activation 4440), priority order
+## Objective (activation 4441), priority order
 - **(a) Frontier advance v146 — ranks 3651–3675** — ONLY if now ≥ ≈2026-12-30T09:26:41Z. Follow the v145 procedure (`scripts/advance_frontier_v145.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response`.
   - Dedup against the reconstructed v1–v145 known-id union = **2877** known ids. Window items 25 (ranks 3651–3675); record new/duplicates/collisions.
-  - Write `research_state/universe_frontier_advance_v146.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V146`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4440 if executed; do not copy earlier activations).
+  - Write `research_state/universe_frontier_advance_v146.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V146`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4441 if executed; do not copy earlier activations).
   - Create `scripts/advance_frontier_v146.py` with v146 constants: window 3651–3675, prior artifact V145, known-id reconstruction over v1–v145. Do not reuse the v145 script's hardcoded output path or activation number.
   - Hash fix: after writing, compute and record the **exact on-disk file sha256** (payload including the trailing newline) as well as the compact content sha256. Record the on-disk file hash externally in the handoff; no self-referential hash fields in the artifact.
   - Cursor → `discovered_id_count` (actual new count), `top_rank_covered` 3675, next batch 3676–3700, `rank_frontier_exhausted` false.
@@ -45,7 +45,7 @@ ls scripts/advance_frontier_v*.py | sort -V | tail -2                    # confi
 - EBCR-H004: status change requires separate preregistration decision.
 - Promotion of candidate→perp mapping / lifecycle status out of `discovery_only_unverified` / PIT-unverified is a separate registration decision.
 - PIT historical rank remains CLOSED.
-- Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; frontier discovery open-ended at rank 3650 (v145); source `ranked_items_in_response` varies between retrievals and must be recorded per retrieval; v115 file-hash discrepancy remains OPEN (on-disk v115 artifact sha256 `ce9cc3bf9da68a2d8809b8ae24cea1296be898c05cf8862dd7f804ea4f0aa43b` vs activation-4151-recorded file hash `108148ba0ef86830d136772da2a639611a4c36bd97a8fa0be9bbb42658ebae94`; v115 script sha256 `adb74cd5363eb8d0e444cc5c0a34a1bb6a972e34d87171b841c480ab1abf1604` matches; tracked, clean tree; no edit/rewrite).
+- Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved; no free historical PIT exchange status series; frontier discovery open-ended at rank 3650 (v145); source `ranked_items_in_response` varies between retrievals and must be recorded per retrieval; v115 file-hash discrepancy remains OPEN.
 
 ## Do NOT re-run completed work
 Frontier advances v1–v145 (including v140–v145); candidate→perp mapping v2; contract-lifecycle audit; V4 controlled re-estimation; V3→V4 inference audit; exclusion accounting audit — unless an input changes. Test gate verified 324 cells / 18 passed at activation 4433 (v145 delivery); re-run the full suite only when a deliverable is produced or code/test/config changes.
