@@ -1,7 +1,7 @@
-# Initial task message — activation 4453 (EBCR-001)
+# Initial task message — activation 4454 (EBCR-001)
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4452** completion record (2026-12-30T20:26:19Z): frontier advance **v147 (ranks 3676–3700) EXECUTED** at Activation 4452 (2026-12-30T20:26:52.799497Z); cursor `discovered_id_count` 2907 / `top_rank_covered` 3700 / next batch 3701–3725 / `rank_frontier_exhausted` false. v147 artifact on-disk sha256 `23506cad1863cbd9ed90b40221f232f6a510d959a09b1051095e26afa9b7d116`; script sha256 `bcfd4c73e5fc1ac58f81112d593067af4c7ffde721e8d930f24df34300a7c9ce`. v148 artifact/script absent. Note: two duplicate **Activation 4448** records exist (both 2026-12-30T13:53:39Z); they are substantively identical and were not edited. See this file for Activation 4452 and `research_state/agent_task_message.md` (this file, initial task message for the next activation, 4453).
+- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4453** completion record (2026-12-30T20:29:28Z): frontier advance **v148 (ranks 3701–3725) NOT executed** (clock gate not met); cursor `discovered_id_count` 2907 / `top_rank_covered` 3700 / next batch 3701–3725 / `rank_frontier_exhausted` false. v147 artifact on-disk sha256 `23506cad1863cbd9ed90b40221f232f6a510d959a09b1051095e26afa9b7d116`; script sha256 `bcfd4c73e5fc1ac58f81112d593067af4c7ffde721e8d930f24df34300a7c9ce`. v148 artifact/script absent. See this file for Activation 4453 and `research_state/agent_task_message.md` (this file, initial task message for the next activation, 4454).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -29,16 +29,16 @@ ls research_state/universe_frontier_advance_v*.json | sort -V | tail -2   # conf
 ls scripts/advance_frontier_v*.py | sort -V | tail -2                    # confirm v147 script is newest
 ```
 
-## Objective (activation 4453), priority order
+## Objective (activation 4454), priority order
 - **(a) Frontier advance v148 — ranks 3701–3725** — ONLY if now ≥ ≈2026-12-30T23:56:52Z. Follow the v147 procedure (`scripts/advance_frontier_v147.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response`.
   - Dedup against the reconstructed v1–v147 known-id union = **2907** known ids. Window items 25 (ranks 3701–3725); record new/duplicates/collisions.
-  - Write `research_state/universe_frontier_advance_v148.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V148`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4453 if executed; do not copy earlier activations).
+  - Write `research_state/universe_frontier_advance_v148.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V148`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4454 if executed; do not copy earlier activations).
   - Create `scripts/advance_frontier_v148.py` with v148 constants: window 3701–3725, prior artifact V147, known-id reconstruction over v1–v147. Do not reuse the v147 script's hardcoded output path or activation number.
   - Hash fix: after writing, compute and record the **exact on-disk file sha256** (payload including the trailing newline) as well as the compact content sha256. Record the on-disk file hash externally in the handoff; no self-referential hash fields in the artifact.
   - Cursor → `discovered_id_count` (actual new count), `top_rank_covered` 3725, next batch 3726–3750, `rank_frontier_exhausted` false.
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
-- **(c)** NO-OP per the clock gate above. Activation 4452's gate was met (v147 executed); Activation 4453 re-checks the v148 gate.
+- **(c)** NO-OP per the clock gate above. Activation 4453's gate was NOT met (v148 not executed); Activation 4454 re-checks the v148 gate.
 
 ## Open blockers / preconditions
 - EBCR-H002/H003: need new experiment ID, independent preregistered rationale, NEW anchor/config.
@@ -64,3 +64,5 @@ git diff --check
 
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.
+EOF
+echo done
