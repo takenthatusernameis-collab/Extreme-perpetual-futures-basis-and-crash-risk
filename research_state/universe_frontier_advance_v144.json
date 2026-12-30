@@ -1,0 +1,204 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V144",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-30T00:01:52.069735Z",
+  "task_activation": 4424,
+  "purpose": "universe_frontier_advance",
+  "status": "rank_unverified_discovery_only",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V143",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-30T00:01:52.069735Z",
+    "response_sha256": "8e840bffb574adf32a075f7a91f692164d18427441d1823492068e7feed8a76f",
+    "total_items_in_response": 63166,
+    "ranked_items_in_response": 11770
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3601,
+      3625
+    ],
+    "known_ids_before_dedup": 2844,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 19,
+    "duplicates_skipped_count": 6,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "voidify-",
+      "rank": 3601,
+      "name": "\u2205",
+      "symbol": "VOIDIFY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "spec-spectral",
+      "rank": 3603,
+      "name": "Spectral",
+      "symbol": "SPEC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "goonc-gooncoin",
+      "rank": 3604,
+      "name": "gooncoin",
+      "symbol": "GOONC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kub-richamster-token",
+      "rank": 3605,
+      "name": "Richamster Token",
+      "symbol": "KUB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wit-what-in-tarnation",
+      "rank": 3607,
+      "name": "What in Tarnation?",
+      "symbol": "WIT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "aqua-aquachain-token",
+      "rank": 3608,
+      "name": "Aquachain Token",
+      "symbol": "AQUA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dcoin-defi-club-coin",
+      "rank": 3609,
+      "name": "DEFI CLUB COIN",
+      "symbol": "DCOIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dalmatian-squidgame",
+      "rank": 3610,
+      "name": "SQUIDGAME",
+      "symbol": "DALMATIAN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "snap-snappy",
+      "rank": 3612,
+      "name": "Snappy",
+      "symbol": "SNAP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lapupu-lapupu",
+      "rank": 3613,
+      "name": "Lapupu",
+      "symbol": "LAPUPU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pswap-polkaswap",
+      "rank": 3614,
+      "name": "Polkaswap",
+      "symbol": "PSWAP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "j3ff-j3ff-by-virtuals",
+      "rank": 3616,
+      "name": "J3FF by Virtuals",
+      "symbol": "J3FF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dhv-dehivefinance",
+      "rank": 3617,
+      "name": "DeHive.finance",
+      "symbol": "DHV",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "qub-qub-coin",
+      "rank": 3618,
+      "name": "Qub Coin",
+      "symbol": "QUB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dtf-down-to-finance",
+      "rank": 3619,
+      "name": "Down to Finance",
+      "symbol": "DTF",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nato-the-nation-token",
+      "rank": 3620,
+      "name": "The Nation Token",
+      "symbol": "NATO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "charlie2-charlie",
+      "rank": 3622,
+      "name": "Charlie",
+      "symbol": "CHARLIE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "li-whyyoutouzhele",
+      "rank": 3623,
+      "name": "Whyyoutouzhele",
+      "symbol": "LI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sg-socialgood",
+      "rank": 3625,
+      "name": "SocialGood",
+      "symbol": "SG",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "tema-tema",
+      "rank": 3602,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "oil-digital-oil-memecoin",
+      "rank": 3606,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "tora-tora-neko",
+      "rank": 3611,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "crwny-crowny-token",
+      "rank": 3615,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ez-easyfi-v2",
+      "rank": 3621,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "kitty-kitty-coin-solana",
+      "rank": 3624,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2863,
+    "top_rank_covered": 3625,
+    "next_batch_start_rank": 3626,
+    "next_batch_end_rank": 3650,
+    "rank_frontier_exhausted": false
+  }
+}
