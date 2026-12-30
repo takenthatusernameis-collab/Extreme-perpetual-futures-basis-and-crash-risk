@@ -1,0 +1,202 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V147",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-30T20:26:52.799497Z",
+  "task_activation": 4452,
+  "purpose": "universe_frontier_advance",
+  "status": "rank_unverified_discovery_only",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V146",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-30T20:26:52.799497Z",
+    "response_sha256": "6ac62594b7df12e21e716133504b562ce3bc9247e6717d67926b9fc2abaea522",
+    "total_items_in_response": 63185,
+    "ranked_items_in_response": 11969
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3676,
+      3700
+    ],
+    "known_ids_before_dedup": 2889,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 18,
+    "duplicates_skipped_count": 7,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "brix-brix",
+      "rank": 3676,
+      "name": "BRIX",
+      "symbol": "BRIX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fat-choi",
+      "rank": 3677,
+      "name": "fat choi",
+      "symbol": "\u53d1\u8d22",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "grain-granary",
+      "rank": 3678,
+      "name": "Granary",
+      "symbol": "GRAIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "alpha-reject-modernity",
+      "rank": 3679,
+      "name": "Reject Modernity",
+      "symbol": "ALPHA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "elu-elumia",
+      "rank": 3681,
+      "name": "Elumia",
+      "symbol": "ELU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ultima-ultima",
+      "rank": 3682,
+      "name": "Ultima",
+      "symbol": "ULTIMA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dawn-dawn-1",
+      "rank": 3685,
+      "name": "Dawn",
+      "symbol": "DAWN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "army-army",
+      "rank": 3686,
+      "name": "ARMY",
+      "symbol": "ARMY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kia-kiatoken",
+      "rank": 3687,
+      "name": "KIATOKEN",
+      "symbol": "KIA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cusdc-compound-usd-coin",
+      "rank": 3688,
+      "name": "Compound USD Coin",
+      "symbol": "CUSDC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "btcat-bitcat",
+      "rank": 3689,
+      "name": "BitCat",
+      "symbol": "BTCAT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pleb2-plebtoken",
+      "rank": 3690,
+      "name": "PLEBToken",
+      "symbol": "PLEB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "btcr-bitcurrency",
+      "rank": 3691,
+      "name": "Bitcurrency",
+      "symbol": "BTCR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sc-super-cat",
+      "rank": 3692,
+      "name": "Super Cat",
+      "symbol": "SC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pew-pepe-in-a-memes-world",
+      "rank": 3693,
+      "name": "pepe in a memes world",
+      "symbol": "PEW",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rfd-refund",
+      "rank": 3694,
+      "name": "REFUND",
+      "symbol": "RFD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rocky4-rocky",
+      "rank": 3698,
+      "name": "Rocky",
+      "symbol": "ROCKY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "stik-staika",
+      "rank": 3700,
+      "name": "Staika",
+      "symbol": "STIK",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "hsf-hillstone",
+      "rank": 3680,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "sandy-sandy-codex",
+      "rank": 3683,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "icr-intercrone",
+      "rank": 3684,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "gag-gag-token",
+      "rank": 3695,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ansem-soylanamanletcaptainz",
+      "rank": 3696,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "lordz-meme-lordz",
+      "rank": 3697,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mkr-maker-pulsechain",
+      "rank": 3699,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2907,
+    "top_rank_covered": 3700,
+    "next_batch_start_rank": 3701,
+    "next_batch_end_rank": 3725,
+    "rank_frontier_exhausted": false
+  }
+}
