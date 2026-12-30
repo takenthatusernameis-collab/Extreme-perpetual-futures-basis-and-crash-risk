@@ -1,7 +1,7 @@
-# Initial task message — activation 4429 (EBCR-001)
+# Initial task message — activation 4430 (EBCR-001)
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4428** completion record (2026-12-30T00:13:47Z): **NO-OP** (clock gate not met); v144 EXECUTED (ranks 3601–3625) at activation 4424; cursor `discovered_id_count` 2863 / `top_rank_covered` 3625 / next batch 3626–3650 / `rank_frontier_exhausted` false. v144 artifact and script are tracked in HEAD (last committed in `78cacfa3`) with a clean worktree. v145 not executed; v145 artifact/script absent. `next_hypothesis_sequence` 5.
+- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4429** completion record (2026-12-30T00:17:11Z): **NO-OP** (clock gate not met); v144 EXECUTED (ranks 3601–3625) at activation 4424; cursor `discovered_id_count` 2863 / `top_rank_covered` 3625 / next batch 3626–3650 / `rank_frontier_exhausted` false. v144 artifact and script are tracked in HEAD (last committed in `78cacfa3`) with a clean worktree. v145 not executed; v145 artifact/script absent. `next_hypothesis_sequence` 5.
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` and `resumable-research-operations` before frontier work.
 
@@ -29,11 +29,11 @@ python3 -c "import json; d=json.load(open('research_state/universe_frontier_adva
 python3 -c "import json; d=json.load(open('research_state/hypothesis_registry.json')); print(d['next_hypothesis_sequence'])"  # expect 5
 ```
 
-## Objective (activation 4429), priority order
+## Objective (activation 4430), priority order
 - **(a) Frontier advance v145 — ranks 3626–3650** — ONLY if now ≥ ≈2026-12-30T03:31:52Z. Follow the v144 procedure (`scripts/advance_frontier_v144.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response`.
   - Dedup against the reconstructed v1–v144 known-id union = **2863** known ids. Window items 25 (ranks 3626–3650); record new/duplicates/collisions.
-  - Write `research_state/universe_frontier_advance_v145.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V145`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4429 if executed; do not copy earlier activations).
+  - Write `research_state/universe_frontier_advance_v145.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V145`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4430 if executed; do not copy earlier activations).
   - Create `scripts/advance_frontier_v145.py` with v145 constants: window 3626–3650, prior artifact V144, known-id reconstruction over v1–v144. Do not reuse the v144 script's hardcoded output path or activation number.
   - Hash fix: after writing, compute and record the **exact on-disk file sha256** (payload including the trailing newline) as well as the compact content sha256. Record the on-disk file hash externally in the handoff; no self-referential hash fields in the artifact.
   - Cursor → `discovered_id_count` (actual new count), `top_rank_covered` 3650, next batch 3651–3675, `rank_frontier_exhausted` false.
@@ -44,7 +44,7 @@ python3 -c "import json; d=json.load(open('research_state/hypothesis_registry.js
 Frontier advances v1–v144 (including v140–v144); candidate→perp mapping v2; contract-lifecycle audit; V4 controlled re-estimation; V3→V4 inference audit; exclusion accounting audit — unless an input changes. Test gate verified 324 cells / 18 passed at activation 4413 (v143 delivery) and again at activation 4424 (v144 delivery); re-run the full suite only when a deliverable is produced or code/test/config changes.
 
 ## Known open blockers carried forward
-- v115 file-hash discrepancy remains OPEN (on-disk v115 artifact sha256 `ce9cc3bf9da68a2d8809b8ae24cea1296be898c05cf8862dd7f804ea4f0aa43b` vs activation-4151-recorded file hash `108148ba0ef86830d136772da2a639611a4c36bd97a8fa0be9bbb42658ebae94`; v115 script sha256 `adb74cd5363eb8d0e444cc5c0a34a1bb6a972e34d87171b841c480ab1abf1604` matches; tracked in HEAD, clean tree; no edit/rewrite). It was not re-executed in activation 4428.
+- v115 file-hash discrepancy remains OPEN (on-disk v115 artifact sha256 `ce9cc3bf9da68a2d8809b8ae24cea1296be898c05cf8862dd7f804ea4f0aa43b` vs activation-4151-recorded file hash `108148ba0ef86830d136772da2a639611a4c36bd97a8fa0be9bbb42658ebae94`; v115 script sha256 `adb74cd5363eb8d0e444cc5c0a34a1bb6a972e34d87171b841c480ab1abf1604` matches; tracked in HEAD, clean tree; no edit/rewrite). It was not re-executed in activation 4429.
 - Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not reproducible (derived data only); data revision behavior unresolved.
 - No free historical PIT exchange status series.
 - EBCR-H002/H003: needs a new experiment ID, independent preregistered rationale, and a NEW anchor/config; EBCR-H004: status change requires a separate preregistration decision.
