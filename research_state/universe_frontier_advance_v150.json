@@ -1,0 +1,190 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V150",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-31T16:00:46.333258Z",
+  "task_activation": 4480,
+  "purpose": "universe_frontier_advance",
+  "status": "rank_unverified_discovery_only",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V149",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-31T16:00:46.333258Z",
+    "response_sha256": "7cb27900ce1dc08bc0558ccd18e6a442dd9b001af428b05e91e1b3fb971c5e4b",
+    "total_items_in_response": 63185,
+    "ranked_items_in_response": 12765
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3751,
+      3775
+    ],
+    "known_ids_before_dedup": 2937,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 12,
+    "duplicates_skipped_count": 13,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "zerc-zkrace",
+      "rank": 3751,
+      "name": "zkRace",
+      "symbol": "ZERC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "teva-tevaera",
+      "rank": 3752,
+      "name": "Tevaera",
+      "symbol": "TEVA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "aistr-aicrostrategy",
+      "rank": 3754,
+      "name": "AicroStrategy",
+      "symbol": "AISTR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nct-name-change-token",
+      "rank": 3756,
+      "name": "Name Change Token",
+      "symbol": "NCT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bxx-blackstone-tokenized-stock-xstock",
+      "rank": 3758,
+      "name": "Blackstone tokenized stock (xStock)",
+      "symbol": "BXX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kiki-kikicat",
+      "rank": 3759,
+      "name": "KIKICat",
+      "symbol": "KIKI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wagmeme-wagmeme",
+      "rank": 3763,
+      "name": "WAGMEME",
+      "symbol": "WAGMEME",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "melon-melon-dog",
+      "rank": 3764,
+      "name": "Melon Dog",
+      "symbol": "MELON",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "zero-zero-tech",
+      "rank": 3771,
+      "name": "Zero Tech",
+      "symbol": "ZERO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cakedog-cakedog",
+      "rank": 3772,
+      "name": "CAKEDOG",
+      "symbol": "CAKEDOG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "99cents-arizona-iced-tea",
+      "rank": 3774,
+      "name": "Arizona Iced Tea",
+      "symbol": "99CENTS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ltx-lattice-token",
+      "rank": 3775,
+      "name": "Lattice Token",
+      "symbol": "LTX",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "six2-six",
+      "rank": 3753,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "hero-metahero",
+      "rank": 3755,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "loom-loom-network",
+      "rank": 3757,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "gen-general-impressions",
+      "rank": 3760,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dome-everdome",
+      "rank": 3761,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "cvt-concertvr",
+      "rank": 3762,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "bake-bakeryswap",
+      "rank": 3765,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "idia-impossible-decentralized-incubator-access-token",
+      "rank": 3766,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "loafcat-loafcat",
+      "rank": 3767,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mu-mu-coin",
+      "rank": 3768,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "maru7-marutaro",
+      "rank": 3769,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "polis-polis",
+      "rank": 3770,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "pswap-polkaswap",
+      "rank": 3773,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2949,
+    "top_rank_covered": 3775,
+    "next_batch_start_rank": 3776,
+    "next_batch_end_rank": 3800,
+    "rank_frontier_exhausted": false
+  }
+}
