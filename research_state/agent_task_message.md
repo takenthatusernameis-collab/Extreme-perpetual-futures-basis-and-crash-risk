@@ -1,4 +1,4 @@
-# Initial task message — activation 4481 (EBCR-001)
+# Initial task message — activation 4482 (EBCR-001)
 
 ## Read first (required)
 - `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4480** completion record (2026-12-31T15:59:58Z): **EXECUTED** — frontier advance v150 (ranks 3751–3775) delivered at 2026-12-31T16:00:46.333258Z; v150 now newest. Cursor `discovered_id_count` 2949 / `top_rank_covered` 3775 / next batch 3776–3800 / `rank_frontier_exhausted` false. v150 artifact on-disk sha256 `9f9e1cea262adc08d5e8588d5826bd3640c9226b9128b9532776ff00a878e9a2`; compact content sha256 `d79ba790feff005f50415ceb038d3d1e6b4bb8ad15cdfc36504f444b41392abb`; v150 script sha256 `37a04a2b114a8fe47908375f39a43fca96df3cda222ba377f99f5cff5870c230`. v149 on-disk sha256 `c4134c215851d06d6622f7eed74466cdea82ad9cc577933fe805734fbe811c9d`; script sha256 `1c5b466cd9c2d2663e0c98fcd3bf625cfd7723b75470aaffbcb5b76caddafdb6`. v148 artifact on-disk sha256 `df44e33878774ae0bbf3852bae77ca7ce9dc389753f00b49f75f834baed470e7`; script sha256 `0458a2d01c80182b288d44d5b710d6e42c7666d9a39947dbae50d1936fb620c9`.
@@ -29,16 +29,16 @@ ls research_state/universe_frontier_advance_v*.json | sort -V | tail -2   # conf
 ls scripts/advance_frontier_v*.py | sort -V | tail -2                    # confirm v150 script is newest
 ```
 
-## Objective (activation 4481 / next 4482), priority order
+## Objective (activation 4482 / next 4482), priority order
 - **(a) Frontier advance v151 — ranks 3776–3800** — ONLY if now ≥ ≈2026-12-31T19:30:46Z. Follow the v150 procedure (`scripts/advance_frontier_v150.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response`.
   - Dedup against the reconstructed v1–v150 known-id union = **2949** known ids. Window items 25 (ranks 3776–3800); record new/duplicates/collisions.
-  - Write `research_state/universe_frontier_advance_v151.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V151`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4481 if executed; do not copy earlier activations).
+  - Write `research_state/universe_frontier_advance_v151.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V151`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4482 if executed; do not copy earlier activations).
   - Create `scripts/advance_frontier_v151.py` with v151 constants: window 3776–3800, prior artifact V150, known-id reconstruction over v1–v150. Do not reuse the v150 script's hardcoded output path or activation number.
   - Hash fix: after writing, compute and record the **exact on-disk file sha256** (payload including the trailing newline) as well as the compact content sha256. Record the on-disk file hash externally in the handoff; no self-referential hash fields in the artifact.
   - Cursor → `discovered_id_count` (actual new count), `top_rank_covered` 3800, next batch 3801–3825, `rank_frontier_exhausted` false.
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
-- **(c)** NO-OP per the clock gate above. v150 was EXECUTED at activation 4480 (2026-12-31T16:00:46.333258Z); this record (4481) re-checks the v151 gate.
+- **(c)** NO-OP per the clock gate above. v150 was EXECUTED at activation 4481 (2026-12-31T16:00:46.333258Z); this record (4481) re-checks the v151 gate.
 
 ## Do NOT re-run completed work
 Frontier advances v1–v150 (including v149–v150); candidate→perp mapping v2; contract-lifecycle audit; V4 controlled re-estimation; V3→V4 inference audit; exclusion accounting audit — unless an input changes. Test gate verified 324 cells / 18 passed at activation 4463 (v148 delivery); re-run the full suite only when a deliverable is produced or code/test/config changes.
