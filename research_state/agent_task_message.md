@@ -1,7 +1,7 @@
-# Initial task message — activation 4478 (EBCR-001)
+# Initial task message — activation 4479 (EBCR-001)
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4477** completion record (2026-12-31T08:02:43Z): **NO-OP** (gate closed for v150). v149 remains newest (retrieved 2026-12-31T07:57:54.259987Z); cursor `discovered_id_count` 2937 / `top_rank_covered` 3750 / next batch 3751–3775 / `rank_frontier_exhausted` false. v150 artifact/script absent. v149 on-disk sha256 `c4134c215851d06d6622f7eed74466cdea82ad9cc577933fe805734fbe811c9d`; script sha256 `1c5b466cd9c2d2663e0c98fcd3bf625cfd7723b75470aaffbcb5b76caddafdb6`. v148 artifact on-disk sha256 `df44e33878774ae0bbf3852bae77ca7ce9dc389753f00b49f75f834baed470e7`; script sha256 `0458a2d01c80182b288d44d5b710d6e42c7666d9a39947dbae50d1936fb620c9`.
+- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4478** completion record (2026-12-31T08:04:34Z): **NO-OP** (gate closed for v150). v149 remains newest (retrieved 2026-12-31T07:57:54.259987Z); cursor `discovered_id_count` 2937 / `top_rank_covered` 3750 / next batch 3751–3775 / `rank_frontier_exhausted` false. v150 artifact/script absent. v149 on-disk sha256 `c4134c215851d06d6622f7eed74466cdea82ad9cc577933fe805734fbe811c9d`; script sha256 `1c5b466cd9c2d2663e0c98fcd3bf625cfd7723b75470aaffbcb5b76caddafdb6`. v148 artifact on-disk sha256 `df44e33878774ae0bbf3852bae77ca7ce9dc389753f00b49f75f834baed470e7`; script sha256 `0458a2d01c80182b288d44d5b710d6e42c7666d9a39947dbae50d1936fb620c9`.
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -29,16 +29,16 @@ ls research_state/universe_frontier_advance_v*.json | sort -V | tail -2   # conf
 ls scripts/advance_frontier_v*.py | sort -V | tail -2                    # confirm v149 script is newest
 ```
 
-## Objective (activation 4478 / next 4479), priority order
+## Objective (activation 4479 / next 4480), priority order
 - **(a) Frontier advance v150 — ranks 3751–3775** — ONLY if now ≥ ≈2026-12-31T11:27:54Z. Follow the v149 procedure (`scripts/advance_frontier_v149.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response`.
   - Dedup against the reconstructed v1–v149 known-id union = **2937** known ids. Window items 25 (ranks 3751–3775); record new/duplicates/collisions.
-  - Write `research_state/universe_frontier_advance_v150.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V150`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4478 if executed; do not copy earlier activations).
+  - Write `research_state/universe_frontier_advance_v150.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V150`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4479 if executed; do not copy earlier activations).
   - Create `scripts/advance_frontier_v150.py` with v150 constants: window 3751–3775, prior artifact V149, known-id reconstruction over v1–v149. Do not reuse the v149 script's hardcoded output path or activation number.
   - Hash fix: after writing, compute and record the **exact on-disk file sha256** (payload including the trailing newline) as well as the compact content sha256. Record the on-disk file hash externally in the handoff; no self-referential hash fields in the artifact.
   - Cursor → `discovered_id_count` (actual new count), `top_rank_covered` 3775, next batch 3776–3800, `rank_frontier_exhausted` false.
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
-- **(c)** NO-OP per the clock gate above. Activation 4475 was NO-OP; Activation 4476 re-checked the v150 gate (not met); Activation 4477 re-checked the v150 gate (not met); this record (4478) re-checks the v150 gate.
+- **(c)** NO-OP per the clock gate above. Activation 4475 was NO-OP; Activation 4476 re-checked the v150 gate (not met); Activation 4477 re-checked the v150 gate (not met); Activation 4478 re-checked the v150 gate (not met); this record (4479) re-checks the v150 gate.
 
 ## Do NOT re-run completed work
 Frontier advances v1–v149 (including v140–v149); candidate→perp mapping v2; contract-lifecycle audit; V4 controlled re-estimation; V3→V4 inference audit; exclusion accounting audit — unless an input changes. Test gate verified 324 cells / 18 passed at activation 4463 (v148 delivery); re-run the full suite only when a deliverable is produced or code/test/config changes.
