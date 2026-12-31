@@ -1,7 +1,7 @@
-# Initial task message — activation 4474 (EBCR-001)
+# Initial task message — activation 4475 (EBCR-001)
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4473** completion record (2026-12-31T07:57:54Z): **EXECUTED** (v149, ranks 3726–3750). v149 retrieved at 2026-12-31T07:57:54.259987Z; cursor `discovered_id_count` 2937 / `top_rank_covered` 3750 / next batch 3751–3775 / `rank_frontier_exhausted` false. v149 on-disk sha256 `c4134c215851d06d6622f7eed74466cdea82ad9cc577933fe805734fbe811c9d`; script sha256 `1c5b466cd9c2d2663e0c98fcd3bf625cfd7723b75470aaffbcb5b76caddafdb6`. v150 artifact/script absent. See this file for Activation 4473 and `research_state/agent_task_message.md` (initial task message for the next activation, 4474).
+- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4474** completion record (2026-12-31T07:58:36Z): **NO-OP** (gate closed for v150). v149 remains newest (retrieved 2026-12-31T07:57:54.259987Z); cursor `discovered_id_count` 2937 / `top_rank_covered` 3750 / next batch 3751–3775 / `rank_frontier_exhausted` false. v150 artifact/script absent. See this file for Activation 4474 and `research_state/agent_task_message.md` (initial task message for the next activation, 4475).
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -29,16 +29,16 @@ ls research_state/universe_frontier_advance_v*.json | sort -V | tail -2   # conf
 ls scripts/advance_frontier_v*.py | sort -V | tail -2                    # confirm v149 script is newest
 ```
 
-## Objective (activation 4474 / next 4475), priority order
+## Objective (activation 4475 / next 4476), priority order
 - **(a) Frontier advance v150 — ranks 3751–3775** — ONLY if now ≥ ≈2026-12-31T11:27:54Z. Follow the v149 procedure (`scripts/advance_frontier_v149.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response`.
   - Dedup against the reconstructed v1–v149 known-id union = **2937** known ids. Window items 25 (ranks 3751–3775); record new/duplicates/collisions.
-  - Write `research_state/universe_frontier_advance_v150.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V150`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4474 if executed; do not copy earlier activations).
+  - Write `research_state/universe_frontier_advance_v150.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V150`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4475 if executed; do not copy earlier activations).
   - Create `scripts/advance_frontier_v150.py` with v150 constants: window 3751–3775, prior artifact V149, known-id reconstruction over v1–v149. Do not reuse the v149 script's hardcoded output path or activation number.
   - Hash fix: after writing, compute and record the **exact on-disk file sha256** (payload including the trailing newline) as well as the compact content sha256. Record the on-disk file hash externally in the handoff; no self-referential hash fields in the artifact.
   - Cursor → `discovered_id_count` (actual new count), `top_rank_covered` 3775, next batch 3776–3800, `rank_frontier_exhausted` false.
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
-- **(c)** NO-OP per the clock gate above. Activation 4473 executed v149 at 2026-12-31T07:57:54.259987Z; Activation 4474 re-checks the v150 gate.
+- **(c)** NO-OP per the clock gate above. Activation 4474 was NO-OP; Activation 4475 re-checks the v150 gate.
 
 ## Do NOT re-run completed work
 Frontier advances v1–v149 (including v140–v149); candidate→perp mapping v2; contract-lifecycle audit; V4 controlled re-estimation; V3→V4 inference audit; exclusion accounting audit — unless an input changes. Test gate verified 324 cells / 18 passed at activation 4463 (v148 delivery); re-run the full suite only when a deliverable is produced or code/test/config changes.
