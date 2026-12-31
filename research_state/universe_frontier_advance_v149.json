@@ -1,0 +1,206 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V149",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-31T07:57:54.259987Z",
+  "task_activation": 4473,
+  "purpose": "universe_frontier_advance",
+  "status": "rank_unverified_discovery_only",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V148",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-31T07:57:54.259987Z",
+    "response_sha256": "db6aa368f56ab4bbfa77ce9d44f16dc327af165569e64c779cc7dff904489e03",
+    "total_items_in_response": 63185,
+    "ranked_items_in_response": 12520
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3726,
+      3750
+    ],
+    "known_ids_before_dedup": 2917,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 20,
+    "duplicates_skipped_count": 5,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "based-basedmilio",
+      "rank": 3727,
+      "name": "Basedmilio",
+      "symbol": "BASED",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "aspo-aspo-world",
+      "rank": 3728,
+      "name": "ASPO World",
+      "symbol": "ASPO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "bobls-boblles",
+      "rank": 3729,
+      "name": "Boblles",
+      "symbol": "BOBLS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mem-not-meme",
+      "rank": 3731,
+      "name": "Not Meme",
+      "symbol": "MEM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rocketfi-rocketfi",
+      "rank": 3732,
+      "name": "RocketFi",
+      "symbol": "ROCKETFI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "chmb-chumbi-valley",
+      "rank": 3733,
+      "name": "Chumbi Valley",
+      "symbol": "CHMB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ducker-duckereum",
+      "rank": 3734,
+      "name": "Duckereum",
+      "symbol": "DUCKER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "zazu1-zazu",
+      "rank": 3735,
+      "name": "Zazu",
+      "symbol": "ZAZU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "lyxe-lukso-token",
+      "rank": 3737,
+      "name": "LUKSO [OLD]",
+      "symbol": "LYXE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pocat-polite-cat",
+      "rank": 3738,
+      "name": "Polite Cat",
+      "symbol": "POCAT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "gen-general-impressions",
+      "rank": 3739,
+      "name": "General Impressions",
+      "symbol": "GEN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "suby-suby",
+      "rank": 3740,
+      "name": "Suby",
+      "symbol": "SUBY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "x-xerc-20",
+      "rank": 3741,
+      "name": "X",
+      "symbol": "X",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "jay-jaypeggers",
+      "rank": 3742,
+      "name": "JayPeggers",
+      "symbol": "JAY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "usdtet-tether-usd-wormhole-from-ethereum",
+      "rank": 3743,
+      "name": "Tether USD (Wormhole from Ethereum)",
+      "symbol": "USDTET",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "guru-guru",
+      "rank": 3744,
+      "name": "Guru",
+      "symbol": "GURU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mu-mu-coin",
+      "rank": 3745,
+      "name": "Mu Coin",
+      "symbol": "MU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "metav-metaverse",
+      "rank": 3746,
+      "name": "METAVERSE",
+      "symbol": "METAV",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "horny-horny-1",
+      "rank": 3747,
+      "name": "$horny",
+      "symbol": "$HORNY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "income-universal-high-income",
+      "rank": 3749,
+      "name": "Universal High Income",
+      "symbol": "INCOME",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "mft-metafight-token",
+      "rank": 3726,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "jam5-jam-cat",
+      "rank": 3730,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "agixt-agixt",
+      "rank": 3736,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "csix-carbon-browser",
+      "rank": 3748,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "zap-zap",
+      "rank": 3750,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2937,
+    "top_rank_covered": 3750,
+    "next_batch_start_rank": 3751,
+    "next_batch_end_rank": 3775,
+    "rank_frontier_exhausted": false
+  }
+}
