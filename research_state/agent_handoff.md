@@ -1,16 +1,16 @@
 # Agent handoff (EBCR-001) — activation 4478
 ## Read first (required)
-- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4477** completion record (2026-12-31T08:02:43Z): **NO-OP** (gate closed for v150). v149 remains newest (retrieved 2026-12-31T07:57:54.259987Z); cursor `discovered_id_count` 2937 / `top_rank_covered` 3750 / next batch 3751–3775 / `rank_frontier_exhausted` false. v150 artifact/script absent. v149 on-disk sha256 `c4134c215851d06d6622f7eed74466cdea82ad9cc577933fe805734fbe811c9d`; script sha256 `1c5b466cd9c2d2663e0c98fcd3bf625cfd7723b75470aaffbcb5b76caddafdb6`. v148 artifact on-disk sha256 `df44e33878774ae0bbf3852bae77ca7ce9dc389753f00b49f75f834baed470e7`; script sha256 `0458a2d01c80182b288d44d5b710d6e42c7666d9a39947dbae50d1936fb620c9`.
+- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4478** completion record (2026-12-31T08:04:34Z): **NO-OP** (gate closed for v150). v149 remains newest (retrieved 2026-12-31T07:57:54.259987Z); cursor `discovered_id_count` 2937 / `top_rank_covered` 3750 / next batch 3751–3775 / `rank_frontier_exhausted` false. v150 artifact/script absent. v149 on-disk sha256 `c4134c215851d06d6622f7eed74466cdea82ad9cc577933fe805734fbe811c9d`; script sha256 `1c5b466cd9c2d2663e0c98fcd3bf625cfd7723b75470aaffbcb5b76caddafdb6`. v148 artifact on-disk sha256 `df44e33878774ae0bbf3852bae77ca7ce9dc389753f00b49f75f834baed470e7`; script sha256 `0458a2d01c80182b288d44d5b710d6e42c7666d9a39947dbae50d1936fb620c9`.
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
 ## Clock gate — CHECK FIRST, THEN STOP IF NOT MET
-- Last frontier retrieval/creation: **v148 at 2026-12-31T01:12:26.358288Z**. Cooldown convention ≈**3.5 h**.
-- **Frontier advance v149 (ranks 3726–3750) is actionable at/after ≈2026-12-31T04:42:26Z** (v148 retrieval + ≈3.5 h).
-- If `date -u` is **at/after** ≈2026-12-31T04:42:26Z: gate is met — proceed to objective (a) below.
-- If `date -u` is **before** ≈2026-12-31T04:42:26Z and no state change is detected: run the cheap check below, then **exit as NO-OP** — no frontier artifact, no CoinPaprika probe, no durable_state_upkeep artifact, no manifest regeneration, no pytest rerun, no handoff/task-message rewrite beyond what the operator explicitly asks, no commit.
+- Last frontier retrieval/creation: **v149 at 2026-12-31T07:57:54.259987Z**. Cooldown convention ≈**3.5 h**.
+- **Frontier advance v150 (ranks 3751–3775) is actionable at/after ≈2026-12-31T11:27:54Z** (v149 retrieval + ≈3.5 h).
+- If `date -u` is **at/after** ≈2026-12-31T11:27:54Z: gate is met — proceed to objective (a) below.
+- If `date -u` is **before** ≈2026-12-31T11:27:54Z and no state change is detected: run the cheap check below, then **exit as NO-OP** — no frontier artifact, no CoinPaprika probe, no durable_state_upkeep artifact, no manifest regeneration, no pytest rerun, no handoff/task-message rewrite beyond what the operator explicitly asks, no commit.
 - Do not tight-poll. Do not wait for the gate inside an activation.
-- Before executing, re-read the latest frontier artifact; if v149 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
+- Before executing, re-read the latest frontier artifact; if v150 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly (if v150 exists, the next window is v151, ranks 3776–3800, with gate = v150 retrieval + ≈3.5 h).
 
 ## Cheap check (run when the gate is not yet met)
 ```bash
@@ -18,14 +18,14 @@ date -u +%Y-%m-%dT%H:%M:%SZ
 sha256sum configs/basis_crash_grid_v1.json   # expect 753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16
 git status --short --untracked-files=all     # expect clean apart from handoff/task-message updates
 git diff --check                             # expect exit 0
-sha256sum research_state/universe_frontier_advance_v148.json   # expect df44e33878774ae0bbf3852bae77ca7ce9dc389753f00b49f75f834baed470e7
-sha256sum scripts/advance_frontier_v148.py            # expect 0458a2d01c80182b288d44d5b710d6e42c7666d9a39947dbae50d1936fb620c9
-ls research_state/universe_frontier_advance_v149.json        # expect absent before execution
-ls scripts/advance_frontier_v149.py                          # expect absent before execution (create only on execution)
-python3 -c "import json; d=json.load(open('research_state/universe_frontier_advance_v148.json')); print(d['cursor'])"  # expect 2917 / 3725 / 3726-3750 / false
+sha256sum research_state/universe_frontier_advance_v149.json   # expect c4134c215851d06d6622f7eed74466cdea82ad9cc577933fe805734fbe811c9d
+sha256sum scripts/advance_frontier_v149.py            # expect 1c5b466cd9c2d2663e0c98fcd3bf625cfd7723b75470aaffbcb5b76caddafdb6
+ls research_state/universe_frontier_advance_v150.json        # expect absent before execution
+ls scripts/advance_frontier_v150.py                          # expect absent before execution (create only on execution)
+python3 -c "import json; d=json.load(open('research_state/universe_frontier_advance_v149.json')); print(d['cursor'])"  # expect 2937 / 3750 / 3751-3775 / false
 python3 -c "import json; d=json.load(open('research_state/hypothesis_registry.json')); print(d['next_hypothesis_sequence'])"  # expect 5
-ls research_state/universe_frontier_advance_v*.json | sort -V | tail -2   # confirm v148 newest
-ls scripts/advance_frontier_v*.py | sort -V | tail -2                    # confirm v148 script is newest
+ls research_state/universe_frontier_advance_v*.json | sort -V | tail -2   # confirm v149 newest
+ls scripts/advance_frontier_v*.py | sort -V | tail -2                    # confirm v149 script is newest
 ```
 
 ## Objective (activation 4478 / next 4479), priority order
