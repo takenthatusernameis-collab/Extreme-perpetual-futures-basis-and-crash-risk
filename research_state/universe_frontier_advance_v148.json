@@ -1,0 +1,186 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V148",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2026-12-31T01:12:26.358288Z",
+  "task_activation": 4463,
+  "purpose": "universe_frontier_advance",
+  "status": "rank_unverified_discovery_only",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V147",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2026-12-31T01:12:26.358288Z",
+    "response_sha256": "17d51ce23369e35c1ffa71e15047eb9e6636dce1f3e4d434c8ea4fc124629d68",
+    "total_items_in_response": 63185,
+    "ranked_items_in_response": 12245
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3701,
+      3725
+    ],
+    "known_ids_before_dedup": 2907,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 10,
+    "duplicates_skipped_count": 15,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "bomet-bomet",
+      "rank": 3707,
+      "name": "BOMET",
+      "symbol": "BOMET",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "jorgie-monkey-taken-by-police",
+      "rank": 3708,
+      "name": "MONKEY TAKEN BY POLICE",
+      "symbol": "JORGIE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "land-landshare-token",
+      "rank": 3710,
+      "name": "Landshare",
+      "symbol": "LAND",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "rich-rich-on-sol",
+      "rank": 3712,
+      "name": "RICH on SOL",
+      "symbol": "RICH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fgd-freedom-god-dao",
+      "rank": 3715,
+      "name": "Freedom God DAO",
+      "symbol": "FGD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "soon-nonbeta",
+      "rank": 3716,
+      "name": "Ethereans",
+      "symbol": "OS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ftp-fist-trump-pump",
+      "rank": 3717,
+      "name": "Fist Trump Pump",
+      "symbol": "FTP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "hulk-hulkamania",
+      "rank": 3719,
+      "name": "HULKAMANIA",
+      "symbol": "HULK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "m0n3y-monopoly-money",
+      "rank": 3722,
+      "name": "Monopoly Money",
+      "symbol": "M0N3Y",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "mind-morpheus-labs",
+      "rank": 3724,
+      "name": "Morpheus Infrastructure Node",
+      "symbol": "MIND",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "luffy-luffy-new",
+      "rank": 3701,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "upo-uponly-token",
+      "rank": 3702,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "paw-pawswap",
+      "rank": 3703,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "cyt-coinary-token",
+      "rank": 3704,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "flnchy-flaunchy",
+      "rank": 3705,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "lrn-loopring-neo",
+      "rank": 3706,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "aionix-aionix-the-hub-of-ai",
+      "rank": 3709,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "rys1-refundyoursol",
+      "rank": 3711,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "goonc-gooncoin",
+      "rank": 3713,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ant-ant",
+      "rank": 3714,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "bork-bork-SOL",
+      "rank": 3718,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dao-distributed-autonomous-organization",
+      "rank": 3720,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "slap-catslap",
+      "rank": 3721,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ufi-purefi",
+      "rank": 3723,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "toilet-toilet-dust",
+      "rank": 3725,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2917,
+    "top_rank_covered": 3725,
+    "next_batch_start_rank": 3726,
+    "next_batch_end_rank": 3750,
+    "rank_frontier_exhausted": false
+  }
+}
