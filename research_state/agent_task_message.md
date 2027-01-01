@@ -1,4 +1,4 @@
-# Initial task message — activation 4509 (EBCR-001)
+# Initial task message — activation 4510 (EBCR-001)
 
 ## Read first (required)
 - `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4508** completion record (2027-01-01T18:02:06Z): **NO-OP** per v1.1 addendum — v155 clock gate not met and all relevant identities unchanged; only the handoff header, this record and the next task message were updated at operator request. The last executed frontier advance remains **v154** (ranks 3851–3875, activation 4504, completed 2027-01-01T17:48:02.937319Z). Cursor `discovered_id_count` 3011 / `top_rank_covered` 3875 / next batch 3876–3900 / `rank_frontier_exhausted` false. v154 artifact on-disk sha256 `4e4eea8d876bb6cff155f986d2f7842dfc3ca1654bc8c5295e6b5327f917e02d`; v154 script sha256 `aae8be67c7fad110c537cbf82f26fe44fb858f29800cb99a610e743ab19e80c2`; v154 source response sha256 `7984c1f05fff748d4fcffc9bdf679f81053c2b200b3256154abc2bf39da49f5d`, `total_items_in_response` 63185, `ranked_items_in_response` 11759, known ids before dedup 2995, window items 25, net new candidates 16, duplicates 9, symbol collisions 0. v153 hashes unchanged (`6ef24078…` / `dd36502c…`); v152 hashes unchanged (`b8dbfa01…` / `7f1e93d8…`). v115 reconciliation recorded in `research_state/v115_hash_reconciliation_v1.json`.
@@ -10,7 +10,7 @@
 - Activation 4505 checked at 2027-01-01T17:51:16Z: **before** the v155 gate; classified NO-OP.
 - Activation 4506 checked at 2027-01-01T17:55:53Z: **before** the v155 gate; classified NO-OP.
 - Activation 4507 checked at 2027-01-01T17:59:59Z: **before** the v155 gate; classified NO-OP.
-- Activation 4508 checked at 2027-01-01T18:02:06Z: **before** the v155 gate; classified NO-OP. ~3 h 16 m remaining.
+- Activation 4509 checked at 2027-01-01T18:03:44Z: **before** the v155 gate; classified NO-OP. ~3 h 14 m remaining.
 - **Frontier advance v155 (ranks 3876–3900) is actionable at/after ≈2027-01-01T21:18:03Z** (v154 retrieval + ≈3.5 h).
 - If `date -u` is **at/after** ≈2027-01-01T21:18:03Z: gate is met — proceed to objective (a) below.
 - If `date -u` is **before** ≈2027-01-01T21:18:03Z and no state change is detected: run the cheap check below, then **exit as NO-OP** — no frontier artifact, no CoinPaprika probe, no durable_state_upkeep artifact, no manifest regeneration, no pytest rerun, no handoff/task-message rewrite beyond what the operator explicitly asks, no commit.
@@ -33,7 +33,7 @@ ls research_state/universe_frontier_advance_v*.json | sort -V | tail -2   # conf
 ls scripts/advance_frontier_v*.py | sort -V | tail -2                    # confirm v154 script is newest
 ```
 
-## Objective (activation 4509 / next 4510), priority order
+## Objective (activation 4510 / next 4510), priority order
 - **(a) Frontier advance v155 — ranks 3876–3900** — ONLY if now ≥ ≈2027-01-01T21:18:03Z. Follow the v154 procedure (`scripts/advance_frontier_v154.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response`.
   - Dedup against the reconstructed v1–v154 known-id union = **3011** known ids. Window items 25 (ranks 3876–3900); record new/duplicates/collisions.
