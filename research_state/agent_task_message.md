@@ -1,4 +1,4 @@
-# Initial task message — activation 4514 (EBCR-001)
+# Initial task message — activation 4515 (EBCR-001)
 
 ## Read first (required)
 - `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4513** completion record (2027-01-01T23:00:02Z): **NO-OP** per v1.1 addendum — v156 clock gate not met and all relevant identities unchanged. The last executed frontier advance remains **v155** (ranks 3876–3900, activation 4510, created 2027-01-01T22:56:04.622062Z). Cursor `discovered_id_count` 3027 / `top_rank_covered` 3900 / next batch 3901–3925 / `rank_frontier_exhausted` false. v155 artifact on-disk sha256 `6afc8989d209ea48feb7885b38c9124f2788cadd8119d6d8fe35bac1922d1fc8`; v155 script sha256 `f1500d3fd3d8d18bc27f5e5a1eb78d1002af317aad5d7980ec8da0fb5dc6b6ac`; v155 source response sha256 `4f2d5ffafe21b316a57f015fdc83f7ebc0c1199a8d28b999a4e6afa705acb1f0`, `total_items_in_response` 63185, `ranked_items_in_response` 11576, known ids before dedup 3011, window items 25, net new candidates 16, duplicates 9, symbol collisions 0. v154 hashes unchanged (`4e4eea8d…` / `aae8be67…`). v156 artifact/script absent. v115 reconciliation recorded in `research_state/v115_hash_reconciliation_v1.json`.
@@ -29,11 +29,11 @@ ls research_state/universe_frontier_advance_v*.json | sort -V | tail -2   # conf
 ls scripts/advance_frontier_v*.py | sort -V | tail -2                    # confirm v155 script is newest
 ```
 
-## Objective (activation 4514 / next 4515), priority order
+## Objective (activation 4515 / next 4516), priority order
 - **(a) Frontier advance v156 — ranks 3901–3925** — ONLY if now ≥ ≈2027-01-02T02:26:04Z. Follow the v155 procedure (`scripts/advance_frontier_v155.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response`.
   - Dedup against the reconstructed v1–v155 known-id union = **3027** known ids. Window items 25 (ranks 3901–3925); record new/duplicates/collisions.
-  - Write `research_state/universe_frontier_advance_v156.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V156`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4514 if executed; do not copy earlier activations).
+  - Write `research_state/universe_frontier_advance_v156.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V156`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4515 if executed; do not copy earlier activations).
   - Create `scripts/advance_frontier_v156.py` with v156 constants: window 3901–3925, prior artifact V155, known-id reconstruction over v1–v155. Do not reuse the v155 script's hardcoded output path or activation number.
   - Hash fix: after writing, compute and record the **exact on-disk file sha256** (payload including the trailing newline) as well as the compact content sha256. Record the on-disk file hash externally in the handoff; no self-referential hash fields in the artifact.
   - Cursor → `discovered_id_count` (actual new count), `top_rank_covered` 3925, next batch 3926–3950, `rank_frontier_exhausted` false.
