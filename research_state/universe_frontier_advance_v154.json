@@ -1,0 +1,198 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V154",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2027-01-01T17:48:02.937319Z",
+  "task_activation": 4504,
+  "purpose": "universe_frontier_advance",
+  "status": "rank_unverified_discovery_only",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V153",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2027-01-01T17:48:02.937319Z",
+    "response_sha256": "7984c1f05fff748d4fcffc9bdf679f81053c2b200b3256154abc2bf39da49f5d",
+    "total_items_in_response": 63185,
+    "ranked_items_in_response": 11759
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3851,
+      3875
+    ],
+    "known_ids_before_dedup": 2995,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 16,
+    "duplicates_skipped_count": 9,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "chirp-chirper-ai",
+      "rank": 3852,
+      "name": "Chirper AI",
+      "symbol": "CHIRP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pup-pup-pupxbnbcom",
+      "rank": 3853,
+      "name": "PUP (pupxbnb.com)",
+      "symbol": "PUP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sftmx-stader-sftmx",
+      "rank": 3855,
+      "name": "Stader sFTMX",
+      "symbol": "SFTMX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "zusdt-layerzero-bridged-usdt-aptos",
+      "rank": 3856,
+      "name": "LayerZero Bridged USDT (Aptos)",
+      "symbol": "ZUSDT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "cdd-cdd",
+      "rank": 3857,
+      "name": "CDD",
+      "symbol": "CDD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pugg-pugg",
+      "rank": 3859,
+      "name": "Pugg",
+      "symbol": "PUGG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "feetcoin-feetcoin",
+      "rank": 3860,
+      "name": "feetcoin",
+      "symbol": "FEETCOIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nothing-backed-by-belief",
+      "rank": 3861,
+      "name": "Backed By Belief",
+      "symbol": "NOTHING",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "odin-dejitaru-odin",
+      "rank": 3863,
+      "name": "Odin Liquidity Network",
+      "symbol": "ODIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "arch-archer-dao-governance-token",
+      "rank": 3864,
+      "name": "Archer DAO Governance Token",
+      "symbol": "ARCH",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dawae2-dawae",
+      "rank": 3866,
+      "name": "DaWae",
+      "symbol": "DAWAE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "pbp-pixel-by-pixel",
+      "rank": 3868,
+      "name": "Pixel by Pixel",
+      "symbol": "PBP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fartdaddy-fartdaddy",
+      "rank": 3869,
+      "name": "FARTDADDY",
+      "symbol": "FARTDADDY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fartmommy-fartmommy",
+      "rank": 3870,
+      "name": "FARTMOMMY",
+      "symbol": "FARTMOMMY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sns-solana-name-service",
+      "rank": 3872,
+      "name": "Solana Name Service",
+      "symbol": "SNS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "deusd-elixir-deusd",
+      "rank": 3875,
+      "name": "Elixir deUSD",
+      "symbol": "DEUSD",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "sos-opendao",
+      "rank": 3851,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "digg-digg",
+      "rank": 3854,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "boring-boringdao",
+      "rank": 3858,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "p-pike-finance",
+      "rank": 3862,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "num-num-token",
+      "rank": 3865,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dogemars-doge-to-mars",
+      "rank": 3867,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "typh-typhoon-network",
+      "rank": 3871,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "wombat-wombat",
+      "rank": 3873,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "dawn-dawn-1",
+      "rank": 3874,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 3011,
+    "top_rank_covered": 3875,
+    "next_batch_start_rank": 3876,
+    "next_batch_end_rank": 3900,
+    "rank_frontier_exhausted": false
+  }
+}
