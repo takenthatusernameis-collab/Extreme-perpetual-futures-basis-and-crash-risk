@@ -1,6 +1,6 @@
-# Agent handoff (EBCR-001) — activation 4500
+# Agent handoff (EBCR-001) — activation 4501
 ## Read first (required)
-- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4500** completion record (2027-01-01T09:53:07Z): **NO-OP** — v154 clock gate not met (≈2027-01-01T13:18:28Z); no frontier artifact, no CoinPaprika probe, no durable_state_upkeep artifact, no manifest regeneration, no pytest rerun, no commit. Activation 4499 was also NO-OP at 2027-01-01T09:49:14Z. The last frontier delivery is **Activation 4498 EXECUTED** — frontier advance v153 (ranks 3826–3850) completed at 2027-01-01T09:48:28Z. Cursor `discovered_id_count` 2995 / `top_rank_covered` 3850 / next batch 3851–3875 / `rank_frontier_exhausted` false. v153 artifact on-disk sha256 `6ef240787e0f3e843c23c89e425f03a19eb3db627ccd0442ed05090ae717646b`; v153 script sha256 `dd36502ca0297178d35882a694ae3d8ab3ddf2e4a573c972cf1702c9678cac2d`. v152 hashes unchanged (`b8dbfa01…` / `7f1e93d8…`). v115 reconciliation recorded in `research_state/v115_hash_reconciliation_v1.json`.
+- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4501** completion record (2027-01-01T09:54:59Z): **NO-OP** — v154 clock gate not met (≈2027-01-01T13:18:28Z); no frontier artifact, no CoinPaprika probe, no durable_state_upkeep artifact, no manifest regeneration, no pytest rerun, no commit. Activation 4500 was also NO-OP at 2027-01-01T09:53:07Z, and Activation 4499 was NO-OP at 2027-01-01T09:49:14Z. The last frontier delivery is **Activation 4498 EXECUTED** — frontier advance v153 (ranks 3826–3850) completed at 2027-01-01T09:48:28Z. Cursor `discovered_id_count` 2995 / `top_rank_covered` 3850 / next batch 3851–3875 / `rank_frontier_exhausted` false. v153 artifact on-disk sha256 `6ef240787e0f3e843c23c89e425f03a19eb3db627ccd0442ed05090ae717646b`; v153 script sha256 `dd36502ca0297178d35882a694ae3d8ab3ddf2e4a573c972cf1702c9678cac2d`. v152 hashes unchanged (`b8dbfa01…` / `7f1e93d8…`). v115 reconciliation recorded in `research_state/v115_hash_reconciliation_v1.json`.
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -28,7 +28,7 @@ ls research_state/universe_frontier_advance_v*.json | sort -V | tail -2   # conf
 ls scripts/advance_frontier_v*.py | sort -V | tail -2                    # confirm v153 script is newest
 ```
 
-## Objective (activation 4500 / next 4501), priority order
+## Objective (activation 4501 / next 4502), priority order
 - **(a) Frontier advance v154 — ranks 3851–3875** — ONLY if now ≥ ≈2027-01-01T13:18:28Z. Follow the v153 procedure (`scripts/advance_frontier_v153.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response`.
   - Dedup against the reconstructed v1–v153 known-id union = **2995** known ids. Window items 25 (ranks 3851–3875); record new/duplicates/collisions.
@@ -37,7 +37,7 @@ ls scripts/advance_frontier_v*.py | sort -V | tail -2                    # confi
   - Hash fix: after writing, compute and record the **exact on-disk file sha256** (payload including the trailing newline) as well as the compact content sha256. Record the on-disk file hash externally in the handoff; no self-referential hash fields in the artifact.
   - Cursor → `discovered_id_count` (actual new count), `top_rank_covered` 3875, next batch 3876–3900, `rank_frontier_exhausted` false.
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
-- **(c)** NO-OP per the clock gate above. v153 was EXECUTED at activation 4498 (2027-01-01T09:48:28.846265Z); activation 4499 is NO-OP; activation 4500 is NO-OP (2027-01-01T09:53:07Z). Next gate: v154 at/after ≈2027-01-01T13:18:28Z.
+- **(c)** NO-OP per the clock gate above. v153 was EXECUTED at activation 4498 (2027-01-01T09:48:28.846265Z); activation 4499 is NO-OP; activation 4500 is NO-OP (2027-01-01T09:53:07Z); activation 4501 is NO-OP (2027-01-01T09:54:59Z). Next gate: v154 at/after ≈2027-01-01T13:18:28Z.
 
 ## Do NOT re-run completed work
 Frontier advances v1–v153 (including v150–v153); candidate→perp mapping v2; contract-lifecycle audit; V4 controlled re-estimation; V3→V4 inference audit; exclusion accounting audit — unless an input changes. Test gate verified 324 cells / 18 passed at activation 4488 (v151 delivery); re-run the full suite only when a deliverable is produced or code/test/config changes.
@@ -5044,3 +5044,11 @@ Report only verified findings. Do not commit unless explicitly asked.
 - State unchanged. Last full-gate verification at activation 4488: 324 cells / 18 passed. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
 - Activation 4501 pending: same clock gate; re-check at/after ≈2027-01-01T13:18:28Z for frontier advance v154 (ranks 3851–3875), next batch 3876–3900 after v154. Before executing, re-read the latest frontier artifact; if v154 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
 - Initial task message for 4501 written to `research_state/agent_task_message.md`.
+
+## Activation 4501 completion record (2027-01-01T09:54:59Z)
+- Prior task: frontier advance **v154 (ranks 3851–3875)** — **NOT executed**; clock gate checked first (NOT met). Current UTC 2027-01-01T09:54:59Z < v154 cooldown deadline ≈2027-01-01T13:18:28Z (v153 retrieval 2027-01-01T09:48:28.846265Z; cooldown ≈3.5 h). ~3 h 23 m remaining. No CoinPaprika probe performed for v154. No new admissible source or state change detected.
+- Cheap checks verified: `date -u` = 2027-01-01T09:54:59Z; config sha256 `753d9357e1d535ef4229a901e25ef059a751e4c4d56188247f5f2e0ef1debd16` matches; `git status --short --untracked-files=all` clean (no output); `git diff --check` exit 0; v153 artifact on-disk sha256 `6ef240787e0f3e843c23c89e425f03a19eb3db627ccd0442ed05090ae717646b` matches; v153 script sha256 `dd36502ca0297178d35882a694ae3d8ab3ddf2e4a573c972cf1702c9678cac2d` matches; v154 artifact and `scripts/advance_frontier_v154.py` absent (expected); v153 confirmed newest (`ls … | sort -V | tail -2` → v152/v153); v153 cursor `discovered_id_count` 2995 / `top_rank_covered` 3850 / next batch 3851–3875 / `rank_frontier_exhausted` false; `next_hypothesis_sequence` 5.
+- Classification: **NO-OP** per v1.1 addendum — gate closed and all relevant identities unchanged. No durable_state_upkeep artifact created; grid manifest not regenerated; full pytest suite not re-run; no frozen edit; no frontier artifact; no commit. Handoff header, this record, and the next task message updated at operator request (the only requested state change).
+- State unchanged. Last full-gate verification at activation 4488: 324 cells / 18 passed. No frozen edit, no frontier artifact, no commit. Do not commit unless explicitly asked.
+- Activation 4502 pending: same clock gate; re-check at/after ≈2027-01-01T13:18:28Z for frontier advance v154 (ranks 3851–3875), next batch 3876–3900 after v154. Before executing, re-read the latest frontier artifact; if v154 or newer exists, do not duplicate — advance from the newest and update the next batch accordingly.
+- Initial task message for 4502 written to `research_state/agent_task_message.md`.
