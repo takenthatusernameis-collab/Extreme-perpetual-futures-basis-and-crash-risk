@@ -1,0 +1,198 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V155",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2027-01-01T22:56:04.622062Z",
+  "task_activation": 4510,
+  "purpose": "universe_frontier_advance",
+  "status": "rank_unverified_discovery_only",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V154",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2027-01-01T22:56:04.622062Z",
+    "response_sha256": "4f2d5ffafe21b316a57f015fdc83f7ebc0c1199a8d28b999a4e6afa705acb1f0",
+    "total_items_in_response": 63185,
+    "ranked_items_in_response": 11576
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3876,
+      3900
+    ],
+    "known_ids_before_dedup": 3011,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 16,
+    "duplicates_skipped_count": 9,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "loulou-loulou",
+      "rank": 3877,
+      "name": "loulou",
+      "symbol": "LOULOU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ll-lightlink1",
+      "rank": 3878,
+      "name": "LightLink",
+      "symbol": "LL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ping-cryptoping",
+      "rank": 3880,
+      "name": "CryptoPing",
+      "symbol": "PING",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "omega3-omega",
+      "rank": 3881,
+      "name": "Omega",
+      "symbol": "OMEGA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "busy-busy-dao",
+      "rank": 3882,
+      "name": "Busy DAO",
+      "symbol": "BUSY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ten-tokenomy",
+      "rank": 3885,
+      "name": "Tokenomy",
+      "symbol": "TEN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "omnis-omniminds",
+      "rank": 3886,
+      "name": "OmniMinds",
+      "symbol": "OMNIS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fufu-fufu",
+      "rank": 3887,
+      "name": "Fufu",
+      "symbol": "FUFU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dog14-ledog-dog",
+      "rank": 3889,
+      "name": "LEDOG (DOG)",
+      "symbol": "DOG",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "val-validity",
+      "rank": 3890,
+      "name": "Validity",
+      "symbol": "VAL",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "opsys-operating-system",
+      "rank": 3892,
+      "name": "Operating System",
+      "symbol": "OPSYS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "strm-streamcoin",
+      "rank": 3893,
+      "name": "StreamCoin",
+      "symbol": "STRM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "plr-pillar",
+      "rank": 3894,
+      "name": "Pillar",
+      "symbol": "PLR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "collies-collies",
+      "rank": 3897,
+      "name": "Collies",
+      "symbol": "COLLIES",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nyan-nyan-cat",
+      "rank": 3898,
+      "name": "Nyan Cat",
+      "symbol": "NYAN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sobat-bad-at-trading",
+      "rank": 3899,
+      "name": "Bad At Trading",
+      "symbol": "SOBAT",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "sftmx-stader-sftmx",
+      "rank": 3876,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "aixcb-aixcb-by-virtuals",
+      "rank": 3879,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "gti-gti-token",
+      "rank": 3883,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "sitcom-degenerative-sitcom",
+      "rank": 3884,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mea-mecca",
+      "rank": 3888,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "vader-vaderai-by-virtuals",
+      "rank": 3891,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "bnbtc-bnbitcoin-token-minable-bitcoin-on-bsc",
+      "rank": 3895,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "sin-sin",
+      "rank": 3896,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "best-bestcoin",
+      "rank": 3900,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 3027,
+    "top_rank_covered": 3900,
+    "next_batch_start_rank": 3901,
+    "next_batch_end_rank": 3925,
+    "rank_frontier_exhausted": false
+  }
+}
