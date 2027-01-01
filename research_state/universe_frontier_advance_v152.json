@@ -1,0 +1,198 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V152",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2027-01-01T02:13:38.527144Z",
+  "task_activation": 4496,
+  "purpose": "universe_frontier_advance",
+  "status": "rank_unverified_discovery_only",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V151",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2027-01-01T02:13:38.527144Z",
+    "response_sha256": "aee800a9833b10d79fb4126085b8541edc017a717b1a5870de322249acfbcc96",
+    "total_items_in_response": 63185,
+    "ranked_items_in_response": 12738
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3801,
+      3825
+    ],
+    "known_ids_before_dedup": 2965,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 16,
+    "duplicates_skipped_count": 9,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "copper-copper",
+      "rank": 3802,
+      "name": "$COPPER",
+      "symbol": "$COPPER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sin-sin",
+      "rank": 3805,
+      "name": "SIN",
+      "symbol": "SIN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wo-hyperwo",
+      "rank": 3807,
+      "name": "HyperWo",
+      "symbol": "WO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "btb-bitbar",
+      "rank": 3810,
+      "name": "BitBar",
+      "symbol": "BTB",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "sono-sono",
+      "rank": 3812,
+      "name": "SONO",
+      "symbol": "SONO",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "yousim-yousim",
+      "rank": 3813,
+      "name": "YouSim",
+      "symbol": "YOUSIM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "maneki-maneki",
+      "rank": 3814,
+      "name": "MANEKI",
+      "symbol": "MANEKI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ata-automata",
+      "rank": 3815,
+      "name": "Automata",
+      "symbol": "ATA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "snc-suncontract",
+      "rank": 3816,
+      "name": "SunContract",
+      "symbol": "SNC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "super-supercoin",
+      "rank": 3817,
+      "name": "SuperCoin",
+      "symbol": "SUPER",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "drm-dreamcoin",
+      "rank": 3818,
+      "name": "Dreamcoin",
+      "symbol": "DRM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dci-dynamic-crypto-index",
+      "rank": 3820,
+      "name": "Dynamic Crypto Index",
+      "symbol": "DCI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "edrc-edrcoin",
+      "rank": 3821,
+      "name": "EDRCoin",
+      "symbol": "EDRC",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "silly-silly-dragon",
+      "rank": 3822,
+      "name": "Silly Dragon",
+      "symbol": "SILLY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "yne-yesnoerror",
+      "rank": 3823,
+      "name": "yesnoerror",
+      "symbol": "YNE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "marvin-the-martian-dog",
+      "rank": 3825,
+      "name": "The Martian Dog",
+      "symbol": "MARVIN",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "genesis-genesis-worlds",
+      "rank": 3801,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "trust-trust-protocol-ai",
+      "rank": 3803,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "buzz-hive-ai",
+      "rank": 3804,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mia3-mia",
+      "rank": 3806,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "shik-shikoku",
+      "rank": 3808,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "0x0-0x0ai-ai-smart-contract",
+      "rank": 3809,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "forex-handlefi",
+      "rank": 3811,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mery-mistery-on-cro",
+      "rank": 3819,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "rpc-ripio-coin",
+      "rank": 3824,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 2981,
+    "top_rank_covered": 3825,
+    "next_batch_start_rank": 3826,
+    "next_batch_end_rank": 3850,
+    "rank_frontier_exhausted": false
+  }
+}
