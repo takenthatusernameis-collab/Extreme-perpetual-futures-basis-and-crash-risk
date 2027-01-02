@@ -1,9 +1,9 @@
-# Initial task message — activation 4549 (EBCR-001)
+# Initial task message — activation 4550 (EBCR-001)
 
-Prepared 2027-01-02T17:08Z by activation 4548.
+Prepared 2027-01-02T17:09Z by activation 4549.
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4546** completion record (2027-01-02T17:05:09Z): **NO-OP** (clock gate not met). The last executed frontier advance remains **v158** (activation 4539, 2027-01-02T16:55:14.174517Z). Cursor `discovered_id_count` 3067 / `top_rank_covered` 3975 / next batch 3976–4000 / `rank_frontier_exhausted` false. v158 artifact on-disk sha256 `c9b6148292b540533e72ad6c395e83f3f48591d1d2b6afd0d1de4eadc4fbc51c` (compact content sha256 `f936634c9c2b67c54e376699c3d7e821f2daabcbfe381fa12f7966681227f0b7`); script `scripts/advance_frontier_v158.py` sha256 `b6cff96e1e4e10e6bc06dafca1e0d315f7b7993295942d3cae51741e339171b8`. v157 hashes unchanged (`50509f3b…` / `80c4ad70…`). v115 reconciliation recorded in `research_state/v115_hash_reconciliation_v1.json`. `next_hypothesis_sequence` 5. No `durable_state_upkeep` artifact exists after activation 2541 (`research_state/durable_state_upkeep_v981.json`, 2026-11-05T17:14:00Z); activations 2542–4546 are recorded only in the handoff.
+- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4549** completion record (2027-01-02T17:09:17Z): **NO-OP** (clock gate not met). The last executed frontier advance remains **v158** (activation 4539, 2027-01-02T16:55:14.174517Z). Cursor `discovered_id_count` 3067 / `top_rank_covered` 3975 / next batch 3976–4000 / `rank_frontier_exhausted` false. v158 artifact on-disk sha256 `c9b6148292b540533e72ad6c395e83f3f48591d1d2b6afd0d1de4eadc4fbc51c`; script `scripts/advance_frontier_v158.py` sha256 `b6cff96e1e4e10e6bc06dafca1e0d315f7b7993295942d3cae51741e339171b8`. `next_hypothesis_sequence` 5.
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -36,7 +36,7 @@ print(max(rows))
 PY
 ```
 
-## Objective (activation 4549 / next 4549), priority order
+## Objective (activation 4550 / next 4550), priority order
 - **(a) Frontier advance v159 — ranks 3976–4000** — ONLY if now ≥ ≈2027-01-03T20:25:14Z. Follow the v158 procedure (`scripts/advance_frontier_v158.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response`.
   - Dedup against the reconstructed v1–v158 known-id union = **3067** known ids. Window items 25 (ranks 3976–4000); record new/duplicates/collisions.
@@ -45,7 +45,7 @@ PY
   - Hash fix: after writing, compute and record the **exact on-disk file sha256** (payload including the trailing newline) as well as the compact content sha256. Record the on-disk file hash externally in the handoff; no self-referential hash fields in the artifact.
   - Cursor → `discovered_id_count` (actual new count), `top_rank_covered` 4000, next batch 4001–4025, `rank_frontier_exhausted` false.
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available. Do not manufacture a test, audit or artifact while the only blocker is the clock gate.
-- **(c)** NO-OP per the clock gate above. v158 was EXECUTED at activation 4539 (2027-01-02T16:55:14.174517Z); activations 4530–4538, 4540, 4541, 4542, 4543, 4544, 4545 and 4546 are NO-OP. Next gate: v160 at/after ≈T+3.5 h for ranks 4001–4025 after v159 executes at time T.
+- **(c)** NO-OP per the clock gate above. v158 was EXECUTED at activation 4539 (2027-01-02T16:55:14.174517Z); activations 4530–4538, 4540, 4541, 4542, 4543, 4544, 4545, 4546, 4547, 4548 and 4549 are NO-OP. Next gate: v160 at/after ≈T+3.5 h for ranks 4001–4025 after v159 executes at time T.
 
 ## Do NOT re-run completed work
 Frontier advances v1–v158 (including v150–v158); candidate→perp mapping v2; contract-lifecycle audit; V4 controlled re-estimation; V3→V4 inference audit; exclusion accounting audit — unless an input changes. Test gate verified 324 cells / 18 passed at activation 4488 (v151 delivery) and re-verified at activation 4539 after v158 delivery (manifest regenerated to 324 cells; 18 passed). Re-run the full suite only when a deliverable is produced or code/test/config changes.
