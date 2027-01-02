@@ -1,6 +1,6 @@
-# Initial task message — activation 4530 (EBCR-001)
+# Initial task message — activation 4531 (EBCR-001)
 
-Prepared 2027-01-02T10:10:22Z by activation 4529.
+Prepared 2027-01-02T10:10:22Z by activation 4530.
 
 ## Read first (required)
 - `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4529** completion record (2027-01-02T10:10:22Z): frontier advance **v157 (ranks 3926–3950) EXECUTED**. Fresh CoinPaprika `/v1/coins` retrieved at 2027-01-02T10:10:22.736183Z, response_sha256 `8ab5e061173858c2da732d6eb84667a07ba1bb0866f096afe39b81010388ad30`, total_items_in_response 63185, ranked_items_in_response 11681. Dedup against v1–v156 known-id union = 3040 known ids; window items 25; net new candidates 10; duplicates 15; symbol collisions 0. Artifact `research_state/universe_frontier_advance_v157.json` sha256 `50509f3b954227e62f7fc8abee7bb2248851c8671484bf6e70784b3280242d35`; script `scripts/advance_frontier_v157.py` sha256 `80c4ad70aa3843e092a82bbdafe6d0a24045bb54e75d07ad6e4eecbf4dcda9e1`. Cursor discovered_id_count 3050 / top_rank_covered 3950 / next batch 3951–3975 / rank_frontier_exhausted false. v156 hashes unchanged (`d060dad3…` / `78b7f22e…`). next_hypothesis_sequence 5.
@@ -31,7 +31,7 @@ ls research_state/universe_frontier_advance_v*.json | sort -V | tail -2   # conf
 ls scripts/advance_frontier_v*.py | sort -V | tail -2                    # confirm v157 script is newest
 ```
 
-## Objective (activation 4530 / next 4530), priority order
+## Objective (activation 4531 / next 4530), priority order
 - **(a) Frontier advance v158 — ranks 3951–3975** — ONLY if now ≥ ≈2027-01-02T13:40:22Z. Follow the v157 procedure (`scripts/advance_frontier_v157.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response`.
   - Dedup against the reconstructed v1–v157 known-id union = **3050** known ids. Window items 25 (ranks 3951–3975); record new/duplicates/collisions.
