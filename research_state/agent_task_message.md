@@ -1,9 +1,9 @@
-# Initial task message — activation 4543 (EBCR-001)
+# Initial task message — activation 4544 (EBCR-001)
 
-Prepared 2027-01-02T17:01:22Z by activation 4542.
+Prepared 2027-01-02T17:02:12Z by activation 4543.
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4542** completion record (2027-01-02T17:01:22Z): **NO-OP** (clock gate not met). The last executed frontier advance remains **v158** (activation 4539, 2027-01-02T16:55:14.174517Z). Cursor `discovered_id_count` 3067 / `top_rank_covered` 3975 / next batch 3976–4000 / `rank_frontier_exhausted` false. v158 artifact on-disk sha256 `c9b6148292b540533e72ad6c395e83f3f48591d1d2b6afd0d1de4eadc4fbc51c` (compact content sha256 `f936634c9c2b67c54e376699c3d7e821f2daabcbfe381fa12f7966681227f0b7`); script `scripts/advance_frontier_v158.py` sha256 `b6cff96e1e4e10e6bc06dafca1e0d315f7b7993295942d3cae51741e339171b8`. v158 source response sha256 `bb3b3153c23649a8c5697c8a6cf2f09fb3a89ec1a678b695c0ef7c6e8740cab9`, `total_items_in_response` 63185, `ranked_items_in_response` 11760, known ids before dedup 3050, window items 25, net new candidates 17, duplicates 8, symbol collisions 0. v157 hashes unchanged (`50509f3b…` / `80c4ad70…`). v115 reconciliation recorded in `research_state/v115_hash_reconciliation_v1.json`. `next_hypothesis_sequence` 5.
+- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4543** completion record (2027-01-02T17:02:12Z): **NO-OP** (clock gate not met). The last executed frontier advance remains **v158** (activation 4539, 2027-01-02T16:55:14.174517Z). Cursor `discovered_id_count` 3067 / `top_rank_covered` 3975 / next batch 3976–4000 / `rank_frontier_exhausted` false. v158 artifact on-disk sha256 `c9b6148292b540533e72ad6c395e83f3f48591d1d2b6afd0d1de4eadc4fbc51c` (compact content sha256 `f936634c9c2b67c54e376699c3d7e821f2daabcbfe381fa12f7966681227f0b7`); script `scripts/advance_frontier_v158.py` sha256 `b6cff96e1e4e10e6bc06dafca1e0d315f7b7993295942d3cae51741e339171b8`. v158 source response sha256 `bb3b3153c23649a8c5697c8a6cf2f09fb3a89ec1a678b695c0ef7c6e8740cab9`, `total_items_in_response` 63185, `ranked_items_in_response` 11760, known ids before dedup 3050, window items 25, net new candidates 17, duplicates 8, symbol collisions 0. v157 hashes unchanged (`50509f3b…` / `80c4ad70…`). v115 reconciliation recorded in `research_state/v115_hash_reconciliation_v1.json`. `next_hypothesis_sequence` 5.
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -31,7 +31,7 @@ ls research_state/universe_frontier_advance_v*.json | sort -V | tail -2   # conf
 ls scripts/advance_frontier_v*.py | sort -V | tail -2                    # confirm v158 script is newest
 ```
 
-## Objective (activation 4543 / next 4544), priority order
+## Objective (activation 4544 / next 4545), priority order
 - **(a) Frontier advance v159 — ranks 3976–4000** — ONLY if now ≥ ≈2027-01-03T20:25:14Z. Follow the v158 procedure (`scripts/advance_frontier_v158.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response`.
   - Dedup against the reconstructed v1–v158 known-id union = **3067** known ids. Window items 25 (ranks 3976–4000); record new/duplicates/collisions.
@@ -40,7 +40,7 @@ ls scripts/advance_frontier_v*.py | sort -V | tail -2                    # confi
   - Hash fix: after writing, compute and record the **exact on-disk file sha256** (payload including the trailing newline) as well as the compact content sha256. Record the on-disk file hash externally in the handoff; no self-referential hash fields in the artifact.
   - Cursor → `discovered_id_count` (actual new count), `top_rank_covered` 4000, next batch 4001–4025, `rank_frontier_exhausted` false.
 - **(b)** A genuinely new, permitted, non-contaminating task resolving a documented open blocker, only if a real new input/source is now available.
-- **(c)** NO-OP per the clock gate above. v158 was EXECUTED at activation 4539 (2027-01-02T16:55:14.174517Z); activations 4530–4538, 4540, 4541 and 4542 are NO-OP. Next gate: v160 at/after ≈T+3.5 h for ranks 4001–4025 after v159 executes at time T.
+- **(c)** NO-OP per the clock gate above. v158 was EXECUTED at activation 4539 (2027-01-02T16:55:14.174517Z); activations 4530–4538, 4540, 4541, 4542 and 4543 are NO-OP. Next gate: v160 at/after ≈T+3.5 h for ranks 4001–4025 after v159 executes at time T.
 
 ## Do NOT re-run completed work
 Frontier advances v1–v158 (including v150–v158); candidate→perp mapping v2; contract-lifecycle audit; V4 controlled re-estimation; V3→V4 inference audit; exclusion accounting audit — unless an input changes. Test gate verified 324 cells / 18 passed at activation 4488 (v151 delivery) and re-verified at activation 4539 after v158 delivery (manifest regenerated to 324 cells; 18 passed). Re-run the full suite only when a deliverable is produced or code/test/config changes.
