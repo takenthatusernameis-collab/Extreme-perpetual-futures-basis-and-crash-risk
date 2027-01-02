@@ -1,7 +1,7 @@
-# Initial task message — activation 4524 (EBCR-001)
+# Initial task message — activation 4525 (EBCR-001)
 
 ## Read first (required)
-- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4523** completion record (2027-01-02T03:06:31Z): **NO-OP** per v1.1 addendum — v157 clock gate not met and all relevant identities unchanged; only the handoff header, this record and the next task message were updated at operator request. The prior record is **Activation 4522** (2027-01-02T03:04:55Z), also NO-OP for the same reason. The last executed frontier advance remains **v156** (ranks 3901–3925, activation 4520, created 2027-01-02T03:03:48.992636Z). Cursor `discovered_id_count` 3040 / `top_rank_covered` 3925 / next batch 3926–3950 / `rank_frontier_exhausted` false. v156 artifact on-disk sha256 `d060dad3e051aaeea329ff3e21ae942cf54c2ff4b003b417481afabec25ca5c7`; v156 script sha256 `78b7f22ee883facbf05d2aa9b787476cb76487bcbb47f525249a1112b0e73370`; v156 source response sha256 `826745df33065f88756b83b598d81b6c34886c89445c8dd806c53c36dd34519f`, `total_items_in_response` 63185, `ranked_items_in_response` 11610, known ids before dedup 3027, window items 25, net new candidates 13, duplicates 12, symbol collisions 0. v155 hashes unchanged (`6afc8989…` / `f1500d3f…`). v115 reconciliation recorded in `research_state/v115_hash_reconciliation_v1.json`.
+- `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4524** completion record (2027-01-02T03:08:26Z): **NO-OP** per v1.1 addendum — v157 clock gate not met and all relevant identities unchanged; only the handoff header, this record and the next task message were updated at operator request. The prior record is **Activation 4523** (2027-01-02T03:06:31Z), also NO-OP for the same reason. The last executed frontier advance remains **v156** (ranks 3901–3925, activation 4520, created 2027-01-02T03:03:48.992636Z). Cursor `discovered_id_count` 3040 / `top_rank_covered` 3925 / next batch 3926–3950 / `rank_frontier_exhausted` false. v156 artifact on-disk sha256 `d060dad3e051aaeea329ff3e21ae942cf54c2ff4b003b417481afabec25ca5c7`; v156 script sha256 `78b7f22ee883facbf05d2aa9b787476cb76487bcbb47f525249a1112b0e73370`; v156 source response sha256 `826745df33065f88756b83b598d81b6c34886c89445c8dd806c53c36dd34519f`, `total_items_in_response` 63185, `ranked_items_in_response` 11610, known ids before dedup 3027, window items 25, net new candidates 13, duplicates 12, symbol collisions 0. v155 hashes unchanged (`6afc8989…` / `f1500d3f…`). v115 reconciliation recorded in `research_state/v115_hash_reconciliation_v1.json`.
 - `prompts/continuous_research_operating_contract_v1.md`, `prompts/continuous_research_operating_contract_v1_1_addendum.md`, `docs/research_protocol.md`.
 - `configs/basis_crash_grid_v1.json` (frozen) and `docs/sources.md`; load `.agents/skills/point-in-time-universe/SKILL.md` (and `resumable-research-operations`) before frontier work.
 
@@ -29,11 +29,11 @@ ls research_state/universe_frontier_advance_v*.json | sort -V | tail -2   # conf
 ls scripts/advance_frontier_v*.py | sort -V | tail -2                    # confirm v156 script is newest
 ```
 
-## Objective (activation 4524 / next 4525), priority order
+## Objective (activation 4525 / next 4526), priority order
 - **(a) Frontier advance v157 — ranks 3926–3950** — ONLY if now ≥ ≈2027-01-02T06:33:49Z. Follow the v156 procedure (`scripts/advance_frontier_v156.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response`.
   - Dedup against the reconstructed v1–v156 known-id union = **3040** known ids. Window items 25 (ranks 3926–3950); record new/duplicates/collisions.
-  - Write `research_state/universe_frontier_advance_v157.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V157`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4524 if executed; do not copy earlier activations).
+  - Write `research_state/universe_frontier_advance_v157.json`, artifact_id `EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V157`, status `rank_unverified_discovery_only`, `task_activation` = the executing activation (4525 if executed; do not copy earlier activations).
   - Create `scripts/advance_frontier_v157.py` with v157 constants: window 3926–3950, prior artifact V156, known-id reconstruction over v1–v156. Do not reuse the v156 script's hardcoded output path or activation number.
   - Hash fix: after writing, compute and record the **exact on-disk file sha256** (payload including the trailing newline) as well as the compact content sha256. Record the on-disk file hash externally in the handoff; no self-referential hash fields in the artifact.
   - Cursor → `discovered_id_count` (actual new count), `top_rank_covered` 3950, next batch 3951–3975, `rank_frontier_exhausted` false.
@@ -65,3 +65,5 @@ Raw ingestion snapshots absent (`data/raw/` gitignored) → re-ingestion not rep
 
 ## Reporting
 Report only verified findings. Do not commit unless explicitly asked.
+EOF
+echo done
