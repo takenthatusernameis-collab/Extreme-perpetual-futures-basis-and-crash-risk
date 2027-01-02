@@ -1,6 +1,6 @@
-# Initial task message — activation 4547 (EBCR-001)
+# Initial task message — activation 4548 (EBCR-001)
 
-Prepared 2027-01-02T17:06Z by activation 4546.
+Prepared 2027-01-02T17:08Z by activation 4547.
 
 ## Read first (required)
 - `research_state/agent_handoff.md` — authoritative latest record is the appended **Activation 4546** completion record (2027-01-02T17:05:09Z): **NO-OP** (clock gate not met). The last executed frontier advance remains **v158** (activation 4539, 2027-01-02T16:55:14.174517Z). Cursor `discovered_id_count` 3067 / `top_rank_covered` 3975 / next batch 3976–4000 / `rank_frontier_exhausted` false. v158 artifact on-disk sha256 `c9b6148292b540533e72ad6c395e83f3f48591d1d2b6afd0d1de4eadc4fbc51c` (compact content sha256 `f936634c9c2b67c54e376699c3d7e821f2daabcbfe381fa12f7966681227f0b7`); script `scripts/advance_frontier_v158.py` sha256 `b6cff96e1e4e10e6bc06dafca1e0d315f7b7993295942d3cae51741e339171b8`. v157 hashes unchanged (`50509f3b…` / `80c4ad70…`). v115 reconciliation recorded in `research_state/v115_hash_reconciliation_v1.json`. `next_hypothesis_sequence` 5. No `durable_state_upkeep` artifact exists after activation 2541 (`research_state/durable_state_upkeep_v981.json`, 2026-11-05T17:14:00Z); activations 2542–4546 are recorded only in the handoff.
@@ -36,7 +36,7 @@ print(max(rows))
 PY
 ```
 
-## Objective (activation 4547 / next 4548), priority order
+## Objective (activation 4548 / next 4548), priority order
 - **(a) Frontier advance v159 — ranks 3976–4000** — ONLY if now ≥ ≈2027-01-03T20:25:14Z. Follow the v158 procedure (`scripts/advance_frontier_v158.py`), with these corrections:
   - Fresh CoinPaprika `/v1/coins`; record retrieval UTC + `response_sha256`; re-check and record `ranked_items_in_response`.
   - Dedup against the reconstructed v1–v158 known-id union = **3067** known ids. Window items 25 (ranks 3976–4000); record new/duplicates/collisions.
