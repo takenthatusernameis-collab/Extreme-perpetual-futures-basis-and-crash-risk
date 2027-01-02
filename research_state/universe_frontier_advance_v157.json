@@ -1,0 +1,186 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V157",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2027-01-02T10:10:22.736183Z",
+  "task_activation": 4529,
+  "purpose": "universe_frontier_advance",
+  "status": "rank_unverified_discovery_only",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V156",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2027-01-02T10:10:22.736183Z",
+    "response_sha256": "8ab5e061173858c2da732d6eb84667a07ba1bb0866f096afe39b81010388ad30",
+    "total_items_in_response": 63185,
+    "ranked_items_in_response": 11681
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3926,
+      3950
+    ],
+    "known_ids_before_dedup": 3040,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 10,
+    "duplicates_skipped_count": 15,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "pika-pika-to-piko-",
+      "rank": 3926,
+      "name": "PIKA to PIKO \u30d4\u30ab\u3068\u30d4\u30b3",
+      "symbol": "PIKA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shdw-shadow-token",
+      "rank": 3928,
+      "name": "Shadow Token",
+      "symbol": "SHDW",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "xing-xing-xing",
+      "rank": 3929,
+      "name": "Xing Xing",
+      "symbol": "XING",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "myria-myria",
+      "rank": 3931,
+      "name": "Myria",
+      "symbol": "MYRIA",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "terminus-terminus",
+      "rank": 3935,
+      "name": "Terminus",
+      "symbol": "TERMINUS",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "kunci-kunci-coin",
+      "rank": 3937,
+      "name": "Kunci Coin",
+      "symbol": "KUNCI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "chud-chudjak",
+      "rank": 3940,
+      "name": "Chudjak",
+      "symbol": "CHUD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "x28-x28",
+      "rank": 3944,
+      "name": "X28",
+      "symbol": "X28",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "elon4afd-elon4afd",
+      "rank": 3945,
+      "name": "Elon4AfD",
+      "symbol": "ELON4AFD",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "copperinu-copper-inu",
+      "rank": 3950,
+      "name": "copper inu",
+      "symbol": "COPPERINU",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "dogeai2-doge-ai",
+      "rank": 3927,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "fair-faircaster",
+      "rank": 3930,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "mtd-minted",
+      "rank": 3932,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "insp-nft-inspect",
+      "rank": 3933,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ski-ski-mask-dog",
+      "rank": 3934,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "pup-pup-pupxbnbcom",
+      "rank": 3936,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "coco-coco-coin",
+      "rank": 3938,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "ncash-nutcash",
+      "rank": 3939,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "shape-the-shape-store",
+      "rank": 3941,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "zulu-zulu-network",
+      "rank": 3942,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "crox-croxswap",
+      "rank": 3943,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "chirp-chirper-ai",
+      "rank": 3946,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "minds-minds",
+      "rank": 3947,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "popdog-popdog",
+      "rank": 3948,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "corl-coral-finance",
+      "rank": 3949,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 3050,
+    "top_rank_covered": 3950,
+    "next_batch_start_rank": 3951,
+    "next_batch_end_rank": 3975,
+    "rank_frontier_exhausted": false
+  }
+}
