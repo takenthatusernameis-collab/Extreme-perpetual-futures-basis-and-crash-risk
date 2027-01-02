@@ -1,0 +1,200 @@
+{
+  "artifact_id": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V158",
+  "schema_version": "1.0",
+  "program_id": "EBCR-001",
+  "created_at_utc": "2027-01-02T16:55:14.174517Z",
+  "task_activation": 4539,
+  "purpose": "universe_frontier_advance",
+  "status": "rank_unverified_discovery_only",
+  "prior_artifact": "EBCR-001-UNIVERSE-FRONTIER-ADVANCE-V157",
+  "source": {
+    "endpoint": "https://api.coinpaprika.com/v1/coins",
+    "retrieved_at_utc": "2027-01-02T16:55:14.174517Z",
+    "response_sha256": "bb3b3153c23649a8c5697c8a6cf2f09fb3a89ec1a678b695c0ef7c6e8740cab9",
+    "total_items_in_response": 63185,
+    "ranked_items_in_response": 11760
+  },
+  "frontier_state": {
+    "rank_window_scanned": [
+      3951,
+      3975
+    ],
+    "known_ids_before_dedup": 3050,
+    "items_in_rank_window": 25,
+    "net_new_candidates": 17,
+    "duplicates_skipped_count": 8,
+    "symbol_collisions_count": 0
+  },
+  "discovery_method": "coinpaprika_rank_descending",
+  "candidates_discovered_delta": [
+    {
+      "id": "ramp-ramp",
+      "rank": 3951,
+      "name": "RAMP",
+      "symbol": "RAMP",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "wagmi8-wagmi",
+      "rank": 3952,
+      "name": "WAGMI",
+      "symbol": "WAGMI",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "ert-eristica",
+      "rank": 3953,
+      "name": "Eristica",
+      "symbol": "ERT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "defit-digital-fitness",
+      "rank": 3954,
+      "name": "Digital Fitness",
+      "symbol": "DEFIT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "nick-i-choose-rich-everytime",
+      "rank": 3955,
+      "name": "I Choose Rich Everytime",
+      "symbol": "NICK",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "type-type-shit",
+      "rank": 3957,
+      "name": "Type Shit",
+      "symbol": "TYPE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "km-kekius-maximus",
+      "rank": 3959,
+      "name": "Kekius Maximus",
+      "symbol": "KM",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "payu-platform-of-meme-coins",
+      "rank": 3961,
+      "name": "Platform of meme coins",
+      "symbol": "PAYU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "slice-tranche-finance",
+      "rank": 3962,
+      "name": "Tranche Finance",
+      "symbol": "SLICE",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "shr-sharetoken",
+      "rank": 3963,
+      "name": "ShareToken",
+      "symbol": "SHR",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "warguy-just-a-war-guy",
+      "rank": 3964,
+      "name": "Just A War Guy",
+      "symbol": "WARGUY",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "su-sui-universe",
+      "rank": 3967,
+      "name": "Sui Universe",
+      "symbol": "SU",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "fan-superfanstech",
+      "rank": 3968,
+      "name": "SuperFans.Tech",
+      "symbol": "FAN",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "flux-flux",
+      "rank": 3969,
+      "name": "Flux (BSC) Token",
+      "symbol": "FLUX",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "flot-fire-lotto",
+      "rank": 3970,
+      "name": "Fire Lotto",
+      "symbol": "FLOT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "paint-ms-paint",
+      "rank": 3972,
+      "name": "MS Paint",
+      "symbol": "PAINT",
+      "status": "rank_unverified_discovery_only"
+    },
+    {
+      "id": "dino-coding-dino",
+      "rank": 3974,
+      "name": "Coding Dino",
+      "symbol": "DINO",
+      "status": "rank_unverified_discovery_only"
+    }
+  ],
+  "duplicates_skipped": [
+    {
+      "id": "ball-powerball",
+      "rank": 3956,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "fly-flycoin",
+      "rank": 3958,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "my-mytonwallet-coin",
+      "rank": 3960,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "terminus-terminus",
+      "rank": 3965,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "chirp-chirper-ai",
+      "rank": 3966,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "baby-babyswap",
+      "rank": 3971,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "opsys-operating-system",
+      "rank": 3973,
+      "reason": "already in known-id union"
+    },
+    {
+      "id": "sin-sin",
+      "rank": 3975,
+      "reason": "already in known-id union"
+    }
+  ],
+  "symbol_collisions": [],
+  "cursor": {
+    "discovered_id_count": 3067,
+    "top_rank_covered": 3975,
+    "next_batch_start_rank": 3976,
+    "next_batch_end_rank": 4000,
+    "rank_frontier_exhausted": false
+  }
+}
